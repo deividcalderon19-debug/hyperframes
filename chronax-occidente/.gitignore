@@ -4,3 +4,5 @@ exportaciones/work-*/
 exportaciones/.*-transaction-*/
 # Mezcla de referencia: la escribe scripts/sound_design.py
 exportaciones/mezcla_referencia.wav
+# El MP4 final pesa más de 100 MB (límite de GitHub); se entrega aparte
+exportaciones/*.mp4
