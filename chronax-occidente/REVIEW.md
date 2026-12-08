@@ -31,3 +31,5 @@
 ## Para el siguiente cambio
 
 Las escenas se editan en `escenas/sXX.html` y se ensamblan con `python3 scripts/build_compositions.py`. Los archivos de `compositions/` y el `index.html` se generan; no conviene editarlos a mano. El audio se rehace con `python3 scripts/sound_design.py` después de tocar `sfx/cues.json`.
+
+El MP4 final no está en git porque supera los 100 MB. Se reconstruye desde esta carpeta con `npx hyperframes render -o exportaciones/CHRONAX_Occidente_Clasico_Posclasico.mp4 --fps 30 --quality delivery --strict` (unos 7 minutos aquí; 138 MB, unos 10 Mbps). La portada se regenera con `node scripts/render_portada.cjs`.
