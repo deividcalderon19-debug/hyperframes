@@ -1,0 +1,18 @@
+<style>
+  #root { background: transparent; pointer-events: none; }
+  #ch-brand { position: absolute; left: 120px; top: 298px; font: 700 34px/1 "Cormorant", serif; letter-spacing: 0.36em; color: #efe4cc; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7); }
+  #ch-line { position: absolute; left: 120px; top: 344px; width: 768px; height: 1px; background: rgba(197, 163, 107, 0.55); transform-origin: 0 50%; }
+  .ch-period { position: absolute; right: 192px; top: 302px; font: 600 28px/1 "InterC", sans-serif; letter-spacing: 0.22em; color: #e0c287; text-transform: uppercase; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.75); white-space: nowrap; }
+</style>
+<div id="ch-brand">CHRONAX</div>
+<div id="ch-line"></div>
+<div id="ch-clasico" class="ch-period">Clásico</div>
+<div id="ch-posclasico" class="ch-period">Posclásico · 900–1500</div>
+<script>
+      // Marca y periodo: siempre en la franja superior; el periodo cambia con los golpes de timbal (19.34 s y 50.97 s)
+      tl.fromTo("#ch-line", { scaleX: 0 }, { scaleX: 1, duration: 1.1, ease: "power3.out" }, 0.4);
+      show("#ch-clasico", 20.4, 0.35, { filter: "blur(6px)" }, "power2.out");
+      hide("#ch-clasico", 50.7, 0.22);
+      show("#ch-posclasico", 53.2, 0.35, { filter: "blur(6px)" }, "power2.out");
+      tl.set({}, {}, 99.684);
+</script>

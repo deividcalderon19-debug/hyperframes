@@ -1,0 +1,90 @@
+<style>
+  #s02-cam { width: 3059px; height: 2879px; }
+  #s02-cam > img.band { opacity: 0; }
+  .s02-ml { position: absolute; font: 600 50px/1 "InterC", sans-serif; color: #f1e6cf; white-space: nowrap; text-shadow: 0 3px 16px rgba(10, 10, 9, 0.95), 0 0 3px rgba(10, 10, 9, 0.9); }
+  .s02-ml.river { font: italic 500 60px/1 "Cormorant", serif; color: #e8dbc0; }
+  #s02-kin { top: 386px; font-size: 64px; color: #f1e6cf; }
+  #s02-kin .dot { color: #c5a36b; }
+  #s02-legend { position: absolute; left: 120px; top: 478px; width: 760px; }
+  .s02-row { position: relative; height: 46px; font: 500 28px/46px "InterC", sans-serif; color: #efe4cc; text-shadow: 0 2px 10px rgba(10, 10, 9, 0.9); white-space: nowrap; }
+  .s02-row b { font-weight: 700; }
+  .s02-sw { display: inline-block; width: 34px; height: 18px; margin-right: 14px; vertical-align: -2px; border-radius: 3px; }
+  #s02-lhead { font: 600 28px/1 "InterC", sans-serif; letter-spacing: 0.14em; text-transform: uppercase; color: #c5a36b; margin-bottom: 12px; text-shadow: 0 2px 10px rgba(10, 10, 9, 0.9); }
+</style>
+
+<div class="layer paper-dark"></div>
+<div id="s02-cam" class="cam">
+  <img class="map" src="assets/maps/west_relief.jpg" width="3059" height="2879" alt="Relieve del Occidente de México" />
+  <img id="s02-b-cal" class="map band" src="assets/maps/west_band_caliente.png" width="3059" height="2879" alt="" />
+  <img id="s02-b-tem" class="map band" src="assets/maps/west_band_templada.png" width="3059" height="2879" alt="" />
+  <img id="s02-b-fri" class="map band" src="assets/maps/west_band_fria.png" width="3059" height="2879" alt="" />
+  <svg width="3059" height="2879" viewBox="0 0 3059 2879">
+    <g id="s02-trib" fill="none" stroke="#d9cfb6" stroke-opacity="0.55" stroke-width="2.4" stroke-linecap="round">
+      <path class="draw" pathLength="100" d="{{D:west:tributaries}}" />
+    </g>
+    <g id="s02-rivers" fill="none" stroke="#efe4cc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path id="s02-r-santiago" class="draw" pathLength="100" d="{{D:west:rivers.Santiago}}" />
+      <path id="s02-r-lerma" class="draw" pathLength="100" d="{{D:west:rivers.Lerma}}" />
+      <path id="s02-r-balsas" class="draw" pathLength="100" d="{{D:west:rivers.Balsas}}" />
+    </g>
+    <g id="s02-lakes" fill="#e8dbc0" stroke="#fff6e3" stroke-width="2">
+      <path d="{{D:west:lakes.Lago de Chapala}}" />
+      <path d="{{D:west:lakes.Lago Cuitzeo}}" />
+      <path d="{{D:west:lakes.Lago de Pátzcuaro}}" />
+      <path d="{{D:west:lakes.Laguna Sayula}}" />
+    </g>
+  </svg>
+  <div id="s02-l-chapala" class="s02-ml" style="left: 1330px; top: 1630px">Chapala</div>
+  <div id="s02-l-cuitzeo" class="s02-ml" style="left: 2010px; top: 1560px">Cuitzeo</div>
+  <div id="s02-l-patz" class="s02-ml" style="left: 1700px; top: 1860px">Pátzcuaro</div>
+  <div id="s02-l-sayula" class="s02-ml" style="left: 1040px; top: 1700px">Sayula</div>
+  <div id="s02-l-santiago" class="s02-ml river" style="left: 1016px; top: 1310px">río Santiago</div>
+  <div id="s02-l-lerma" class="s02-ml river" style="left: 1871px; top: 1481px">río Lerma</div>
+  <div id="s02-l-balsas" class="s02-ml river" style="left: 1860px; top: 2120px">río Balsas</div>
+</div>
+
+<div class="scrim-top" style="height: 760px; opacity: 0.8"></div>
+<div id="s02-kin" class="title"><span class="s02-k">montañas</span><span class="s02-k dot"> · </span><span class="s02-k">valles</span><span class="s02-k dot"> · </span><span class="s02-k">lagos</span><span class="s02-k dot"> · </span><span class="s02-k">ríos</span></div>
+<div id="s02-legend">
+  <div id="s02-lhead">Pisos ecológicos, según el autor</div>
+  <div id="s02-row1" class="s02-row"><span class="s02-sw" style="background: #b65c38"></span><b>Tierra caliente</b> · 100–1000 msnm</div>
+  <div id="s02-row2" class="s02-row"><span class="s02-sw" style="background: #8e9a62"></span><b>Tierra templada</b> · 1000–1800 msnm</div>
+  <div id="s02-row3" class="s02-row"><span class="s02-sw" style="background: #e8dbc0"></span><b>Tierra fría</b> · 1800–2800 msnm</div>
+</div>
+
+<script>
+      // cámara: continúa la entrada de s01 (misma escala en el primer cuadro) y desacelera
+      tl.fromTo("#s02-cam", { ...cam(1650, 1650, 0.5, 540, 760), filter: "blur(5px)" }, { ...cam(1660, 1700, 0.56, 540, 740), filter: "blur(0px)", duration: 1.3, ease: "power3.out" }, 0);
+      tl.to("#s02-cam", { ...cam(1700, 1720, 0.585, 540, 740), duration: 8.8, ease: "none" }, 1.3);
+
+      // las cuatro palabras de la narración, cada una cuando se dice
+      const k = document.querySelectorAll(".s02-k");
+      const kt = [{{W:montañas}}, {{W:montañas}} + 0.3, {{W:valles}}, {{W:valles}} + 0.3, {{W:lagos}}, {{W:lagos}} + 0.2, {{W:ríos}}];
+      k.forEach((el, i) => tl.fromTo(el, { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power2.out" }, kt[i]));
+
+      // lagos y ríos
+      tl.fromTo("#s02-lakes", { opacity: 0 }, { opacity: 0.9, duration: 0.5, ease: "power2.out" }, {{W:lagos}});
+      ["#s02-l-chapala", "#s02-l-cuitzeo", "#s02-l-patz", "#s02-l-sayula"].forEach((id, i) => show(id, {{W:lagos}} + 0.2 + i * 0.09, 0.35, { filter: "blur(6px)" }, "power2.out"));
+      draw("#s02-r-santiago", {{W:ríos}}, 1.6);
+      draw("#s02-r-lerma", {{W:ríos}} + 0.1, 1.6);
+      draw("#s02-r-balsas", {{W:ríos}} + 0.2, 1.6);
+      draw("#s02-trib .draw", {{W:ríos}} + 0.4, 1.8);
+      ["#s02-l-santiago", "#s02-l-lerma", "#s02-l-balsas"].forEach((id, i) => show(id, {{W:ríos}} + 0.3 + i * 0.12, 0.35, { filter: "blur(6px)" }, "power2.out"));
+
+      // pisos ecológicos (cap. 18): uno por uno y luego juntos
+      hide("#s02-l-santiago", 3.85, 0.25);
+      show("#s02-lhead", 4.1, 0.3);
+      show("#s02-row1", 4.3, 0.35, { x: -16 });
+      tl.fromTo("#s02-b-cal", { opacity: 0 }, { opacity: 0.6, duration: 0.6, ease: "power2.out" }, 4.3);
+      show("#s02-row2", 5.5, 0.35, { x: -16 });
+      tl.fromTo("#s02-b-tem", { opacity: 0 }, { opacity: 0.55, duration: 0.6, ease: "power2.out" }, 5.5);
+      show("#s02-row3", 6.7, 0.35, { x: -16 });
+      tl.fromTo("#s02-b-fri", { opacity: 0 }, { opacity: 0.55, duration: 0.6, ease: "power2.out" }, 6.7);
+      tl.to("#s02-lakes", { opacity: 0.55, duration: 0.6 }, 4.3);
+
+      // salida hacia el cambio de periodo
+      hide("#s02-kin, #s02-legend", 9.7, 0.25, { filter: "blur(8px)" });
+      tl.to("#s02-b-cal, #s02-b-tem, #s02-b-fri", { opacity: 0, duration: 0.4, ease: "power2.in" }, 9.7);
+      hide(".s02-ml", 9.7, 0.25);
+      tl.set({}, {}, {{DUR}});
+</script>

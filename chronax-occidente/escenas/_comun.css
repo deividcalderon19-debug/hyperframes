@@ -1,0 +1,37 @@
+/* Estilos compartidos por todas las escenas (paleta CHRONAX) */
+#root { position: absolute; inset: 0; overflow: hidden; background: #191817; color: #e8dbc0; font-family: "InterC", sans-serif; }
+.layer { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.paper-dark { background: #191817 url("assets/ill/papel_oscuro.jpg") center / cover no-repeat; }
+.paper-light { background: #e8dbc0 url("assets/ill/papel_claro.jpg") center / cover no-repeat; }
+.cam { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.cam > img, .cam > svg { position: absolute; left: 0; top: 0; display: block; }
+.kicker { position: absolute; left: 120px; font: 600 28px/1 "InterC", sans-serif; letter-spacing: 0.3em; text-transform: uppercase; color: #c5a36b; white-space: nowrap; }
+.title { position: absolute; left: 120px; width: 780px; font: 700 96px/0.94 "Cormorant", serif; color: #f1e6cf; letter-spacing: 0.005em; }
+.sub { position: absolute; left: 120px; width: 780px; font: italic 500 46px/1.12 "Cormorant", serif; color: #d6b67a; }
+.label { position: absolute; font: 600 30px/1.15 "InterC", sans-serif; color: #f1e6cf; white-space: nowrap; text-shadow: 0 2px 12px rgba(10, 10, 9, 0.85), 0 0 2px rgba(10, 10, 9, 0.9); }
+.label.gold { color: #e0c287; }
+.note { position: absolute; font: 500 28px/1.25 "InterC", sans-serif; color: #e8dbc0; text-shadow: 0 2px 10px rgba(10, 10, 9, 0.85); }
+.tag { position: absolute; font: 600 28px/1 "InterC", sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #191817; background: #c5a36b; padding: 9px 14px 8px; border-radius: 4px; white-space: nowrap; }
+.credit { position: absolute; font: 500 19px/1.25 "InterC", sans-serif; color: rgba(236, 226, 205, 0.86); letter-spacing: 0.01em; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.9); white-space: nowrap; }
+.print { position: absolute; background: #efe4cc; padding: 12px 12px 16px; box-shadow: 0 22px 44px rgba(0, 0, 0, 0.5), 0 2px 4px rgba(0, 0, 0, 0.3); }
+.print > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.piece { position: absolute; }
+.piece > img { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; display: block; }
+.shadow { position: absolute; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0)); }
+.scrim-top { position: absolute; left: 0; top: 0; width: 1080px; height: 900px; background: linear-gradient(180deg, rgba(25, 24, 23, 0.96) 0%, rgba(25, 24, 23, 0.86) 38%, rgba(25, 24, 23, 0) 100%); }
+.scrim-bottom { position: absolute; left: 0; bottom: 0; width: 1080px; height: 1000px; background: linear-gradient(0deg, rgba(25, 24, 23, 0.9) 0%, rgba(25, 24, 23, 0.6) 45%, rgba(25, 24, 23, 0) 100%); }
+.rule { position: absolute; height: 2px; background: #c5a36b; transform-origin: 0 50%; }
+.pin { position: absolute; width: 22px; height: 22px; margin: -11px 0 0 -11px; border-radius: 50%; background: #e0c287; border: 3px solid #191817; box-shadow: 0 0 0 2px #e0c287, 0 4px 14px rgba(0, 0, 0, 0.6); }
+.pin.small { width: 16px; height: 16px; margin: -8px 0 0 -8px; background: #e8dbc0; box-shadow: 0 0 0 2px #e8dbc0, 0 3px 10px rgba(0, 0, 0, 0.6); }
+.illus { position: absolute; font: italic 500 30px/1 "Cormorant", serif; color: #d6b67a; white-space: nowrap; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.8); }
+svg .draw { fill: none; stroke-dasharray: 100 120; stroke-dashoffset: 110; }
+/* bordes del mapa fundidos con el papel: el relieve nunca muestra un rectángulo */
+.cam > img.map {
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  mask-composite: intersect;
+}
+.plinth { position: absolute; left: 0; width: 1080px; background: linear-gradient(180deg, rgba(25, 24, 23, 0) 0%, rgba(25, 24, 23, 0.82) 18%, #191817 42%); }
+/* franja de cabecera oscura en las láminas claras: ahí viven la marca y el periodo */
+.headband { position: absolute; left: 0; top: 0; width: 1080px; height: 358px; background: #191817 url("assets/ill/papel_oscuro.jpg") center top / 1080px 1920px no-repeat; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25); }

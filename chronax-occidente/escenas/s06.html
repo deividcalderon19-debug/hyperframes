@@ -1,0 +1,119 @@
+<style>
+  #s06-title { top: 392px; font-size: 112px; }
+  #s06-sub { top: 508px; }
+  #s06-ruler { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  .s06-yr { position: absolute; top: 790px; font: 600 28px/1 "InterC", sans-serif; color: #e8dbc0; white-space: nowrap; }
+  .s06-bl { position: absolute; top: 690px; font: italic 500 34px/1 "Cormorant", serif; white-space: nowrap; }
+  #s06-map { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s06-cam { width: 3059px; height: 2879px; }
+  #s06-desert { left: 120px; top: 584px; width: 760px; white-space: normal; font-size: 28px; color: #ead7ad; }
+  #s06-tag { left: 120px; top: 584px; }
+  .s06-ml { position: absolute; font: 600 28px/1.2 "InterC", sans-serif; color: #f1e6cf; text-shadow: 0 2px 10px rgba(10, 10, 9, 0.95), 0 0 3px rgba(10, 10, 9, 0.9); white-space: nowrap; }
+  #s06-dip { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: #100f0e; }
+</style>
+
+<div class="layer paper-dark"></div>
+
+<!-- B. mapa: frontera del Clásico (p. 105) y del Posclásico (p. 196) -->
+<div id="s06-map">
+  <div id="s06-cam" class="cam">
+    <img class="map" src="assets/maps/west_relief.jpg" width="3059" height="2879" alt="Relieve del Occidente y del norte" />
+    <svg width="3059" height="2879" viewBox="0 0 3059 2879">
+      <defs>
+        <pattern id="s06-sand" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)">
+          <line x1="0" y1="0" x2="0" y2="18" stroke="#e0c287" stroke-width="4" stroke-opacity="0.55" />
+        </pattern>
+        <marker id="s06-head" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+          <path d="M0 0 L10 5 L0 10 Z" fill="#efe4cc" />
+        </marker>
+      </defs>
+      <g id="s06-band">
+        <path d="{{BAND:west}}" fill="#9a7a4a" fill-opacity="0.38" />
+        <path d="{{BAND:west}}" fill="url(#s06-sand)" />
+      </g>
+      <image id="s06-scan" href="assets/maps/atlas_p196_tinta.png" width="1039" height="1456" transform="matrix({{M:p196}})" />
+      <path id="s06-fc" class="draw" pathLength="100" d="{{D:west:atlas.frontera_clasico}}" fill="none" stroke="#e0c287" stroke-width="9" stroke-linecap="round" />
+      <g id="s06-arrows" fill="none" stroke="#efe4cc" stroke-width="9" stroke-linecap="round">
+        <path class="draw" pathLength="100" d="M820 560 C 850 760 880 940 900 1130" marker-end="url(#s06-head)" />
+        <path class="draw" pathLength="100" d="M1480 640 C 1500 860 1510 1040 1520 1240" marker-end="url(#s06-head)" />
+        <path class="draw" pathLength="100" d="M2080 800 C 2110 980 2130 1160 2150 1370" marker-end="url(#s06-head)" />
+      </g>
+      <g id="s06-rivers" fill="none" stroke="#efe4cc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+        <path d="{{D:west:rivers.Santiago}}" />
+        <path d="{{D:west:rivers.Lerma}}" />
+      </g>
+      <path id="s06-fp" class="draw" pathLength="100" d="{{D:west:atlas.frontera_posclasico}}" fill="none" stroke="#b65c38" stroke-width="11" stroke-linecap="round" />
+    </svg>
+  </div>
+  <div class="scrim-top" style="height: 700px"></div>
+  <div id="s06-desert" class="note">Desertificación en Guanajuato, Zacatecas, Querétaro, Aguascalientes y el norte de Jalisco, según el autor</div>
+  <div id="s06-tag" class="tag">Mapa del Atlas, p. 196</div>
+  <div id="s06-l-fc" class="s06-ml" style="left: 560px; top: 708px; color: #ecd08f">frontera en el Clásico</div>
+  <div id="s06-l-arr" class="s06-ml" style="left: 250px; top: 950px">pueblos sedentarios hacia el sur</div>
+  <div id="s06-l-fp" class="s06-ml" style="left: 150px; top: 1056px; color: #f6cdb4">frontera en el Posclásico: río Lerma-Santiago</div>
+</div>
+
+<!-- A. regla de tiempo: del 600 al 900 d.C. -->
+<div id="s06-ruler" class="paper-dark">
+  <svg class="layer" width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; left: 0; top: 0">
+    <rect id="s06-b1" x="216" y="742" width="192" height="36" fill="#c5a36b" fill-opacity="0.4" />
+    <rect id="s06-b2" x="552" y="742" width="288" height="36" fill="#b65c38" fill-opacity="0.85" />
+    <path id="s06-axis" d="M120 760 L888 760" stroke="#e8dbc0" stroke-width="3" />
+    <g stroke="#e8dbc0" stroke-width="3">
+      <path d="M216 748 L216 772" /><path d="M408 748 L408 772" /><path d="M552 748 L552 772" /><path d="M840 748 L840 772" />
+    </g>
+    <g id="s06-mark">
+      <path d="M0 640 L0 790" stroke="#f1e6cf" stroke-width="3" />
+      <path d="M-14 632 L14 632 L0 652 Z" fill="#f1e6cf" />
+    </g>
+  </svg>
+  <div class="s06-yr" style="left: 196px">200</div>
+  <div class="s06-yr" style="left: 388px">600</div>
+  <div class="s06-yr" style="left: 532px">900</div>
+  <div class="s06-yr" style="left: 760px">1500 d.C.</div>
+  <div id="s06-bl1" class="s06-bl" style="left: 216px; color: #e0c287">Tumbas de Tiro</div>
+  <div id="s06-bl2" class="s06-bl" style="left: 566px; color: #f0a27c">Posclásico</div>
+</div>
+
+<div id="s06-title" class="title">POSCLÁSICO</div>
+<div id="s06-sub" class="sub">900–1500 d.C., según el autor</div>
+<div id="s06-dip"></div>
+
+<script>
+      // A. la regla está en pantalla con el golpe; el marcador llega al 900 cuando se dice
+      tl.fromTo("#s06-mark", { x: 408 }, { x: 552, duration: 0.6, ease: "power3.out" }, {{W:900}} - 0.5);
+      tl.fromTo("#s06-b2", { scaleX: 0, svgOrigin: "552 760" }, { scaleX: 1, duration: 0.7, ease: "power3.out" }, {{W:900}} + 0.05);
+      show("#s06-bl2", {{W:900}} + 0.2, 0.3, { filter: "blur(6px)" }, "power2.out");
+      tl.fromTo("#s06-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, {{W:Posclásico}} - 0.05);
+      show("#s06-sub", {{W:Posclásico}} + 0.3, 0.3, { filter: "blur(6px)" }, "power2.out");
+
+      // B. el mapa sube bajo el título; la regla se va
+      const m0 = {{W:desertificación}} - 0.9;
+      tl.fromTo("#s06-map", { autoAlpha: 0, y: 140 }, { autoAlpha: 1, y: 0, duration: 0.7, ease: "power3.out" }, m0);
+      tl.to("#s06-ruler", { autoAlpha: 0, y: -60, duration: 0.4, ease: "power2.in" }, m0);
+      tl.set("#s06-cam", cam(1413, 977, 0.42, 540, 800), 0);
+      tl.to("#s06-cam", { ...cam(1430, 1000, 0.44, 540, 800), duration: {{DUR}} - m0, ease: "none" }, m0);
+      draw("#s06-fc", m0 + 0.3, 0.8);
+      show("#s06-l-fc", m0 + 0.9, 0.3);
+      tl.fromTo("#s06-band", { opacity: 0 }, { opacity: 1, duration: 0.8, ease: "power2.out" }, {{W:desertificación}});
+      show("#s06-desert", {{W:desertificación}} + 0.1, 0.35, { y: 8 });
+      draw("#s06-arrows .draw", {{W:sedentarios}} - 0.2, 1.4, "power2.out");
+      tl.fromTo("#s06-arrows path", { opacity: 0 }, { opacity: 1, duration: 0.2 }, {{W:sedentarios}} - 0.2);
+      show("#s06-l-arr", {{W:sedentarios}} + 0.2, 0.3);
+
+      // la frontera se retrae: aparece el mapa de la p. 196 y se traza la nueva línea hasta el Lerma-Santiago
+      const f0 = {{W:frontera}};
+      hide("#s06-desert, #s06-l-arr, #s06-l-fc", f0 - 0.1, 0.25);
+      tl.to("#s06-arrows, #s06-fc", { opacity: 0.3, duration: 0.5 }, f0);
+      tl.fromTo("#s06-scan", { opacity: 0 }, { opacity: 0.9, duration: 0.5, ease: "power2.out" }, f0);
+      show("#s06-tag", f0 + 0.05, 0.3, { y: 8 });
+      draw("#s06-fp", f0 + 0.3, {{W:Lerma-Santiago}} - f0 - 0.2, "power1.inOut");
+      tl.fromTo("#s06-rivers", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, {{W:Lerma-Santiago}} - 0.1);
+      tl.to("#s06-scan", { opacity: 0, duration: 0.6, ease: "power2.inOut" }, {{W:Lerma-Santiago}} + 0.2);
+      hide("#s06-tag", {{W:Lerma-Santiago}} + 0.2, 0.25);
+      show("#s06-l-fp", f0 + 0.9, 0.3, { filter: "blur(6px)" }, "power2.out");
+
+      // salida: el cuadro baja a oscuro antes de la metalurgia
+      tl.fromTo("#s06-dip", { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.in" }, {{DUR}} - 0.45);
+      tl.set({}, {}, {{DUR}});
+</script>

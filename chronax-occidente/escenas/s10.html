@@ -1,0 +1,82 @@
+<style>
+  #s10-bgwrap { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  #s10-bg { position: absolute; left: -740px; top: 0; width: 2560px; height: 1920px; transform-origin: 1280px 760px; }
+  #s10-plinth { top: 700px; height: 1220px; }
+  #s10-pool { position: absolute; left: 30px; top: 960px; width: 1020px; height: 290px; border-radius: 50%; background: radial-gradient(closest-side, rgba(197, 163, 107, 0.28), rgba(182, 92, 56, 0.08) 60%, rgba(182, 92, 56, 0)); }
+  #s10-kick { top: 372px; }
+  #s10-line { top: 412px; font-size: 58px; }
+  #s10-print { left: 540px; top: 560px; width: 350px; height: 233px; }
+  #s10-maq { left: 92px; top: 700px; width: 300px; height: 428px; }
+  #s10-maq-sh { left: 84px; top: 1100px; width: 330px; height: 44px; }
+  #s10-fig { left: 418px; top: 812px; width: 168px; height: 318px; }
+  #s10-fig-sh { left: 400px; top: 1104px; width: 210px; height: 38px; }
+  #s10-bell { left: 690px; top: 850px; width: 140px; height: 278px; }
+  #s10-bell-sh { left: 668px; top: 1104px; width: 190px; height: 36px; }
+  #s10-card { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s10-brand { position: absolute; left: 120px; top: 520px; width: 780px; font: 700 118px/1 "Cormorant", serif; letter-spacing: 0.16em; color: #191817; }
+  #s10-tagline { position: absolute; left: 120px; top: 668px; width: 780px; font: italic 500 54px/1.1 "Cormorant", serif; color: #873c30; }
+  #s10-rule { left: 120px; top: 764px; width: 260px; background: #873c30; }
+  #s10-ref { position: absolute; left: 120px; top: 800px; width: 660px; font: 500 28px/1.32 "InterC", sans-serif; color: #2c231d; }
+  #s10-ref b { font-weight: 700; color: #191817; }
+  #s10-credits { left: 120px; top: 1262px; width: 760px; white-space: normal; color: rgba(44, 35, 29, 0.85); text-shadow: none; }
+  #s10-edge { position: absolute; top: 0; left: 0; width: 70px; height: 1920px; background: linear-gradient(90deg, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0)); }
+</style>
+
+<!-- A. composición final: paisaje lacustre, arquitectura circular, cerámica y metal -->
+<div id="s10-scene" class="layer">
+  <div id="s10-bgwrap"><img id="s10-bg" src="assets/img/fotos/patzcuaro_sunset.jpg" alt="Lago de Pátzcuaro al atardecer" /></div>
+  <div class="scrim-top" style="height: 700px"></div>
+  <div class="scrim-top" style="height: 640px; opacity: 0.7"></div>
+  <div id="s10-plinth" class="plinth"></div>
+  <div id="s10-pool"></div>
+  <div id="s10-kick" class="kicker">Occidente de México</div>
+  <div id="s10-line" class="sub">del Clásico al Posclásico</div>
+  <div id="s10-print" class="print"><img src="assets/img/fotos/guachis_c4_above.jpg" alt="Guachimontones, círculo 4" /></div>
+  <div id="s10-maq-sh" class="shadow"></div>
+  <div id="s10-maq" class="piece"><img src="assets/img/piezas/nayarit_house_cma.webp" alt="Maqueta de Nayarit" /></div>
+  <div id="s10-fig-sh" class="shadow"></div>
+  <div id="s10-fig" class="piece"><img src="assets/img/piezas/jalisco_seated_m.webp" alt="Figura de Jalisco" /></div>
+  <div id="s10-bell-sh" class="shadow"></div>
+  <div id="s10-bell" class="piece"><img src="assets/img/piezas/bell_snakes_met.webp" alt="Cascabel de cobre" /></div>
+  <div id="s10-cr" class="credit" data-layout-ignore style="left: 120px; top: 1262px; width: 760px; white-space: normal">Lago de Pátzcuaro · V of Vivaldi · CC BY-SA 4.0 · Guachimontones · Tlatollotl · CC BY-SA 4.0 · Maqueta, Nayarit y figura, Jalisco: Cleveland Museum of Art (CC0) · Cascabel: The Met (CC0)</div>
+</div>
+
+<!-- B. tarjeta final -->
+<div id="s10-card" class="paper-light">
+  <div id="s10-brand">CHRONAX</div>
+  <div id="s10-tagline">Explorando la historia de México</div>
+  <div id="s10-rule" class="rule"></div>
+  <div id="s10-ref"><b>Fuente:</b> Fernán González de la Vara, «El occidente durante el Clásico» (pp. 103–106) y «El occidente en el Postclásico» (pp. 194–197), en Linda Manzanilla y Leonardo López Luján (coords.), <i>Atlas histórico de Mesoamérica</i>, México, Larousse, 1990.</div>
+  <div id="s10-credits" class="credit" data-layout-ignore>Narración sintética (es-MX). Música original y efectos generados para este video. Imágenes de museos (CC0 y dominio público) y de Wikimedia Commons (CC BY y CC BY-SA); créditos completos en el registro de fuentes.</div>
+</div>
+<div id="s10-edge"></div>
+
+<script>
+      // A. el paisaje y las piezas llegan escalonados
+      tl.fromTo("#s10-bg", { scale: 1.0 }, { scale: 1.06, duration: 7.4, ease: "none" }, 0);
+      tl.fromTo("#s10-scene", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.5, ease: "power2.out" }, 0);
+      show("#s10-kick", 0.4, 0.3);
+      wordsIn("#s10-line", 0.6);
+      tl.fromTo("#s10-print", { autoAlpha: 0, y: -80, rotation: -9 }, { autoAlpha: 1, y: 0, rotation: -3, duration: 0.5, ease: "power3.out" }, 0.7);
+      const pc = (p, sh, at) => {
+        tl.fromTo(p, { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, duration: 0.7, ease: "expo.out" }, at);
+        tl.fromTo(sh, { opacity: 0 }, { opacity: 1, duration: 0.5 }, at);
+      };
+      pc("#s10-maq", "#s10-maq-sh", 1.2);
+      pc("#s10-fig", "#s10-fig-sh", 1.6);
+      pc("#s10-bell", "#s10-bell-sh", 2.0);
+      show("#s10-cr", 2.4, 0.4);
+
+      // B. la tarjeta entra como una página que se vuelve
+      const c0 = 7.0;
+      tl.fromTo("#s10-card", { clipPath: "inset(0px 0px 0px 1080px)" }, { clipPath: "inset(0px 0px 0px 0px)", duration: 0.8, ease: "power2.inOut" }, c0);
+      tl.fromTo("#s10-edge", { x: 1080, opacity: 1 }, { x: -70, duration: 0.8, ease: "power2.inOut" }, c0);
+      tl.set("#s10-edge", { opacity: 0 }, c0 + 0.8);
+      tl.set("#s10-scene", { autoAlpha: 0 }, c0 + 0.85);
+      tl.fromTo("#s10-brand", { opacity: 0, y: 18, filter: "blur(10px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.8, ease: "power3.out" }, c0 + 0.6);
+      show("#s10-tagline", c0 + 1.0, 0.4, { filter: "blur(6px)" }, "power2.out");
+      tl.fromTo("#s10-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "power3.out" }, c0 + 1.2);
+      show("#s10-ref", c0 + 1.35, 0.4);
+      show("#s10-credits", c0 + 1.5, 0.4);
+      tl.set({}, {}, {{DUR}});
+</script>

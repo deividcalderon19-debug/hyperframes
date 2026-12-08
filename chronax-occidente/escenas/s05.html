@@ -1,0 +1,94 @@
+<style>
+  #s05-maqwrap { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s05-maq { left: 300px; top: 470px; width: 480px; height: 613px; transform-origin: 52% 74%; }
+  #s05-plan { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #s05-kick { top: 372px; color: #873c30; }
+  #s05-head { top: 412px; font-size: 60px; color: #191817; }
+  #s05-tag { left: 120px; top: 500px; background: #873c30; color: #f1e6cf; }
+  .s05-pl { position: absolute; font: 600 28px/1.1 "InterC", sans-serif; color: #191817; white-space: nowrap; }
+  #s05-planart { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 540px 840px; }
+  #s05-photo { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  #s05-photo img { position: absolute; left: -1050px; top: -240px; width: 3264px; height: 2176px; transform-origin: 1590px 1114px; }
+  #s05-title { top: 392px; font-size: 112px; }
+  #s05-sub { top: 508px; }
+  #s05-gtag { left: 120px; top: 600px; }
+  #s05-cr { left: 120px; top: 1262px; }
+</style>
+
+<!-- A. continuación: la maqueta del final de s04 -->
+<div id="s05-maqwrap" class="paper-dark">
+  <div id="s05-maq" class="piece"><img src="assets/img/piezas/nayarit_house_group_lacma.webp" alt="Maqueta de Nayarit con figuras" /></div>
+</div>
+
+<!-- B. el patrón de las maquetas en planta (ilustración) -->
+<div id="s05-plan" class="paper-light">
+  <svg id="s05-planart" width="1080" height="1920" viewBox="0 0 1080 1920">
+    <g fill="none" stroke="#873c30">
+      <circle id="s05-plaza" class="draw" pathLength="100" cx="540" cy="840" r="190" stroke-width="5" />
+      <circle id="s05-plaza2" class="draw" pathLength="100" cx="540" cy="840" r="208" stroke-width="2" stroke-dasharray="4 8" />
+    </g>
+    <g id="s05-houses" fill="#c08a5e" stroke="#3a2a20" stroke-width="3">
+      <rect x="512" y="565" width="56" height="40" rx="4" />
+      <circle cx="720" cy="660" r="27" />
+      <rect x="775" y="812" width="40" height="56" rx="4" />
+      <circle cx="720" cy="1020" r="27" />
+      <rect x="512" y="1075" width="56" height="40" rx="4" />
+      <circle cx="360" cy="1020" r="27" />
+      <rect x="265" y="812" width="40" height="56" rx="4" />
+      <circle cx="360" cy="660" r="27" />
+    </g>
+    <g id="s05-mound" fill="#a46f47" stroke="#3a2a20" stroke-width="3">
+      <circle cx="540" cy="840" r="85" />
+      <circle cx="540" cy="840" r="61" fill="#b47c52" />
+      <circle cx="540" cy="840" r="37" fill="#c49064" />
+      <circle cx="540" cy="840" r="15" fill="#d4a476" />
+    </g>
+  </svg>
+  <div class="headband"></div>
+  <div id="s05-kick" class="kicker">Reconstrucción ilustrativa</div>
+  <div id="s05-head" class="title">casas en torno a una plaza circular</div>
+  <div id="s05-l-casas" class="s05-pl" style="left: 596px; top: 568px">casas</div>
+  <div id="s05-l-plaza" class="s05-pl" style="left: 128px; top: 700px">plaza circular</div>
+  <div id="s05-l-mont" class="s05-pl" style="left: 424px; top: 944px">montículo central</div>
+</div>
+
+<!-- C. Guachimontones: el sitio fotografiado desde un cerro cercano -->
+<div id="s05-photo">
+  <img src="assets/img/fotos/guachis_c2_above.jpg" alt="Guachimontones, círculo 2" />
+  <div class="scrim-top" style="height: 760px"></div>
+  <div id="s05-title" class="title">TEUCHITLÁN</div>
+  <div id="s05-sub" class="sub">Arquitectura circular</div>
+  <div id="s05-gtag" class="tag">Guachimontones, fines del Clásico</div>
+  <div id="s05-cr" class="credit" data-layout-ignore>Guachimontones, círculo 2 · Tlatollotl · CC BY-SA 4.0</div>
+</div>
+
+<script>
+      // A. la maqueta queda como la dejó s04 y se funde con la planta
+      tl.fromTo("#s05-maq", { scale: 1.55 }, { scale: 1.75, duration: 1.1, ease: "power1.out" }, 0);
+      tl.fromTo("#s05-plan", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.6, ease: "power2.inOut" }, 0.5);
+      tl.set("#s05-maqwrap", { autoAlpha: 0 }, 1.15);
+      show("#s05-kick", 0.7, 0.3);
+      wordsIn("#s05-head", 0.8);
+      
+      // casas, plaza circular y montículo central, cada uno con su palabra
+      tl.fromTo("#s05-houses > *", { opacity: 0, scale: 0.6, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.35, stagger: 0.06, ease: "back.out(1.5)" }, {{W:casas}} - 0.05);
+      show("#s05-l-casas", {{W:casas}} + 0.1, 0.3, { y: 8 });
+      draw("#s05-plaza", {{W:plazas}} - 0.1, 0.9);
+      draw("#s05-plaza2", {{W:plazas}} + 0.1, 0.9);
+      show("#s05-l-plaza", {{W:plazas}} + 0.2, 0.3, { y: 8 });
+      tl.fromTo("#s05-mound > *", { opacity: 0, scale: 0.4, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.5, stagger: 0.08, ease: "power3.out" }, {{W:montículo}} - 0.1);
+      show("#s05-l-mont", {{W:montículo}} + 0.15, 0.3, { y: 8 });
+
+      // la planta se tiende sobre el sitio real: se aplana a la vista oblicua de la foto y se funde con ella
+      const lay = 4.6;
+      hide("#s05-kick, #s05-head, .s05-pl", lay - 0.3, 0.25);
+      tl.fromTo("#s05-photo", { autoAlpha: 0 }, { autoAlpha: 1, duration: 1.0, ease: "power2.inOut" }, lay + 0.2);
+      tl.fromTo("#s05-photo img", { scale: 1.0 }, { scale: 1.06, duration: {{DUR}} - lay, ease: "none" }, lay);
+      tl.to("#s05-planart", { scaleX: 4.7, scaleY: 0.95, y: 33, duration: 1.4, ease: "power2.inOut" }, lay - 0.1);
+      tl.set("#s05-plan", { autoAlpha: 0 }, lay + 1.3);
+      show("#s05-gtag", {{W:fines}}, 0.3, { y: 8 });
+      tl.fromTo("#s05-title", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, {{W:guachimontones}} + 0.2);
+      show("#s05-sub", {{W:Teuchitlán}} - 0.05, 0.3, { filter: "blur(6px)" }, "power2.out");
+      show("#s05-cr", lay + 1.0, 0.3);
+      tl.set({}, {}, {{DUR}});
+</script>

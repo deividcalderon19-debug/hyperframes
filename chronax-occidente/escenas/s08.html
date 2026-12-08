@@ -1,0 +1,111 @@
+<style>
+  #s08-cam { width: 3059px; height: 2879px; }
+  .s08-sl { position: absolute; font: 600 68px/1 "InterC", sans-serif; letter-spacing: 0.12em; text-transform: uppercase; color: #ecd08f; white-space: nowrap; text-shadow: 0 4px 18px rgba(10, 10, 9, 0.95), 0 0 4px rgba(10, 10, 9, 0.9); }
+  #s08-kick { top: 372px; }
+  #s08-sen { position: absolute; left: 120px; top: 408px; font: 600 70px/1 "Cormorant", serif; letter-spacing: 0.3em; color: #f1e6cf; white-space: nowrap; text-shadow: 0 3px 16px rgba(10, 10, 9, 0.95); }
+  #s08-sen2 { left: 120px; top: 486px; width: 780px; font-size: 40px; }
+  #s08-states-note { left: 120px; top: 408px; }
+  .s08-lab { position: absolute; font: 600 30px/1.1 "InterC", sans-serif; color: #f1e6cf; white-space: nowrap; text-shadow: 0 2px 12px rgba(10, 10, 9, 0.95), 0 0 3px rgba(10, 10, 9, 0.9); }
+  .s08-lab.minor { font-weight: 500; color: #e2d6bb; }
+  .s08-lab.right { text-align: right; }
+  #s08-ph1 { left: 580px; top: 404px; width: 310px; height: 205px; }
+  #s08-ph2 { left: 580px; top: 404px; width: 310px; height: 232px; }
+  #s08-stat { position: absolute; left: 560px; top: 392px; width: 330px; text-align: right; }
+  #s08-num { font: 700 120px/1 "Cormorant", serif; color: #f1e6cf; text-shadow: 0 3px 16px rgba(10, 10, 9, 0.9); }
+  #s08-num-l { font: 600 28px/1.25 "InterC", sans-serif; color: #e0c287; text-shadow: 0 2px 10px rgba(10, 10, 9, 0.9); }
+</style>
+
+<div class="layer paper-dark"></div>
+<div id="s08-cam" class="cam">
+  <img class="map" src="assets/maps/west_relief.jpg" width="3059" height="2879" alt="Relieve del Occidente de México" />
+  <svg width="3059" height="2879" viewBox="0 0 3059 2879">
+    <g fill="#c5a36b" fill-opacity="0.12" stroke="#ecd08f" stroke-width="5" stroke-linejoin="round">
+      <path id="s08-st-jal" d="{{D:west:states.Jalisco}}" />
+      <path id="s08-st-col" d="{{D:west:states.Colima}}" />
+      <path id="s08-st-nay" d="{{D:west:states.Nayarit}}" />
+      <path id="s08-st-sin" d="{{D:west:states.Sinaloa}}" />
+    </g>
+  </svg>
+  <div id="s08-l-jal" class="s08-sl" style="left: 1240px; top: 1150px">Jalisco</div>
+  <div id="s08-l-col" class="s08-sl" style="left: 930px; top: 1990px">Colima</div>
+  <div id="s08-l-nay" class="s08-sl" style="left: 600px; top: 760px">Nayarit</div>
+  <div id="s08-l-sin" class="s08-sl" style="left: 160px; top: 380px">Sinaloa</div>
+</div>
+<div class="scrim-top" style="height: 640px"></div>
+
+<div id="s08-kick" class="kicker">Posclásico · Occidente</div>
+<div id="s08-states-note" class="note">estados actuales</div>
+<div id="s08-sen">SEÑORÍOS</div>
+<div id="s08-sen2" class="sub">y cacicazgos de poca extensión</div>
+
+<div id="s08-pin-ama" class="pin" style="left: 276px; top: 479px"></div>
+<div id="s08-pin-ixt" class="pin" style="left: 472px; top: 661px"></div>
+<div id="s08-pin-chn" class="pin" style="left: 621px; top: 1081px"></div>
+<div id="s08-pin-aut" class="pin small" style="left: 472px; top: 966px"></div>
+<div id="s08-pin-tam" class="pin small" style="left: 725px; top: 988px"></div>
+<div id="s08-l-ama" class="s08-lab" style="left: 300px; top: 462px">Amapa</div>
+<div id="s08-l-ixt" class="s08-lab" style="left: 496px; top: 644px">Ixtlán del Río</div>
+<div id="s08-l-chn" class="s08-lab right" style="left: 400px; top: 1064px; width: 196px">El Chanal</div>
+<div id="s08-l-aut" class="s08-lab minor right" style="left: 252px; top: 950px; width: 196px">Autlán</div>
+<div id="s08-l-tam" class="s08-lab minor right" style="left: 506px; top: 922px; width: 200px">Tamazula</div>
+
+<div id="s08-ph1" class="print"><img src="assets/img/fotos/ixtlan_round.jpg" alt="Ixtlán del Río, estructura circular" /></div>
+<div id="s08-ph2" class="print"><img src="assets/img/fotos/chanal_altares.jpg" alt="El Chanal, plaza de los altares" /></div>
+<div id="s08-cr1" class="credit" data-layout-ignore style="left: 580px; top: 620px">Ixtlán del Río: estructura circular · HJPD · CC BY-SA 3.0</div>
+<div id="s08-cr2" class="credit" data-layout-ignore style="left: 580px; top: 648px">El Chanal · Diegofotografy · CC BY-SA 3.0</div>
+
+<div id="s08-stat"><div id="s08-num">0</div><div id="s08-num-l">personas en los sitios mayores, según el autor</div></div>
+
+<script>
+      // cámara amplia para nombrar los estados actuales; luego se acerca a los señoríos
+      tl.fromTo("#s08-cam", cam(1060, 1300, 0.42, 540, 800), { ...cam(1050, 1260, 0.44, 540, 800), duration: 3.6, ease: "none" }, 0);
+      show("#s08-kick", 0.1, 0.3);
+      const st = (p, l, at) => {
+        tl.fromTo(p, { fillOpacity: 0, strokeOpacity: 0 }, { fillOpacity: 0.16, strokeOpacity: 1, duration: 0.35, ease: "power2.out" }, at);
+        show(l, at + 0.05, 0.3, { filter: "blur(6px)" }, "power2.out");
+      };
+      st("#s08-st-jal", "#s08-l-jal", {{W:Jalisco}} - 0.05);
+      st("#s08-st-col", "#s08-l-col", {{W:Colima}} - 0.05);
+      st("#s08-st-nay", "#s08-l-nay", {{W:Nayarit}} - 0.05);
+      st("#s08-st-sin", "#s08-l-sin", {{W:Sinaloa}} - 0.05);
+      show("#s08-states-note", {{W:Jalisco}} + 0.3, 0.3);
+
+      // señoríos: el rótulo de la región, como en el mapa del Atlas, y la cámara baja a los valles
+      const s0 = {{W:señoríos}} - 0.1;
+      hide("#s08-l-jal, #s08-l-col, #s08-l-nay, #s08-l-sin, #s08-states-note", s0 - 0.2, 0.25);
+      tl.to("#s08-st-jal, #s08-st-col, #s08-st-nay, #s08-st-sin", { fillOpacity: 0, strokeOpacity: 0.35, duration: 0.5 }, s0);
+      tl.to("#s08-cam", { ...cam(1003, 1439, 0.62, 500, 780), duration: 1.4, ease: "power2.inOut" }, s0);
+      tl.fromTo("#s08-sen", { opacity: 0, x: -14, filter: "blur(8px)" }, { opacity: 1, x: 0, filter: "blur(0px)", duration: 0.5, ease: "power3.out" }, s0);
+      show("#s08-sen2", {{W:cacicazgos}}, 0.3, { filter: "blur(6px)" }, "power2.out");
+
+      // los sitios mayores, cada uno cuando se nombra
+      hide("#s08-sen, #s08-sen2", {{W:mayores}} - 0.2, 0.25);
+      pinIn("#s08-pin-ama", {{W:Amapa}} - 0.1);
+      show("#s08-l-ama", {{W:Amapa}}, 0.25, { x: -8 });
+      pinIn("#s08-pin-ixt", {{W:Ixtlán}} - 0.1);
+      show("#s08-l-ixt", {{W:Ixtlán}}, 0.25, { x: -8 });
+      tl.fromTo("#s08-ph1", { autoAlpha: 0, y: -40, rotation: 6 }, { autoAlpha: 1, y: 0, rotation: 2, duration: 0.45, ease: "power3.out" }, {{W:Ixtlán}});
+      show("#s08-cr1", {{W:Ixtlán}} + 0.2, 0.25);
+      pinIn("#s08-pin-chn", {{W:Chanal}} - 0.1);
+      show("#s08-l-chn", {{W:Chanal}}, 0.25, { x: 8 });
+      hide("#s08-ph1, #s08-cr1", {{W:Chanal}} - 0.15, 0.2);
+      tl.fromTo("#s08-ph2", { autoAlpha: 0, y: -40, rotation: -6 }, { autoAlpha: 1, y: 0, rotation: -2, duration: 0.45, ease: "power3.out" }, {{W:Chanal}});
+      show("#s08-cr2", {{W:Chanal}} + 0.2, 0.25);
+      pinIn("#s08-pin-aut", {{W:Chanal}} + 0.45);
+      show("#s08-l-aut", {{W:Chanal}} + 0.5, 0.25, { x: 8 });
+      pinIn("#s08-pin-tam", {{W:Chanal}} + 0.65);
+      show("#s08-l-tam", {{W:Chanal}} + 0.7, 0.25, { x: 8 });
+
+      // hasta 5,000 personas: la cuenta llega al número cuando se dice
+      hide("#s08-ph2, #s08-cr2", {{W:cinco}} - 0.45, 0.2);
+      show("#s08-num-l", {{W:albergar}} - 0.2, 0.3, { y: 8 });
+      show("#s08-num", {{W:cinco}} - 0.3, 0.2);
+      const n = { v: 0 };
+      const numEl = document.querySelector("#s08-num");
+      tl.fromTo(n, { v: 0 }, { v: 5000, duration: 1.0, ease: "power2.out", onUpdate: () => { numEl.textContent = Math.round(n.v).toLocaleString("en-US"); } }, {{W:cinco}} - 0.3);
+
+      // salida: los rótulos se van antes del movimiento de s09
+      hide("#s08-stat, .s08-lab, #s08-kick", {{DUR}} - 0.22, 0.2);
+      hide("#s08-pin-ama, #s08-pin-ixt, #s08-pin-chn, #s08-pin-aut, #s08-pin-tam", {{DUR}} - 0.35, 0.25, { scale: 0.4 });
+      tl.set({}, {}, {{DUR}});
+</script>

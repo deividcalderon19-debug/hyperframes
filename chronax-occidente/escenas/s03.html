@@ -1,0 +1,93 @@
+<style>
+  #s03-cam { width: 3059px; height: 2879px; }
+  #s03-title { top: 392px; font-size: 112px; }
+  #s03-by { top: 512px; font-size: 38px; }
+  #s03-trio { position: absolute; left: 120px; top: 568px; width: 780px; font: 600 32px/1.2 "InterC", sans-serif; color: #efe4cc; text-shadow: 0 2px 10px rgba(10, 10, 9, 0.9); white-space: nowrap; }
+  #s03-trio .sep { color: #c5a36b; }
+  #s03-tag { left: 120px; top: 630px; }
+  .s03-zl { position: absolute; font: 700 32px/1.1 "InterC", sans-serif; white-space: nowrap; text-shadow: 0 2px 12px rgba(10, 10, 9, 0.95), 0 0 3px rgba(10, 10, 9, 0.9); }
+  #s03-mez { left: 826px; top: 876px; width: 118px; height: 220px; }
+  #s03-chu { left: 790px; top: 618px; width: 150px; height: 157px; }
+  #s03-note { left: 120px; top: 636px; width: 640px; color: #d8c9a8; }
+</style>
+
+<div class="layer paper-dark"></div>
+<div id="s03-cam" class="cam">
+  <img class="map" src="assets/maps/west_relief.jpg" width="3059" height="2879" alt="Relieve del Occidente de México" />
+  <svg width="3059" height="2879" viewBox="0 0 3059 2879">
+    <defs>
+      <pattern id="s03-hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+        <rect width="14" height="14" fill="none" />
+        <line x1="0" y1="0" x2="0" y2="14" stroke="#efe4cc" stroke-width="3" stroke-opacity="0.35" />
+      </pattern>
+    </defs>
+    <image id="s03-scan" href="assets/maps/atlas_p105_tinta.png" width="1039" height="1456" transform="matrix({{M:p105}})" />
+    <g id="s03-z-cal">
+      <path d="{{D:west:atlas.balsas_medio}}" fill="#b65c38" fill-opacity="0.5" stroke="#e08a62" stroke-width="5" stroke-dasharray="18 10" />
+      <path d="{{D:west:atlas.balsas_medio}}" fill="url(#s03-hatch)" />
+    </g>
+    <g id="s03-z-tum">
+      <path d="{{D:west:atlas.tumbas_de_tiro}}" fill="#c5a36b" fill-opacity="0.48" stroke="#e0c287" stroke-width="5" stroke-dasharray="18 10" />
+      <path d="{{D:west:atlas.tumbas_de_tiro}}" fill="url(#s03-hatch)" />
+    </g>
+    <g id="s03-z-baj">
+      <path d="{{D:west:atlas.bajio}}" fill="#8e9a62" fill-opacity="0.55" stroke="#b5c086" stroke-width="5" stroke-dasharray="18 10" />
+      <path d="{{D:west:atlas.bajio}}" fill="url(#s03-hatch)" />
+    </g>
+  </svg>
+</div>
+
+<div class="scrim-top" style="height: 720px"></div>
+<div id="s03-title" class="title">EL CLÁSICO</div>
+<div id="s03-by" class="sub">según Fernán González de la Vara</div>
+<div id="s03-trio"><span id="s03-t1">Tierra Caliente</span><span id="s03-s1" class="sep"> · </span><span id="s03-t2">Tumbas de Tiro</span><span id="s03-s2" class="sep"> · </span><span id="s03-t3">Bajío</span></div>
+<div id="s03-tag" class="tag">Mapa del Atlas, p. 105</div>
+
+<div id="s03-l-cal" class="s03-zl" style="left: 452px; top: 1010px; color: #f0a27c">Tierra Caliente</div>
+<div id="s03-l-tum" class="s03-zl" style="left: 150px; top: 720px; color: #ecd08f">Tumbas de Tiro</div>
+<div id="s03-l-baj" class="s03-zl" style="left: 640px; top: 788px; color: #cfd8a4">Bajío</div>
+
+<div id="s03-chu" class="piece"><img src="assets/img/piezas/chupicuaro_vessel.webp" alt="Vasija Chupícuaro" /></div>
+<div id="s03-mez" class="piece"><img src="assets/img/piezas/mezcala_axe.webp" alt="Figura-hacha Mezcala" /></div>
+<div id="s03-cr-chu" class="credit" data-layout-ignore style="left: 790px; top: 782px">Chupícuaro · Met (CC0)</div>
+<div id="s03-cr-mez" class="credit" data-layout-ignore style="left: 660px; top: 1102px; width: 300px; text-align: right">Mezcala, piedra · CMA (CC0)</div>
+<div id="s03-note" class="note">Extensión aproximada, redibujada del mapa del Atlas</div>
+
+<script>
+      // golpe de timbal en 0: el título está en pantalla en ese cuadro
+      tl.fromTo("#s03-title", { opacity: 0 }, { opacity: 1, duration: 0.01 }, 0);
+      tl.fromTo("#s03-title", { scale: 1.05, transformOrigin: "0% 50%" }, { scale: 1, duration: 0.6, ease: "power3.out" }, 0);
+      show("#s03-by", {{W:Fernán}}, 0.3, { filter: "blur(6px)" }, "power2.out");
+
+      // cámara: de la vista de s02 al encuadre de las tres zonas; luego quieta
+      tl.fromTo("#s03-cam", cam(1700, 1720, 0.585, 540, 740), { ...cam(1670, 1815, 0.46, 540, 840), duration: 1.4, ease: "power2.inOut" }, 0);
+
+      // el mapa de la p. 105 aparece alineado sobre el relieve y se desvanece cuando entran las zonas redibujadas
+      tl.fromTo("#s03-scan", { opacity: 0 }, { opacity: 0.92, duration: 0.6, ease: "power2.out" }, 1.5);
+      show("#s03-tag", 1.6, 0.3, { y: 8 });
+      tl.to("#s03-scan", { opacity: 0, duration: 0.9, ease: "power2.inOut" }, 4.4);
+      hide("#s03-tag", 4.6, 0.25);
+
+      // las tres tradiciones, cada una cuando se nombra
+      const zone = (z, l, t, at) => {
+        tl.fromTo(z, { opacity: 0 }, { opacity: 1, duration: 0.45, ease: "power2.out" }, at);
+        show(l, at + 0.1, 0.3, { filter: "blur(6px)" }, "power2.out");
+        tl.fromTo(t, { opacity: 0.0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.16, ease: "power2.out" }, at);
+      };
+      zone("#s03-z-cal", "#s03-l-cal", "#s03-t1", {{W:Caliente}} - 0.35);
+      tl.fromTo("#s03-s1", { opacity: 0 }, { opacity: 1, duration: 0.15 }, {{W:Caliente}} + 0.2);
+      zone("#s03-z-tum", "#s03-l-tum", "#s03-t2", {{W:Tumbas}});
+      tl.fromTo("#s03-s2", { opacity: 0 }, { opacity: 1, duration: 0.15 }, {{W:Tumbas}} + 0.3);
+      zone("#s03-z-baj", "#s03-l-baj", "#s03-t3", {{W:Bajío}} - 0.3);
+      show("#s03-note", {{W:Caliente}}, 0.4);
+      // piedra de Tierra Caliente y cerámica del Bajío
+      show("#s03-mez", {{W:Caliente}} + 0.1, 0.5, { y: 30 });
+      show("#s03-cr-mez", {{W:Caliente}} + 0.3, 0.3);
+      show("#s03-chu", {{W:Bajío}} - 0.25, 0.4, { y: 30 });
+      show("#s03-cr-chu", {{W:Bajío}} - 0.05, 0.25);
+
+      // salida: la cámara entra a la zona de las Tumbas de Tiro (continúa en s04 con un corte en movimiento)
+      hide("#s03-title, #s03-by, #s03-trio, .s03-zl, #s03-note, #s03-mez, #s03-chu, #s03-cr-chu, #s03-cr-mez", {{DUR}} - 0.2, 0.18);
+      tl.to("#s03-cam", { ...cam(1120, 1640, 1.0, 540, 800), filter: "blur(6px)", duration: 0.42, ease: "power3.in" }, {{DUR}} - 0.42);
+      tl.set({}, {}, {{DUR}});
+</script>

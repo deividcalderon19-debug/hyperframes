@@ -1,0 +1,3046 @@
+{
+ "total": 109.99,
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s01",
+   "title": "Introducción",
+   "file": "narracion/s01.mp3",
+   "file_start": 0.202,
+   "speech_start": 0.3,
+   "speech_end": 8.978,
+   "start": 0.0,
+   "end": 9.203,
+   "duration": 9.203
+  },
+  {
+   "id": "s02",
+   "title": "Geografía y paisaje",
+   "file": "narracion/s02.mp3",
+   "file_start": 9.33,
+   "speech_start": 9.428,
+   "speech_end": 18.987,
+   "start": 9.203,
+   "end": 19.337,
+   "duration": 10.134
+  },
+  {
+   "id": "s03",
+   "title": "El periodo Clásico",
+   "file": "narracion/s03.mp3",
+   "file_start": 19.589,
+   "speech_start": 19.687,
+   "speech_end": 27.353,
+   "start": 19.337,
+   "end": 27.578,
+   "duration": 8.241
+  },
+  {
+   "id": "s04",
+   "title": "La tradición de las Tumbas de Tiro",
+   "file": "narracion/s04.mp3",
+   "file_start": 27.705,
+   "speech_start": 27.803,
+   "speech_end": 40.288,
+   "start": 27.578,
+   "end": 40.513,
+   "duration": 12.935
+  },
+  {
+   "id": "s05",
+   "title": "Los Guachimontones",
+   "file": "narracion/s05.mp3",
+   "file_start": 40.64,
+   "speech_start": 40.738,
+   "speech_end": 50.616,
+   "start": 40.513,
+   "end": 50.966,
+   "duration": 10.453
+  },
+  {
+   "id": "s06",
+   "title": "La transición al Posclásico",
+   "file": "narracion/s06.mp3",
+   "file_start": 51.218,
+   "speech_start": 51.316,
+   "speech_end": 61.73,
+   "start": 50.966,
+   "end": 61.955,
+   "duration": 10.989
+  },
+  {
+   "id": "s07",
+   "title": "El desarrollo de la metalurgia",
+   "file": "narracion/s07.mp3",
+   "file_start": 62.082,
+   "speech_start": 62.18,
+   "speech_end": 72.011,
+   "start": 61.955,
+   "end": 72.236,
+   "duration": 10.281
+  },
+  {
+   "id": "s08",
+   "title": "Los señoríos occidentales",
+   "file": "narracion/s08.mp3",
+   "file_start": 72.363,
+   "speech_start": 72.461,
+   "speech_end": 85.184,
+   "start": 72.236,
+   "end": 85.409,
+   "duration": 13.173
+  },
+  {
+   "id": "s09",
+   "title": "El Estado purépecha",
+   "file": "narracion/s09.mp3",
+   "file_start": 85.536,
+   "speech_start": 85.634,
+   "speech_end": 99.334,
+   "start": 85.409,
+   "end": 99.684,
+   "duration": 14.275
+  },
+  {
+   "id": "s10",
+   "title": "Cierre",
+   "file": "narracion/s10.mp3",
+   "file_start": 99.936,
+   "speech_start": 100.034,
+   "speech_end": 107.141,
+   "start": 99.684,
+   "end": 109.99,
+   "duration": 10.306
+  }
+ ],
+ "words": [
+  {
+   "id": "s01w0",
+   "scene": "s01",
+   "text": "El",
+   "start": 0.3,
+   "end": 0.419
+  },
+  {
+   "id": "s01w1",
+   "scene": "s01",
+   "text": "Occidente",
+   "start": 0.431,
+   "end": 0.847,
+   "key": true,
+   "glue": true
+  },
+  {
+   "id": "s01w2",
+   "scene": "s01",
+   "text": "de",
+   "start": 0.859,
+   "end": 0.954,
+   "key": true,
+   "glue": true
+  },
+  {
+   "id": "s01w3",
+   "scene": "s01",
+   "text": "México",
+   "start": 0.966,
+   "end": 1.395,
+   "key": true
+  },
+  {
+   "id": "s01w4",
+   "scene": "s01",
+   "text": "fue",
+   "start": 1.407,
+   "end": 1.55
+  },
+  {
+   "id": "s01w5",
+   "scene": "s01",
+   "text": "escenario",
+   "start": 1.562,
+   "end": 2.014
+  },
+  {
+   "id": "s01w6",
+   "scene": "s01",
+   "text": "de",
+   "start": 2.026,
+   "end": 2.109
+  },
+  {
+   "id": "s01w7",
+   "scene": "s01",
+   "text": "sociedades",
+   "start": 2.121,
+   "end": 2.716
+  },
+  {
+   "id": "s01w8",
+   "scene": "s01",
+   "text": "con",
+   "start": 2.728,
+   "end": 2.871
+  },
+  {
+   "id": "s01w9",
+   "scene": "s01",
+   "text": "tradiciones",
+   "start": 2.883,
+   "end": 3.431
+  },
+  {
+   "id": "s01w10",
+   "scene": "s01",
+   "text": "culturales",
+   "start": 3.442,
+   "end": 4.002
+  },
+  {
+   "id": "s01w11",
+   "scene": "s01",
+   "text": "propias,",
+   "start": 4.014,
+   "end": 4.442
+  },
+  {
+   "id": "s01w12",
+   "scene": "s01",
+   "text": "distintas",
+   "start": 4.657,
+   "end": 5.109
+  },
+  {
+   "id": "s01w13",
+   "scene": "s01",
+   "text": "formas",
+   "start": 5.121,
+   "end": 5.419
+  },
+  {
+   "id": "s01w14",
+   "scene": "s01",
+   "text": "de",
+   "start": 5.431,
+   "end": 5.478
+  },
+  {
+   "id": "s01w15",
+   "scene": "s01",
+   "text": "organización",
+   "start": 5.49,
+   "end": 6.085
+  },
+  {
+   "id": "s01w16",
+   "scene": "s01",
+   "text": "política",
+   "start": 6.097,
+   "end": 6.621
+  },
+  {
+   "id": "s01w17",
+   "scene": "s01",
+   "text": "y",
+   "start": 6.633,
+   "end": 6.74
+  },
+  {
+   "id": "s01w18",
+   "scene": "s01",
+   "text": "una",
+   "start": 6.752,
+   "end": 6.859
+  },
+  {
+   "id": "s01w19",
+   "scene": "s01",
+   "text": "extraordinaria",
+   "start": 6.871,
+   "end": 7.621
+  },
+  {
+   "id": "s01w20",
+   "scene": "s01",
+   "text": "diversidad",
+   "start": 7.633,
+   "end": 8.228
+  },
+  {
+   "id": "s01w21",
+   "scene": "s01",
+   "text": "arqueológica.",
+   "start": 8.24,
+   "end": 8.978
+  },
+  {
+   "id": "s02w0",
+   "scene": "s02",
+   "text": "Sus",
+   "start": 9.428,
+   "end": 9.63
+  },
+  {
+   "id": "s02w1",
+   "scene": "s02",
+   "text": "montañas,",
+   "start": 9.642,
+   "end": 10.237
+  },
+  {
+   "id": "s02w2",
+   "scene": "s02",
+   "text": "valles,",
+   "start": 10.499,
+   "end": 10.975
+  },
+  {
+   "id": "s02w3",
+   "scene": "s02",
+   "text": "lagos",
+   "start": 11.285,
+   "end": 11.678
+  },
+  {
+   "id": "s02w4",
+   "scene": "s02",
+   "text": "y",
+   "start": 11.69,
+   "end": 11.761
+  },
+  {
+   "id": "s02w5",
+   "scene": "s02",
+   "text": "ríos",
+   "start": 11.773,
+   "end": 12.094
+  },
+  {
+   "id": "s02w6",
+   "scene": "s02",
+   "text": "favorecieron",
+   "start": 12.106,
+   "end": 12.678
+  },
+  {
+   "id": "s02w7",
+   "scene": "s02",
+   "text": "el",
+   "start": 12.69,
+   "end": 12.797
+  },
+  {
+   "id": "s02w8",
+   "scene": "s02",
+   "text": "desarrollo",
+   "start": 12.809,
+   "end": 13.285
+  },
+  {
+   "id": "s02w9",
+   "scene": "s02",
+   "text": "de",
+   "start": 13.297,
+   "end": 13.392
+  },
+  {
+   "id": "s02w10",
+   "scene": "s02",
+   "text": "culturas",
+   "start": 13.404,
+   "end": 13.82
+  },
+  {
+   "id": "s02w11",
+   "scene": "s02",
+   "text": "locales",
+   "start": 13.832,
+   "end": 14.285
+  },
+  {
+   "id": "s02w12",
+   "scene": "s02",
+   "text": "que,",
+   "start": 14.297,
+   "end": 14.463
+  },
+  {
+   "id": "s02w13",
+   "scene": "s02",
+   "text": "aunque",
+   "start": 14.678,
+   "end": 14.904
+  },
+  {
+   "id": "s02w14",
+   "scene": "s02",
+   "text": "compartían",
+   "start": 14.916,
+   "end": 15.511
+  },
+  {
+   "id": "s02w15",
+   "scene": "s02",
+   "text": "ciertas",
+   "start": 15.523,
+   "end": 15.916
+  },
+  {
+   "id": "s02w16",
+   "scene": "s02",
+   "text": "características,",
+   "start": 15.928,
+   "end": 16.785
+  },
+  {
+   "id": "s02w17",
+   "scene": "s02",
+   "text": "conservaron",
+   "start": 17.059,
+   "end": 17.606
+  },
+  {
+   "id": "s02w18",
+   "scene": "s02",
+   "text": "sus",
+   "start": 17.618,
+   "end": 17.82
+  },
+  {
+   "id": "s02w19",
+   "scene": "s02",
+   "text": "propias",
+   "start": 17.832,
+   "end": 18.19
+  },
+  {
+   "id": "s02w20",
+   "scene": "s02",
+   "text": "tradiciones.",
+   "start": 18.201,
+   "end": 18.987
+  },
+  {
+   "id": "s03w0",
+   "scene": "s03",
+   "text": "Para",
+   "start": 19.687,
+   "end": 19.806
+  },
+  {
+   "id": "s03w1",
+   "scene": "s03",
+   "text": "el",
+   "start": 19.818,
+   "end": 19.913
+  },
+  {
+   "id": "s03w2",
+   "scene": "s03",
+   "text": "Clásico,",
+   "start": 19.925,
+   "end": 20.413,
+   "key": true
+  },
+  {
+   "id": "s03w3",
+   "scene": "s03",
+   "text": "Fernán",
+   "start": 20.71,
+   "end": 21.044,
+   "glue": true
+  },
+  {
+   "id": "s03w4",
+   "scene": "s03",
+   "text": "González",
+   "start": 21.056,
+   "end": 21.508,
+   "glue": true
+  },
+  {
+   "id": "s03w5",
+   "scene": "s03",
+   "text": "de",
+   "start": 21.52,
+   "end": 21.591,
+   "glue": true
+  },
+  {
+   "id": "s03w6",
+   "scene": "s03",
+   "text": "la",
+   "start": 21.603,
+   "end": 21.699,
+   "glue": true
+  },
+  {
+   "id": "s03w7",
+   "scene": "s03",
+   "text": "Vara",
+   "start": 21.71,
+   "end": 21.901
+  },
+  {
+   "id": "s03w8",
+   "scene": "s03",
+   "text": "distingue",
+   "start": 21.913,
+   "end": 22.425
+  },
+  {
+   "id": "s03w9",
+   "scene": "s03",
+   "text": "tres",
+   "start": 22.437,
+   "end": 22.675
+  },
+  {
+   "id": "s03w10",
+   "scene": "s03",
+   "text": "tradiciones",
+   "start": 22.687,
+   "end": 23.246
+  },
+  {
+   "id": "s03w11",
+   "scene": "s03",
+   "text": "culturales:",
+   "start": 23.258,
+   "end": 23.901
+  },
+  {
+   "id": "s03w12",
+   "scene": "s03",
+   "text": "la",
+   "start": 24.163,
+   "end": 24.246
+  },
+  {
+   "id": "s03w13",
+   "scene": "s03",
+   "text": "de",
+   "start": 24.258,
+   "end": 24.389
+  },
+  {
+   "id": "s03w14",
+   "scene": "s03",
+   "text": "Tierra",
+   "start": 24.401,
+   "end": 24.663,
+   "key": true,
+   "glue": true
+  },
+  {
+   "id": "s03w15",
+   "scene": "s03",
+   "text": "Caliente,",
+   "start": 24.675,
+   "end": 25.151,
+   "key": true
+  },
+  {
+   "id": "s03w16",
+   "scene": "s03",
+   "text": "la",
+   "start": 25.437,
+   "end": 25.52
+  },
+  {
+   "id": "s03w17",
+   "scene": "s03",
+   "text": "de",
+   "start": 25.532,
+   "end": 25.615
+  },
+  {
+   "id": "s03w18",
+   "scene": "s03",
+   "text": "las",
+   "start": 25.627,
+   "end": 25.806
+  },
+  {
+   "id": "s03w19",
+   "scene": "s03",
+   "text": "Tumbas",
+   "start": 25.818,
+   "end": 26.115,
+   "key": true,
+   "glue": true
+  },
+  {
+   "id": "s03w20",
+   "scene": "s03",
+   "text": "de",
+   "start": 26.127,
+   "end": 26.246,
+   "key": true,
+   "glue": true
+  },
+  {
+   "id": "s03w21",
+   "scene": "s03",
+   "text": "Tiro",
+   "start": 26.258,
+   "end": 26.568,
+   "key": true
+  },
+  {
+   "id": "s03w22",
+   "scene": "s03",
+   "text": "y",
+   "start": 26.579,
+   "end": 26.639
+  },
+  {
+   "id": "s03w23",
+   "scene": "s03",
+   "text": "la",
+   "start": 26.651,
+   "end": 26.758
+  },
+  {
+   "id": "s03w24",
+   "scene": "s03",
+   "text": "del",
+   "start": 26.77,
+   "end": 26.901
+  },
+  {
+   "id": "s03w25",
+   "scene": "s03",
+   "text": "Bajío.",
+   "start": 26.913,
+   "end": 27.353,
+   "key": true
+  },
+  {
+   "id": "s04w0",
+   "scene": "s04",
+   "text": "Entre",
+   "start": 27.803,
+   "end": 28.041
+  },
+  {
+   "id": "s04w1",
+   "scene": "s04",
+   "text": "los",
+   "start": 28.053,
+   "end": 28.231
+  },
+  {
+   "id": "s04w2",
+   "scene": "s04",
+   "text": "años",
+   "start": 28.243,
+   "end": 28.481
+  },
+  {
+   "id": "s04w3",
+   "scene": "s04",
+   "text": "200",
+   "start": 28.493,
+   "end": 29.017,
+   "glue": true
+  },
+  {
+   "id": "s04w4",
+   "scene": "s04",
+   "text": "y",
+   "start": 29.029,
+   "end": 29.076,
+   "glue": true
+  },
+  {
+   "id": "s04w5",
+   "scene": "s04",
+   "text": "600",
+   "start": 29.088,
+   "end": 29.636
+  },
+  {
+   "id": "s04w6",
+   "scene": "s04",
+   "text": "después",
+   "start": 29.648,
+   "end": 29.945,
+   "glue": true
+  },
+  {
+   "id": "s04w7",
+   "scene": "s04",
+   "text": "de",
+   "start": 29.957,
+   "end": 30.017,
+   "glue": true
+  },
+  {
+   "id": "s04w8",
+   "scene": "s04",
+   "text": "Cristo,",
+   "start": 30.029,
+   "end": 30.422
+  },
+  {
+   "id": "s04w9",
+   "scene": "s04",
+   "text": "en",
+   "start": 30.636,
+   "end": 30.767
+  },
+  {
+   "id": "s04w10",
+   "scene": "s04",
+   "text": "Colima,",
+   "start": 30.779,
+   "end": 31.148
+  },
+  {
+   "id": "s04w11",
+   "scene": "s04",
+   "text": "Jalisco",
+   "start": 31.398,
+   "end": 31.803
+  },
+  {
+   "id": "s04w12",
+   "scene": "s04",
+   "text": "y",
+   "start": 31.815,
+   "end": 31.838
+  },
+  {
+   "id": "s04w13",
+   "scene": "s04",
+   "text": "Nayarit",
+   "start": 31.85,
+   "end": 32.303
+  },
+  {
+   "id": "s04w14",
+   "scene": "s04",
+   "text": "se",
+   "start": 32.315,
+   "end": 32.422
+  },
+  {
+   "id": "s04w15",
+   "scene": "s04",
+   "text": "desarrolló",
+   "start": 32.434,
+   "end": 32.957
+  },
+  {
+   "id": "s04w16",
+   "scene": "s04",
+   "text": "la",
+   "start": 32.969,
+   "end": 33.065
+  },
+  {
+   "id": "s04w17",
+   "scene": "s04",
+   "text": "tradición",
+   "start": 33.076,
+   "end": 33.6
+  },
+  {
+   "id": "s04w18",
+   "scene": "s04",
+   "text": "de",
+   "start": 33.612,
+   "end": 33.672
+  },
+  {
+   "id": "s04w19",
+   "scene": "s04",
+   "text": "las",
+   "start": 33.684,
+   "end": 33.874
+  },
+  {
+   "id": "s04w20",
+   "scene": "s04",
+   "text": "Tumbas",
+   "start": 33.886,
+   "end": 34.184,
+   "key": true,
+   "glue": true
+  },
+  {
+   "id": "s04w21",
+   "scene": "s04",
+   "text": "de",
+   "start": 34.195,
+   "end": 34.303,
+   "key": true,
+   "glue": true
+  },
+  {
+   "id": "s04w22",
+   "scene": "s04",
+   "text": "Tiro.",
+   "start": 34.315,
+   "end": 34.612,
+   "key": true
+  },
+  {
+   "id": "s04w23",
+   "scene": "s04",
+   "text": "Sus",
+   "start": 35.431,
+   "end": 35.622
+  },
+  {
+   "id": "s04w24",
+   "scene": "s04",
+   "text": "ofrendas",
+   "start": 35.634,
+   "end": 36.074
+  },
+  {
+   "id": "s04w25",
+   "scene": "s04",
+   "text": "incluían",
+   "start": 36.086,
+   "end": 36.586
+  },
+  {
+   "id": "s04w26",
+   "scene": "s04",
+   "text": "vasijas,",
+   "start": 36.598,
+   "end": 37.146
+  },
+  {
+   "id": "s04w27",
+   "scene": "s04",
+   "text": "figurillas",
+   "start": 37.443,
+   "end": 38.062
+  },
+  {
+   "id": "s04w28",
+   "scene": "s04",
+   "text": "y",
+   "start": 38.074,
+   "end": 38.11
+  },
+  {
+   "id": "s04w29",
+   "scene": "s04",
+   "text": "maquetas",
+   "start": 38.122,
+   "end": 38.562
+  },
+  {
+   "id": "s04w30",
+   "scene": "s04",
+   "text": "con",
+   "start": 38.574,
+   "end": 38.717
+  },
+  {
+   "id": "s04w31",
+   "scene": "s04",
+   "text": "escenas",
+   "start": 38.729,
+   "end": 39.157
+  },
+  {
+   "id": "s04w32",
+   "scene": "s04",
+   "text": "de",
+   "start": 39.169,
+   "end": 39.241
+  },
+  {
+   "id": "s04w33",
+   "scene": "s04",
+   "text": "la",
+   "start": 39.253,
+   "end": 39.36,
+   "glue": true
+  },
+  {
+   "id": "s04w34",
+   "scene": "s04",
+   "text": "vida",
+   "start": 39.372,
+   "end": 39.645,
+   "glue": true
+  },
+  {
+   "id": "s04w35",
+   "scene": "s04",
+   "text": "cotidiana.",
+   "start": 39.657,
+   "end": 40.288
+  },
+  {
+   "id": "s05w0",
+   "scene": "s05",
+   "text": "Las",
+   "start": 40.738,
+   "end": 40.904
+  },
+  {
+   "id": "s05w1",
+   "scene": "s05",
+   "text": "maquetas",
+   "start": 40.916,
+   "end": 41.321
+  },
+  {
+   "id": "s05w2",
+   "scene": "s05",
+   "text": "muestran",
+   "start": 41.333,
+   "end": 41.726
+  },
+  {
+   "id": "s05w3",
+   "scene": "s05",
+   "text": "casas",
+   "start": 41.738,
+   "end": 42.059
+  },
+  {
+   "id": "s05w4",
+   "scene": "s05",
+   "text": "en",
+   "start": 42.071,
+   "end": 42.202
+  },
+  {
+   "id": "s05w5",
+   "scene": "s05",
+   "text": "torno",
+   "start": 42.214,
+   "end": 42.452
+  },
+  {
+   "id": "s05w6",
+   "scene": "s05",
+   "text": "a",
+   "start": 42.464,
+   "end": 42.511
+  },
+  {
+   "id": "s05w7",
+   "scene": "s05",
+   "text": "plazas",
+   "start": 42.523,
+   "end": 42.821,
+   "glue": true
+  },
+  {
+   "id": "s05w8",
+   "scene": "s05",
+   "text": "circulares",
+   "start": 42.833,
+   "end": 43.38
+  },
+  {
+   "id": "s05w9",
+   "scene": "s05",
+   "text": "con",
+   "start": 43.392,
+   "end": 43.571
+  },
+  {
+   "id": "s05w10",
+   "scene": "s05",
+   "text": "un",
+   "start": 43.583,
+   "end": 43.69
+  },
+  {
+   "id": "s05w11",
+   "scene": "s05",
+   "text": "montículo",
+   "start": 43.702,
+   "end": 44.25,
+   "glue": true
+  },
+  {
+   "id": "s05w12",
+   "scene": "s05",
+   "text": "central.",
+   "start": 44.261,
+   "end": 44.726
+  },
+  {
+   "id": "s05w13",
+   "scene": "s05",
+   "text": "Ese",
+   "start": 45.557,
+   "end": 45.783
+  },
+  {
+   "id": "s05w14",
+   "scene": "s05",
+   "text": "patrón",
+   "start": 45.795,
+   "end": 46.14
+  },
+  {
+   "id": "s05w15",
+   "scene": "s05",
+   "text": "alcanzó",
+   "start": 46.152,
+   "end": 46.545
+  },
+  {
+   "id": "s05w16",
+   "scene": "s05",
+   "text": "su",
+   "start": 46.557,
+   "end": 46.676
+  },
+  {
+   "id": "s05w17",
+   "scene": "s05",
+   "text": "máxima",
+   "start": 46.688,
+   "end": 47.057
+  },
+  {
+   "id": "s05w18",
+   "scene": "s05",
+   "text": "expresión",
+   "start": 47.069,
+   "end": 47.569
+  },
+  {
+   "id": "s05w19",
+   "scene": "s05",
+   "text": "a",
+   "start": 47.58,
+   "end": 47.628
+  },
+  {
+   "id": "s05w20",
+   "scene": "s05",
+   "text": "fines",
+   "start": 47.64,
+   "end": 47.961
+  },
+  {
+   "id": "s05w21",
+   "scene": "s05",
+   "text": "del",
+   "start": 47.973,
+   "end": 48.116
+  },
+  {
+   "id": "s05w22",
+   "scene": "s05",
+   "text": "Clásico,",
+   "start": 48.128,
+   "end": 48.616,
+   "key": true
+  },
+  {
+   "id": "s05w23",
+   "scene": "s05",
+   "text": "en",
+   "start": 48.878,
+   "end": 48.973
+  },
+  {
+   "id": "s05w24",
+   "scene": "s05",
+   "text": "los",
+   "start": 48.985,
+   "end": 49.104
+  },
+  {
+   "id": "s05w25",
+   "scene": "s05",
+   "text": "guachimontones",
+   "start": 49.116,
+   "end": 49.866,
+   "key": true
+  },
+  {
+   "id": "s05w26",
+   "scene": "s05",
+   "text": "de",
+   "start": 49.878,
+   "end": 49.985
+  },
+  {
+   "id": "s05w27",
+   "scene": "s05",
+   "text": "Teuchitlán.",
+   "start": 49.997,
+   "end": 50.616,
+   "key": true
+  },
+  {
+   "id": "s06w0",
+   "scene": "s06",
+   "text": "Hacia",
+   "start": 51.316,
+   "end": 51.637
+  },
+  {
+   "id": "s06w1",
+   "scene": "s06",
+   "text": "el",
+   "start": 51.649,
+   "end": 51.744
+  },
+  {
+   "id": "s06w2",
+   "scene": "s06",
+   "text": "año",
+   "start": 51.756,
+   "end": 51.947
+  },
+  {
+   "id": "s06w3",
+   "scene": "s06",
+   "text": "900",
+   "start": 51.958,
+   "end": 52.577
+  },
+  {
+   "id": "s06w4",
+   "scene": "s06",
+   "text": "comienza",
+   "start": 52.589,
+   "end": 53.042
+  },
+  {
+   "id": "s06w5",
+   "scene": "s06",
+   "text": "el",
+   "start": 53.054,
+   "end": 53.137
+  },
+  {
+   "id": "s06w6",
+   "scene": "s06",
+   "text": "Posclásico.",
+   "start": 53.149,
+   "end": 53.875,
+   "key": true
+  },
+  {
+   "id": "s06w7",
+   "scene": "s06",
+   "text": "La",
+   "start": 54.694,
+   "end": 54.789
+  },
+  {
+   "id": "s06w8",
+   "scene": "s06",
+   "text": "desertificación",
+   "start": 54.801,
+   "end": 55.623
+  },
+  {
+   "id": "s06w9",
+   "scene": "s06",
+   "text": "empujó",
+   "start": 55.635,
+   "end": 56.004
+  },
+  {
+   "id": "s06w10",
+   "scene": "s06",
+   "text": "a",
+   "start": 56.016,
+   "end": 56.051
+  },
+  {
+   "id": "s06w11",
+   "scene": "s06",
+   "text": "los",
+   "start": 56.063,
+   "end": 56.242
+  },
+  {
+   "id": "s06w12",
+   "scene": "s06",
+   "text": "pueblos",
+   "start": 56.254,
+   "end": 56.527
+  },
+  {
+   "id": "s06w13",
+   "scene": "s06",
+   "text": "sedentarios",
+   "start": 56.539,
+   "end": 57.123
+  },
+  {
+   "id": "s06w14",
+   "scene": "s06",
+   "text": "del",
+   "start": 57.135,
+   "end": 57.289
+  },
+  {
+   "id": "s06w15",
+   "scene": "s06",
+   "text": "norte",
+   "start": 57.301,
+   "end": 57.587
+  },
+  {
+   "id": "s06w16",
+   "scene": "s06",
+   "text": "hacia",
+   "start": 57.599,
+   "end": 57.813
+  },
+  {
+   "id": "s06w17",
+   "scene": "s06",
+   "text": "el",
+   "start": 57.825,
+   "end": 57.908
+  },
+  {
+   "id": "s06w18",
+   "scene": "s06",
+   "text": "sur,",
+   "start": 57.92,
+   "end": 58.135
+  },
+  {
+   "id": "s06w19",
+   "scene": "s06",
+   "text": "y",
+   "start": 58.373,
+   "end": 58.42
+  },
+  {
+   "id": "s06w20",
+   "scene": "s06",
+   "text": "la",
+   "start": 58.432,
+   "end": 58.528
+  },
+  {
+   "id": "s06w21",
+   "scene": "s06",
+   "text": "frontera",
+   "start": 58.539,
+   "end": 58.908,
+   "glue": true
+  },
+  {
+   "id": "s06w22",
+   "scene": "s06",
+   "text": "mesoamericana",
+   "start": 58.92,
+   "end": 59.635
+  },
+  {
+   "id": "s06w23",
+   "scene": "s06",
+   "text": "se",
+   "start": 59.647,
+   "end": 59.778
+  },
+  {
+   "id": "s06w24",
+   "scene": "s06",
+   "text": "retrajo",
+   "start": 59.789,
+   "end": 60.242
+  },
+  {
+   "id": "s06w25",
+   "scene": "s06",
+   "text": "hasta",
+   "start": 60.254,
+   "end": 60.444
+  },
+  {
+   "id": "s06w26",
+   "scene": "s06",
+   "text": "el",
+   "start": 60.456,
+   "end": 60.551
+  },
+  {
+   "id": "s06w27",
+   "scene": "s06",
+   "text": "río",
+   "start": 60.563,
+   "end": 60.825,
+   "glue": true
+  },
+  {
+   "id": "s06w28",
+   "scene": "s06",
+   "text": "Lerma-Santiago.",
+   "start": 60.837,
+   "end": 61.73
+  },
+  {
+   "id": "s07w0",
+   "scene": "s07",
+   "text": "Otro",
+   "start": 62.18,
+   "end": 62.418
+  },
+  {
+   "id": "s07w1",
+   "scene": "s07",
+   "text": "cambio",
+   "start": 62.43,
+   "end": 62.739
+  },
+  {
+   "id": "s07w2",
+   "scene": "s07",
+   "text": "de",
+   "start": 62.751,
+   "end": 62.858
+  },
+  {
+   "id": "s07w3",
+   "scene": "s07",
+   "text": "gran",
+   "start": 62.87,
+   "end": 63.096
+  },
+  {
+   "id": "s07w4",
+   "scene": "s07",
+   "text": "importancia",
+   "start": 63.108,
+   "end": 63.775
+  },
+  {
+   "id": "s07w5",
+   "scene": "s07",
+   "text": "fue",
+   "start": 63.787,
+   "end": 64.001
+  },
+  {
+   "id": "s07w6",
+   "scene": "s07",
+   "text": "la",
+   "start": 64.013,
+   "end": 64.096
+  },
+  {
+   "id": "s07w7",
+   "scene": "s07",
+   "text": "metalurgia.",
+   "start": 64.108,
+   "end": 64.787,
+   "key": true
+  },
+  {
+   "id": "s07w8",
+   "scene": "s07",
+   "text": "Con",
+   "start": 65.606,
+   "end": 65.761
+  },
+  {
+   "id": "s07w9",
+   "scene": "s07",
+   "text": "cobre,",
+   "start": 65.772,
+   "end": 66.082
+  },
+  {
+   "id": "s07w10",
+   "scene": "s07",
+   "text": "oro",
+   "start": 66.38,
+   "end": 66.594
+  },
+  {
+   "id": "s07w11",
+   "scene": "s07",
+   "text": "y",
+   "start": 66.606,
+   "end": 66.665
+  },
+  {
+   "id": "s07w12",
+   "scene": "s07",
+   "text": "plata",
+   "start": 66.677,
+   "end": 67.023
+  },
+  {
+   "id": "s07w13",
+   "scene": "s07",
+   "text": "se",
+   "start": 67.034,
+   "end": 67.141
+  },
+  {
+   "id": "s07w14",
+   "scene": "s07",
+   "text": "hicieron",
+   "start": 67.153,
+   "end": 67.511
+  },
+  {
+   "id": "s07w15",
+   "scene": "s07",
+   "text": "cascabeles,",
+   "start": 67.522,
+   "end": 68.165
+  },
+  {
+   "id": "s07w16",
+   "scene": "s07",
+   "text": "orejeras",
+   "start": 68.403,
+   "end": 68.903
+  },
+  {
+   "id": "s07w17",
+   "scene": "s07",
+   "text": "y",
+   "start": 68.915,
+   "end": 68.951
+  },
+  {
+   "id": "s07w18",
+   "scene": "s07",
+   "text": "anillos,",
+   "start": 68.963,
+   "end": 69.451
+  },
+  {
+   "id": "s07w19",
+   "scene": "s07",
+   "text": "pero",
+   "start": 69.713,
+   "end": 69.88
+  },
+  {
+   "id": "s07w20",
+   "scene": "s07",
+   "text": "también",
+   "start": 69.892,
+   "end": 70.272
+  },
+  {
+   "id": "s07w21",
+   "scene": "s07",
+   "text": "hachas,",
+   "start": 70.284,
+   "end": 70.653
+  },
+  {
+   "id": "s07w22",
+   "scene": "s07",
+   "text": "agujas",
+   "start": 70.844,
+   "end": 71.344
+  },
+  {
+   "id": "s07w23",
+   "scene": "s07",
+   "text": "y",
+   "start": 71.356,
+   "end": 71.391
+  },
+  {
+   "id": "s07w24",
+   "scene": "s07",
+   "text": "anzuelos.",
+   "start": 71.403,
+   "end": 72.011
+  },
+  {
+   "id": "s08w0",
+   "scene": "s08",
+   "text": "En",
+   "start": 72.461,
+   "end": 72.615
+  },
+  {
+   "id": "s08w1",
+   "scene": "s08",
+   "text": "Jalisco,",
+   "start": 72.627,
+   "end": 73.127
+  },
+  {
+   "id": "s08w2",
+   "scene": "s08",
+   "text": "Colima,",
+   "start": 73.353,
+   "end": 73.782
+  },
+  {
+   "id": "s08w3",
+   "scene": "s08",
+   "text": "Nayarit",
+   "start": 74.056,
+   "end": 74.52
+  },
+  {
+   "id": "s08w4",
+   "scene": "s08",
+   "text": "y",
+   "start": 74.532,
+   "end": 74.58
+  },
+  {
+   "id": "s08w5",
+   "scene": "s08",
+   "text": "el",
+   "start": 74.592,
+   "end": 74.687
+  },
+  {
+   "id": "s08w6",
+   "scene": "s08",
+   "text": "sur",
+   "start": 74.699,
+   "end": 74.889,
+   "glue": true
+  },
+  {
+   "id": "s08w7",
+   "scene": "s08",
+   "text": "de",
+   "start": 74.901,
+   "end": 74.972,
+   "glue": true
+  },
+  {
+   "id": "s08w8",
+   "scene": "s08",
+   "text": "Sinaloa",
+   "start": 74.984,
+   "end": 75.461
+  },
+  {
+   "id": "s08w9",
+   "scene": "s08",
+   "text": "subsistieron",
+   "start": 75.473,
+   "end": 76.115
+  },
+  {
+   "id": "s08w10",
+   "scene": "s08",
+   "text": "señoríos",
+   "start": 76.127,
+   "end": 76.746,
+   "key": true
+  },
+  {
+   "id": "s08w11",
+   "scene": "s08",
+   "text": "y",
+   "start": 76.758,
+   "end": 76.818
+  },
+  {
+   "id": "s08w12",
+   "scene": "s08",
+   "text": "cacicazgos",
+   "start": 76.83,
+   "end": 77.484
+  },
+  {
+   "id": "s08w13",
+   "scene": "s08",
+   "text": "de",
+   "start": 77.496,
+   "end": 77.592
+  },
+  {
+   "id": "s08w14",
+   "scene": "s08",
+   "text": "poca",
+   "start": 77.603,
+   "end": 77.842
+  },
+  {
+   "id": "s08w15",
+   "scene": "s08",
+   "text": "extensión.",
+   "start": 77.853,
+   "end": 78.449
+  },
+  {
+   "id": "s08w16",
+   "scene": "s08",
+   "text": "Los",
+   "start": 79.268,
+   "end": 79.434
+  },
+  {
+   "id": "s08w17",
+   "scene": "s08",
+   "text": "mayores,",
+   "start": 79.446,
+   "end": 79.97
+  },
+  {
+   "id": "s08w18",
+   "scene": "s08",
+   "text": "como",
+   "start": 80.232,
+   "end": 80.446
+  },
+  {
+   "id": "s08w19",
+   "scene": "s08",
+   "text": "Amapa,",
+   "start": 80.458,
+   "end": 80.815
+  },
+  {
+   "id": "s08w20",
+   "scene": "s08",
+   "text": "Ixtlán",
+   "start": 81.089,
+   "end": 81.53,
+   "glue": true
+  },
+  {
+   "id": "s08w21",
+   "scene": "s08",
+   "text": "del",
+   "start": 81.542,
+   "end": 81.696,
+   "glue": true
+  },
+  {
+   "id": "s08w22",
+   "scene": "s08",
+   "text": "Río",
+   "start": 81.708,
+   "end": 81.994
+  },
+  {
+   "id": "s08w23",
+   "scene": "s08",
+   "text": "o",
+   "start": 82.006,
+   "end": 82.101
+  },
+  {
+   "id": "s08w24",
+   "scene": "s08",
+   "text": "El",
+   "start": 82.113,
+   "end": 82.22,
+   "glue": true
+  },
+  {
+   "id": "s08w25",
+   "scene": "s08",
+   "text": "Chanal,",
+   "start": 82.232,
+   "end": 82.601
+  },
+  {
+   "id": "s08w26",
+   "scene": "s08",
+   "text": "podían",
+   "start": 82.899,
+   "end": 83.268
+  },
+  {
+   "id": "s08w27",
+   "scene": "s08",
+   "text": "albergar",
+   "start": 83.28,
+   "end": 83.696
+  },
+  {
+   "id": "s08w28",
+   "scene": "s08",
+   "text": "hasta",
+   "start": 83.708,
+   "end": 83.923
+  },
+  {
+   "id": "s08w29",
+   "scene": "s08",
+   "text": "cinco",
+   "start": 83.934,
+   "end": 84.244,
+   "glue": true
+  },
+  {
+   "id": "s08w30",
+   "scene": "s08",
+   "text": "mil",
+   "start": 84.256,
+   "end": 84.494,
+   "glue": true
+  },
+  {
+   "id": "s08w31",
+   "scene": "s08",
+   "text": "personas.",
+   "start": 84.506,
+   "end": 85.184
+  },
+  {
+   "id": "s09w0",
+   "scene": "s09",
+   "text": "En",
+   "start": 85.634,
+   "end": 85.741
+  },
+  {
+   "id": "s09w1",
+   "scene": "s09",
+   "text": "Michoacán,",
+   "start": 85.753,
+   "end": 86.229
+  },
+  {
+   "id": "s09w2",
+   "scene": "s09",
+   "text": "los",
+   "start": 86.526,
+   "end": 86.634
+  },
+  {
+   "id": "s09w3",
+   "scene": "s09",
+   "text": "purépechas",
+   "start": 86.646,
+   "end": 87.122,
+   "key": true
+  },
+  {
+   "id": "s09w4",
+   "scene": "s09",
+   "text": "crearon",
+   "start": 87.134,
+   "end": 87.491
+  },
+  {
+   "id": "s09w5",
+   "scene": "s09",
+   "text": "un",
+   "start": 87.503,
+   "end": 87.61
+  },
+  {
+   "id": "s09w6",
+   "scene": "s09",
+   "text": "gran",
+   "start": 87.622,
+   "end": 87.812
+  },
+  {
+   "id": "s09w7",
+   "scene": "s09",
+   "text": "poder",
+   "start": 87.824,
+   "end": 88.074
+  },
+  {
+   "id": "s09w8",
+   "scene": "s09",
+   "text": "militar",
+   "start": 88.086,
+   "end": 88.455
+  },
+  {
+   "id": "s09w9",
+   "scene": "s09",
+   "text": "en",
+   "start": 88.467,
+   "end": 88.598
+  },
+  {
+   "id": "s09w10",
+   "scene": "s09",
+   "text": "torno",
+   "start": 88.61,
+   "end": 88.943
+  },
+  {
+   "id": "s09w11",
+   "scene": "s09",
+   "text": "al",
+   "start": 88.955,
+   "end": 89.062
+  },
+  {
+   "id": "s09w12",
+   "scene": "s09",
+   "text": "lago",
+   "start": 89.074,
+   "end": 89.312,
+   "glue": true
+  },
+  {
+   "id": "s09w13",
+   "scene": "s09",
+   "text": "de",
+   "start": 89.324,
+   "end": 89.431,
+   "glue": true
+  },
+  {
+   "id": "s09w14",
+   "scene": "s09",
+   "text": "Pátzcuaro,",
+   "start": 89.443,
+   "end": 89.955
+  },
+  {
+   "id": "s09w15",
+   "scene": "s09",
+   "text": "con",
+   "start": 90.205,
+   "end": 90.384
+  },
+  {
+   "id": "s09w16",
+   "scene": "s09",
+   "text": "tres",
+   "start": 90.396,
+   "end": 90.598
+  },
+  {
+   "id": "s09w17",
+   "scene": "s09",
+   "text": "sedes:",
+   "start": 90.61,
+   "end": 91.003
+  },
+  {
+   "id": "s09w18",
+   "scene": "s09",
+   "text": "Tzintzuntzan,",
+   "start": 91.3,
+   "end": 91.943
+  },
+  {
+   "id": "s09w19",
+   "scene": "s09",
+   "text": "Ihuatzio",
+   "start": 92.217,
+   "end": 92.753
+  },
+  {
+   "id": "s09w20",
+   "scene": "s09",
+   "text": "y",
+   "start": 92.765,
+   "end": 92.848
+  },
+  {
+   "id": "s09w21",
+   "scene": "s09",
+   "text": "Pátzcuaro.",
+   "start": 92.86,
+   "end": 93.467
+  },
+  {
+   "id": "s09w22",
+   "scene": "s09",
+   "text": "Al",
+   "start": 94.286,
+   "end": 94.441
+  },
+  {
+   "id": "s09w23",
+   "scene": "s09",
+   "text": "este,",
+   "start": 94.453,
+   "end": 94.738
+  },
+  {
+   "id": "s09w24",
+   "scene": "s09",
+   "text": "su",
+   "start": 95.036,
+   "end": 95.155
+  },
+  {
+   "id": "s09w25",
+   "scene": "s09",
+   "text": "conflicto",
+   "start": 95.167,
+   "end": 95.572
+  },
+  {
+   "id": "s09w26",
+   "scene": "s09",
+   "text": "con",
+   "start": 95.584,
+   "end": 95.715
+  },
+  {
+   "id": "s09w27",
+   "scene": "s09",
+   "text": "el",
+   "start": 95.726,
+   "end": 95.822
+  },
+  {
+   "id": "s09w28",
+   "scene": "s09",
+   "text": "imperio",
+   "start": 95.834,
+   "end": 96.191,
+   "glue": true
+  },
+  {
+   "id": "s09w29",
+   "scene": "s09",
+   "text": "mexica",
+   "start": 96.203,
+   "end": 96.631
+  },
+  {
+   "id": "s09w30",
+   "scene": "s09",
+   "text": "seguía",
+   "start": 96.643,
+   "end": 97.012
+  },
+  {
+   "id": "s09w31",
+   "scene": "s09",
+   "text": "sin",
+   "start": 97.024,
+   "end": 97.191
+  },
+  {
+   "id": "s09w32",
+   "scene": "s09",
+   "text": "resolverse",
+   "start": 97.203,
+   "end": 97.75
+  },
+  {
+   "id": "s09w33",
+   "scene": "s09",
+   "text": "a",
+   "start": 97.762,
+   "end": 97.798
+  },
+  {
+   "id": "s09w34",
+   "scene": "s09",
+   "text": "la",
+   "start": 97.81,
+   "end": 97.917
+  },
+  {
+   "id": "s09w35",
+   "scene": "s09",
+   "text": "llegada",
+   "start": 97.929,
+   "end": 98.31
+  },
+  {
+   "id": "s09w36",
+   "scene": "s09",
+   "text": "de",
+   "start": 98.322,
+   "end": 98.417
+  },
+  {
+   "id": "s09w37",
+   "scene": "s09",
+   "text": "los",
+   "start": 98.429,
+   "end": 98.584
+  },
+  {
+   "id": "s09w38",
+   "scene": "s09",
+   "text": "españoles.",
+   "start": 98.596,
+   "end": 99.334
+  },
+  {
+   "id": "s10w0",
+   "scene": "s10",
+   "text": "La",
+   "start": 100.034,
+   "end": 100.153
+  },
+  {
+   "id": "s10w1",
+   "scene": "s10",
+   "text": "historia",
+   "start": 100.165,
+   "end": 100.534
+  },
+  {
+   "id": "s10w2",
+   "scene": "s10",
+   "text": "del",
+   "start": 100.546,
+   "end": 100.676
+  },
+  {
+   "id": "s10w3",
+   "scene": "s10",
+   "text": "Occidente",
+   "start": 100.688,
+   "end": 101.153,
+   "key": true,
+   "glue": true
+  },
+  {
+   "id": "s10w4",
+   "scene": "s10",
+   "text": "de",
+   "start": 101.165,
+   "end": 101.26,
+   "key": true,
+   "glue": true
+  },
+  {
+   "id": "s10w5",
+   "scene": "s10",
+   "text": "México",
+   "start": 101.272,
+   "end": 101.688,
+   "key": true
+  },
+  {
+   "id": "s10w6",
+   "scene": "s10",
+   "text": "nos",
+   "start": 101.7,
+   "end": 101.867
+  },
+  {
+   "id": "s10w7",
+   "scene": "s10",
+   "text": "permite",
+   "start": 101.879,
+   "end": 102.236
+  },
+  {
+   "id": "s10w8",
+   "scene": "s10",
+   "text": "comprender",
+   "start": 102.248,
+   "end": 102.712
+  },
+  {
+   "id": "s10w9",
+   "scene": "s10",
+   "text": "la",
+   "start": 102.724,
+   "end": 102.784
+  },
+  {
+   "id": "s10w10",
+   "scene": "s10",
+   "text": "diversidad",
+   "start": 102.796,
+   "end": 103.343
+  },
+  {
+   "id": "s10w11",
+   "scene": "s10",
+   "text": "de",
+   "start": 103.355,
+   "end": 103.426
+  },
+  {
+   "id": "s10w12",
+   "scene": "s10",
+   "text": "las",
+   "start": 103.438,
+   "end": 103.557
+  },
+  {
+   "id": "s10w13",
+   "scene": "s10",
+   "text": "sociedades",
+   "start": 103.569,
+   "end": 104.117
+  },
+  {
+   "id": "s10w14",
+   "scene": "s10",
+   "text": "prehispánicas",
+   "start": 104.129,
+   "end": 104.843
+  },
+  {
+   "id": "s10w15",
+   "scene": "s10",
+   "text": "y",
+   "start": 104.855,
+   "end": 104.903
+  },
+  {
+   "id": "s10w16",
+   "scene": "s10",
+   "text": "sus",
+   "start": 104.915,
+   "end": 105.105
+  },
+  {
+   "id": "s10w17",
+   "scene": "s10",
+   "text": "distintas",
+   "start": 105.117,
+   "end": 105.617
+  },
+  {
+   "id": "s10w18",
+   "scene": "s10",
+   "text": "formas",
+   "start": 105.629,
+   "end": 106.01
+  },
+  {
+   "id": "s10w19",
+   "scene": "s10",
+   "text": "de",
+   "start": 106.022,
+   "end": 106.093
+  },
+  {
+   "id": "s10w20",
+   "scene": "s10",
+   "text": "desarrollo",
+   "start": 106.105,
+   "end": 106.641
+  },
+  {
+   "id": "s10w21",
+   "scene": "s10",
+   "text": "cultural.",
+   "start": 106.653,
+   "end": 107.141
+  }
+ ],
+ "groups": [
+  {
+   "id": "g0",
+   "scene": "s01",
+   "words": [
+    "s01w0",
+    "s01w1",
+    "s01w2",
+    "s01w3",
+    "s01w4"
+   ],
+   "start": 0.24,
+   "end": 1.482,
+   "text": "El Occidente de México fue"
+  },
+  {
+   "id": "g1",
+   "scene": "s01",
+   "words": [
+    "s01w5",
+    "s01w6",
+    "s01w7",
+    "s01w8"
+   ],
+   "start": 1.502,
+   "end": 2.803,
+   "text": "escenario de sociedades con"
+  },
+  {
+   "id": "g2",
+   "scene": "s01",
+   "words": [
+    "s01w9",
+    "s01w10",
+    "s01w11"
+   ],
+   "start": 2.823,
+   "end": 4.562,
+   "text": "tradiciones culturales propias,"
+  },
+  {
+   "id": "g3",
+   "scene": "s01",
+   "words": [
+    "s01w12",
+    "s01w13",
+    "s01w14",
+    "s01w15"
+   ],
+   "start": 4.597,
+   "end": 6.017,
+   "text": "distintas formas de organización"
+  },
+  {
+   "id": "g4",
+   "scene": "s01",
+   "words": [
+    "s01w16",
+    "s01w17",
+    "s01w18",
+    "s01w19"
+   ],
+   "start": 6.037,
+   "end": 7.553,
+   "text": "política y una extraordinaria"
+  },
+  {
+   "id": "g5",
+   "scene": "s01",
+   "words": [
+    "s01w20",
+    "s01w21"
+   ],
+   "start": 7.573,
+   "end": 9.098,
+   "text": "diversidad arqueológica."
+  },
+  {
+   "id": "g6",
+   "scene": "s02",
+   "words": [
+    "s02w0",
+    "s02w1",
+    "s02w2"
+   ],
+   "start": 9.368,
+   "end": 11.095,
+   "text": "Sus montañas, valles,"
+  },
+  {
+   "id": "g7",
+   "scene": "s02",
+   "words": [
+    "s02w3",
+    "s02w4",
+    "s02w5",
+    "s02w6",
+    "s02w7"
+   ],
+   "start": 11.225,
+   "end": 12.729,
+   "text": "lagos y ríos favorecieron el"
+  },
+  {
+   "id": "g8",
+   "scene": "s02",
+   "words": [
+    "s02w8",
+    "s02w9",
+    "s02w10",
+    "s02w11"
+   ],
+   "start": 12.749,
+   "end": 14.217,
+   "text": "desarrollo de culturas locales"
+  },
+  {
+   "id": "g9",
+   "scene": "s02",
+   "words": [
+    "s02w12",
+    "s02w13",
+    "s02w14",
+    "s02w15"
+   ],
+   "start": 14.237,
+   "end": 15.848,
+   "text": "que, aunque compartían ciertas"
+  },
+  {
+   "id": "g10",
+   "scene": "s02",
+   "words": [
+    "s02w16",
+    "s02w17",
+    "s02w18"
+   ],
+   "start": 15.868,
+   "end": 17.752,
+   "text": "características, conservaron sus"
+  },
+  {
+   "id": "g11",
+   "scene": "s02",
+   "words": [
+    "s02w19",
+    "s02w20"
+   ],
+   "start": 17.772,
+   "end": 19.107,
+   "text": "propias tradiciones."
+  },
+  {
+   "id": "g12",
+   "scene": "s03",
+   "words": [
+    "s03w0",
+    "s03w1",
+    "s03w2"
+   ],
+   "start": 19.627,
+   "end": 20.533,
+   "text": "Para el Clásico,"
+  },
+  {
+   "id": "g13",
+   "scene": "s03",
+   "words": [
+    "s03w3",
+    "s03w4",
+    "s03w5",
+    "s03w6",
+    "s03w7"
+   ],
+   "start": 20.65,
+   "end": 21.833,
+   "text": "Fernán González de la Vara"
+  },
+  {
+   "id": "g14",
+   "scene": "s03",
+   "words": [
+    "s03w8",
+    "s03w9",
+    "s03w10"
+   ],
+   "start": 21.853,
+   "end": 23.178,
+   "text": "distingue tres tradiciones"
+  },
+  {
+   "id": "g15",
+   "scene": "s03",
+   "words": [
+    "s03w11"
+   ],
+   "start": 23.198,
+   "end": 24.021,
+   "text": "culturales:"
+  },
+  {
+   "id": "g16",
+   "scene": "s03",
+   "words": [
+    "s03w12",
+    "s03w13",
+    "s03w14",
+    "s03w15"
+   ],
+   "start": 24.103,
+   "end": 25.271,
+   "text": "la de Tierra Caliente,"
+  },
+  {
+   "id": "g17",
+   "scene": "s03",
+   "words": [
+    "s03w16",
+    "s03w17",
+    "s03w18",
+    "s03w19",
+    "s03w20",
+    "s03w21"
+   ],
+   "start": 25.377,
+   "end": 26.499,
+   "text": "la de las Tumbas de Tiro"
+  },
+  {
+   "id": "g18",
+   "scene": "s03",
+   "words": [
+    "s03w22",
+    "s03w23",
+    "s03w24",
+    "s03w25"
+   ],
+   "start": 26.519,
+   "end": 27.473,
+   "text": "y la del Bajío."
+  },
+  {
+   "id": "g19",
+   "scene": "s04",
+   "words": [
+    "s04w0",
+    "s04w1",
+    "s04w2",
+    "s04w3",
+    "s04w4",
+    "s04w5"
+   ],
+   "start": 27.743,
+   "end": 29.568,
+   "text": "Entre los años 200 y 600"
+  },
+  {
+   "id": "g20",
+   "scene": "s04",
+   "words": [
+    "s04w6",
+    "s04w7",
+    "s04w8"
+   ],
+   "start": 29.588,
+   "end": 30.542,
+   "text": "después de Cristo,"
+  },
+  {
+   "id": "g21",
+   "scene": "s04",
+   "words": [
+    "s04w9",
+    "s04w10",
+    "s04w11",
+    "s04w12",
+    "s04w13"
+   ],
+   "start": 30.576,
+   "end": 32.235,
+   "text": "en Colima, Jalisco y Nayarit"
+  },
+  {
+   "id": "g22",
+   "scene": "s04",
+   "words": [
+    "s04w14",
+    "s04w15",
+    "s04w16",
+    "s04w17",
+    "s04w18"
+   ],
+   "start": 32.255,
+   "end": 33.604,
+   "text": "se desarrolló la tradición de"
+  },
+  {
+   "id": "g23",
+   "scene": "s04",
+   "words": [
+    "s04w19",
+    "s04w20",
+    "s04w21",
+    "s04w22"
+   ],
+   "start": 33.624,
+   "end": 34.732,
+   "text": "las Tumbas de Tiro."
+  },
+  {
+   "id": "g24",
+   "scene": "s04",
+   "words": [
+    "s04w23",
+    "s04w24",
+    "s04w25",
+    "s04w26"
+   ],
+   "start": 35.371,
+   "end": 37.266,
+   "text": "Sus ofrendas incluían vasijas,"
+  },
+  {
+   "id": "g25",
+   "scene": "s04",
+   "words": [
+    "s04w27",
+    "s04w28",
+    "s04w29",
+    "s04w30",
+    "s04w31"
+   ],
+   "start": 37.383,
+   "end": 39.089,
+   "text": "figurillas y maquetas con escenas"
+  },
+  {
+   "id": "g26",
+   "scene": "s04",
+   "words": [
+    "s04w32",
+    "s04w33",
+    "s04w34",
+    "s04w35"
+   ],
+   "start": 39.109,
+   "end": 40.408,
+   "text": "de la vida cotidiana."
+  },
+  {
+   "id": "g27",
+   "scene": "s05",
+   "words": [
+    "s05w0",
+    "s05w1",
+    "s05w2",
+    "s05w3",
+    "s05w4"
+   ],
+   "start": 40.678,
+   "end": 42.134,
+   "text": "Las maquetas muestran casas en"
+  },
+  {
+   "id": "g28",
+   "scene": "s05",
+   "words": [
+    "s05w5",
+    "s05w6",
+    "s05w7",
+    "s05w8",
+    "s05w9"
+   ],
+   "start": 42.154,
+   "end": 43.503,
+   "text": "torno a plazas circulares con"
+  },
+  {
+   "id": "g29",
+   "scene": "s05",
+   "words": [
+    "s05w10",
+    "s05w11",
+    "s05w12"
+   ],
+   "start": 43.523,
+   "end": 44.846,
+   "text": "un montículo central."
+  },
+  {
+   "id": "g30",
+   "scene": "s05",
+   "words": [
+    "s05w13",
+    "s05w14",
+    "s05w15",
+    "s05w16",
+    "s05w17"
+   ],
+   "start": 45.497,
+   "end": 46.989,
+   "text": "Ese patrón alcanzó su máxima"
+  },
+  {
+   "id": "g31",
+   "scene": "s05",
+   "words": [
+    "s05w18",
+    "s05w19",
+    "s05w20",
+    "s05w21",
+    "s05w22"
+   ],
+   "start": 47.009,
+   "end": 48.736,
+   "text": "expresión a fines del Clásico,"
+  },
+  {
+   "id": "g32",
+   "scene": "s05",
+   "words": [
+    "s05w23",
+    "s05w24",
+    "s05w25",
+    "s05w26"
+   ],
+   "start": 48.818,
+   "end": 49.917,
+   "text": "en los guachimontones de"
+  },
+  {
+   "id": "g33",
+   "scene": "s05",
+   "words": [
+    "s05w27"
+   ],
+   "start": 49.937,
+   "end": 50.736,
+   "text": "Teuchitlán."
+  },
+  {
+   "id": "g34",
+   "scene": "s06",
+   "words": [
+    "s06w0",
+    "s06w1",
+    "s06w2",
+    "s06w3",
+    "s06w4"
+   ],
+   "start": 51.256,
+   "end": 52.974,
+   "text": "Hacia el año 900 comienza"
+  },
+  {
+   "id": "g35",
+   "scene": "s06",
+   "words": [
+    "s06w5",
+    "s06w6"
+   ],
+   "start": 52.994,
+   "end": 53.995,
+   "text": "el Posclásico."
+  },
+  {
+   "id": "g36",
+   "scene": "s06",
+   "words": [
+    "s06w7",
+    "s06w8",
+    "s06w9",
+    "s06w10",
+    "s06w11"
+   ],
+   "start": 54.634,
+   "end": 56.174,
+   "text": "La desertificación empujó a los"
+  },
+  {
+   "id": "g37",
+   "scene": "s06",
+   "words": [
+    "s06w12",
+    "s06w13",
+    "s06w14",
+    "s06w15"
+   ],
+   "start": 56.194,
+   "end": 57.519,
+   "text": "pueblos sedentarios del norte"
+  },
+  {
+   "id": "g38",
+   "scene": "s06",
+   "words": [
+    "s06w16",
+    "s06w17",
+    "s06w18"
+   ],
+   "start": 57.539,
+   "end": 58.255,
+   "text": "hacia el sur,"
+  },
+  {
+   "id": "g39",
+   "scene": "s06",
+   "words": [
+    "s06w19",
+    "s06w20",
+    "s06w21",
+    "s06w22",
+    "s06w23"
+   ],
+   "start": 58.313,
+   "end": 59.709,
+   "text": "y la frontera mesoamericana se"
+  },
+  {
+   "id": "g40",
+   "scene": "s06",
+   "words": [
+    "s06w24",
+    "s06w25",
+    "s06w26",
+    "s06w27",
+    "s06w28"
+   ],
+   "start": 59.729,
+   "end": 61.85,
+   "text": "retrajo hasta el río Lerma-Santiago."
+  },
+  {
+   "id": "g41",
+   "scene": "s07",
+   "words": [
+    "s07w0",
+    "s07w1",
+    "s07w2",
+    "s07w3",
+    "s07w4"
+   ],
+   "start": 62.12,
+   "end": 63.707,
+   "text": "Otro cambio de gran importancia"
+  },
+  {
+   "id": "g42",
+   "scene": "s07",
+   "words": [
+    "s07w5",
+    "s07w6",
+    "s07w7"
+   ],
+   "start": 63.727,
+   "end": 64.907,
+   "text": "fue la metalurgia."
+  },
+  {
+   "id": "g43",
+   "scene": "s07",
+   "words": [
+    "s07w8",
+    "s07w9",
+    "s07w10",
+    "s07w11",
+    "s07w12"
+   ],
+   "start": 65.546,
+   "end": 66.954,
+   "text": "Con cobre, oro y plata"
+  },
+  {
+   "id": "g44",
+   "scene": "s07",
+   "words": [
+    "s07w13",
+    "s07w14",
+    "s07w15"
+   ],
+   "start": 66.974,
+   "end": 68.285,
+   "text": "se hicieron cascabeles,"
+  },
+  {
+   "id": "g45",
+   "scene": "s07",
+   "words": [
+    "s07w16",
+    "s07w17",
+    "s07w18"
+   ],
+   "start": 68.343,
+   "end": 69.571,
+   "text": "orejeras y anillos,"
+  },
+  {
+   "id": "g46",
+   "scene": "s07",
+   "words": [
+    "s07w19",
+    "s07w20",
+    "s07w21"
+   ],
+   "start": 69.653,
+   "end": 70.764,
+   "text": "pero también hachas,"
+  },
+  {
+   "id": "g47",
+   "scene": "s07",
+   "words": [
+    "s07w22",
+    "s07w23",
+    "s07w24"
+   ],
+   "start": 70.784,
+   "end": 72.131,
+   "text": "agujas y anzuelos."
+  },
+  {
+   "id": "g48",
+   "scene": "s08",
+   "words": [
+    "s08w0",
+    "s08w1",
+    "s08w2"
+   ],
+   "start": 72.401,
+   "end": 73.902,
+   "text": "En Jalisco, Colima,"
+  },
+  {
+   "id": "g49",
+   "scene": "s08",
+   "words": [
+    "s08w3",
+    "s08w4",
+    "s08w5",
+    "s08w6",
+    "s08w7",
+    "s08w8"
+   ],
+   "start": 73.996,
+   "end": 75.393,
+   "text": "Nayarit y el sur de Sinaloa"
+  },
+  {
+   "id": "g50",
+   "scene": "s08",
+   "words": [
+    "s08w9",
+    "s08w10",
+    "s08w11",
+    "s08w12"
+   ],
+   "start": 75.413,
+   "end": 77.416,
+   "text": "subsistieron señoríos y cacicazgos"
+  },
+  {
+   "id": "g51",
+   "scene": "s08",
+   "words": [
+    "s08w13",
+    "s08w14",
+    "s08w15"
+   ],
+   "start": 77.436,
+   "end": 78.569,
+   "text": "de poca extensión."
+  },
+  {
+   "id": "g52",
+   "scene": "s08",
+   "words": [
+    "s08w16",
+    "s08w17",
+    "s08w18",
+    "s08w19"
+   ],
+   "start": 79.208,
+   "end": 80.935,
+   "text": "Los mayores, como Amapa,"
+  },
+  {
+   "id": "g53",
+   "scene": "s08",
+   "words": [
+    "s08w20",
+    "s08w21",
+    "s08w22",
+    "s08w23",
+    "s08w24",
+    "s08w25"
+   ],
+   "start": 81.029,
+   "end": 82.721,
+   "text": "Ixtlán del Río o El Chanal,"
+  },
+  {
+   "id": "g54",
+   "scene": "s08",
+   "words": [
+    "s08w26",
+    "s08w27",
+    "s08w28",
+    "s08w29",
+    "s08w30",
+    "s08w31"
+   ],
+   "start": 82.839,
+   "end": 85.304,
+   "text": "podían albergar hasta cinco mil personas."
+  },
+  {
+   "id": "g55",
+   "scene": "s09",
+   "words": [
+    "s09w0",
+    "s09w1",
+    "s09w2",
+    "s09w3"
+   ],
+   "start": 85.574,
+   "end": 87.054,
+   "text": "En Michoacán, los purépechas"
+  },
+  {
+   "id": "g56",
+   "scene": "s09",
+   "words": [
+    "s09w4",
+    "s09w5",
+    "s09w6",
+    "s09w7",
+    "s09w8"
+   ],
+   "start": 87.074,
+   "end": 88.387,
+   "text": "crearon un gran poder militar"
+  },
+  {
+   "id": "g57",
+   "scene": "s09",
+   "words": [
+    "s09w9",
+    "s09w10",
+    "s09w11",
+    "s09w12",
+    "s09w13",
+    "s09w14"
+   ],
+   "start": 88.407,
+   "end": 90.075,
+   "text": "en torno al lago de Pátzcuaro,"
+  },
+  {
+   "id": "g58",
+   "scene": "s09",
+   "words": [
+    "s09w15",
+    "s09w16",
+    "s09w17"
+   ],
+   "start": 90.145,
+   "end": 91.123,
+   "text": "con tres sedes:"
+  },
+  {
+   "id": "g59",
+   "scene": "s09",
+   "words": [
+    "s09w18",
+    "s09w19",
+    "s09w20"
+   ],
+   "start": 91.24,
+   "end": 92.78,
+   "text": "Tzintzuntzan, Ihuatzio y"
+  },
+  {
+   "id": "g60",
+   "scene": "s09",
+   "words": [
+    "s09w21"
+   ],
+   "start": 92.8,
+   "end": 93.587,
+   "text": "Pátzcuaro."
+  },
+  {
+   "id": "g61",
+   "scene": "s09",
+   "words": [
+    "s09w22",
+    "s09w23",
+    "s09w24",
+    "s09w25",
+    "s09w26"
+   ],
+   "start": 94.226,
+   "end": 95.646,
+   "text": "Al este, su conflicto con"
+  },
+  {
+   "id": "g62",
+   "scene": "s09",
+   "words": [
+    "s09w27",
+    "s09w28",
+    "s09w29",
+    "s09w30",
+    "s09w31"
+   ],
+   "start": 95.666,
+   "end": 97.123,
+   "text": "el imperio mexica seguía sin"
+  },
+  {
+   "id": "g63",
+   "scene": "s09",
+   "words": [
+    "s09w32",
+    "s09w33",
+    "s09w34",
+    "s09w35",
+    "s09w36"
+   ],
+   "start": 97.143,
+   "end": 98.349,
+   "text": "resolverse a la llegada de"
+  },
+  {
+   "id": "g64",
+   "scene": "s09",
+   "words": [
+    "s09w37",
+    "s09w38"
+   ],
+   "start": 98.369,
+   "end": 99.454,
+   "text": "los españoles."
+  },
+  {
+   "id": "g65",
+   "scene": "s10",
+   "words": [
+    "s10w0",
+    "s10w1",
+    "s10w2",
+    "s10w3",
+    "s10w4",
+    "s10w5"
+   ],
+   "start": 99.974,
+   "end": 101.62,
+   "text": "La historia del Occidente de México"
+  },
+  {
+   "id": "g66",
+   "scene": "s10",
+   "words": [
+    "s10w6",
+    "s10w7",
+    "s10w8",
+    "s10w9"
+   ],
+   "start": 101.64,
+   "end": 102.716,
+   "text": "nos permite comprender la"
+  },
+  {
+   "id": "g67",
+   "scene": "s10",
+   "words": [
+    "s10w10",
+    "s10w11",
+    "s10w12",
+    "s10w13"
+   ],
+   "start": 102.736,
+   "end": 104.049,
+   "text": "diversidad de las sociedades"
+  },
+  {
+   "id": "g68",
+   "scene": "s10",
+   "words": [
+    "s10w14",
+    "s10w15",
+    "s10w16",
+    "s10w17"
+   ],
+   "start": 104.069,
+   "end": 105.549,
+   "text": "prehispánicas y sus distintas"
+  },
+  {
+   "id": "g69",
+   "scene": "s10",
+   "words": [
+    "s10w18",
+    "s10w19",
+    "s10w20",
+    "s10w21"
+   ],
+   "start": 105.569,
+   "end": 107.261,
+   "text": "formas de desarrollo cultural."
+  }
+ ]
+}

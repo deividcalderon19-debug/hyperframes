@@ -1,0 +1,275 @@
+{
+  "nota": "Efectos generados con earshot (código, sin muestras). 'at' es el segundo de la película en que cae el efecto; 'anchor' es el punto del efecto que coincide con 'at' (un platillo invertido termina en el cambio de periodo). Ganancias en dB sobre el nivel con que earshot entrega cada efecto, antes de sfx_db.",
+  "music_db": -8.0,
+  "sfx_db": -11.0,
+  "target_lufs": -14.0,
+  "cues": [
+    {
+      "at": 0.0,
+      "sound": "wind/open",
+      "dur": 110,
+      "gain_db": -11.0,
+      "fade_out": 3.0,
+      "why": "viento de fondo, toda la pieza"
+    },
+    {
+      "at": 0.8,
+      "sound": "paper/page",
+      "gain_db": -11.0,
+      "seed": 3,
+      "why": "la fotografía de Guachimontones cae sobre el collage"
+    },
+    {
+      "at": 4.45,
+      "sound": "page/turn",
+      "gain_db": -3.0,
+      "why": "barrido de página: entra el mapa de México"
+    },
+    {
+      "at": 9.2,
+      "sound": "whoosh/low",
+      "anchor": 0.6,
+      "gain_db": -6.0,
+      "why": "la cámara entra al relieve del Occidente"
+    },
+    {
+      "at": 11.7,
+      "sound": "paper/page",
+      "gain_db": -8.0,
+      "why": "se trazan los ríos"
+    },
+    {
+      "at": 19.34,
+      "sound": "cymbal/reverse",
+      "anchor": 1.5,
+      "gain_db": -9.0,
+      "why": "subida al cambio de periodo"
+    },
+    {
+      "at": 19.34,
+      "sound": "timpani/hit",
+      "pitch": "D2",
+      "gain_db": -4.0,
+      "why": "golpe suave: Clásico"
+    },
+    {
+      "at": 20.84,
+      "sound": "next/page",
+      "gain_db": -7.0,
+      "why": "aparece el mapa del Atlas, p. 105"
+    },
+    {
+      "at": 27.58,
+      "sound": "whoosh/deep",
+      "anchor": 0.5,
+      "gain_db": -7.0,
+      "why": "bajada a la tumba de tiro"
+    },
+    {
+      "at": 28.18,
+      "sound": "step/stone",
+      "gain_db": -10.0,
+      "seed": 2,
+      "why": "piedra del tiro"
+    },
+    {
+      "at": 36.32,
+      "sound": "plate/ceramic",
+      "gain_db": -9.0,
+      "seed": 1,
+      "why": "vasijas"
+    },
+    {
+      "at": 37.16,
+      "sound": "plate/ceramic",
+      "gain_db": -10.0,
+      "seed": 2,
+      "why": "figurillas"
+    },
+    {
+      "at": 37.84,
+      "sound": "plate/ceramic",
+      "gain_db": -10.0,
+      "seed": 3,
+      "why": "maquetas"
+    },
+    {
+      "at": 40.52,
+      "sound": "whoosh/low",
+      "anchor": 0.6,
+      "gain_db": -8.0,
+      "seed": 2,
+      "why": "de la maqueta a la planta"
+    },
+    {
+      "at": 49.3,
+      "sound": "step/stone",
+      "gain_db": -9.0,
+      "seed": 4,
+      "why": "guachimontones"
+    },
+    {
+      "at": 50.97,
+      "sound": "cymbal/reverse",
+      "anchor": 1.5,
+      "gain_db": -8.0,
+      "seed": 2,
+      "why": "subida al cambio de periodo"
+    },
+    {
+      "at": 50.97,
+      "sound": "timpani/hit",
+      "pitch": "A1",
+      "gain_db": -3.0,
+      "seed": 2,
+      "why": "golpe suave: Posclásico"
+    },
+    {
+      "at": 56.3,
+      "sound": "whoosh/long",
+      "gain_db": -10.0,
+      "why": "desplazamiento hacia el sur"
+    },
+    {
+      "at": 58.54,
+      "sound": "paper/page",
+      "gain_db": -8.0,
+      "seed": 2,
+      "why": "aparece el mapa de la p. 196 y la frontera se retrae"
+    },
+    {
+      "at": 61.3,
+      "sound": "swell/gong",
+      "gain_db": -12.0,
+      "why": "entrada de la metalurgia"
+    },
+    {
+      "at": 65.74,
+      "sound": "tick/metal",
+      "gain_db": -9.0,
+      "seed": 1,
+      "why": "cobre"
+    },
+    {
+      "at": 66.35,
+      "sound": "tick/metal",
+      "gain_db": -9.0,
+      "seed": 2,
+      "why": "oro"
+    },
+    {
+      "at": 66.65,
+      "sound": "tick/metal",
+      "gain_db": -9.0,
+      "seed": 3,
+      "why": "plata"
+    },
+    {
+      "at": 67.55,
+      "sound": "gong/hit",
+      "gain_db": -20.0,
+      "fade_out": 3.0,
+      "why": "cascabel: resonancia metálica lejana"
+    },
+    {
+      "at": 70.15,
+      "sound": "tick/metal",
+      "gain_db": -8.0,
+      "seed": 4,
+      "why": "entra el hacha"
+    },
+    {
+      "at": 71.6,
+      "sound": "page/turn",
+      "gain_db": -5.0,
+      "seed": 2,
+      "why": "cambio al mapa de señoríos (el roce culmina en el corte)"
+    },
+    {
+      "at": 80.36,
+      "sound": "tick/wood",
+      "gain_db": -8.0,
+      "seed": 1,
+      "why": "Amapa"
+    },
+    {
+      "at": 80.99,
+      "sound": "tick/wood",
+      "gain_db": -8.0,
+      "seed": 2,
+      "why": "Ixtlán del Río"
+    },
+    {
+      "at": 82.14,
+      "sound": "tick/wood",
+      "gain_db": -8.0,
+      "seed": 3,
+      "why": "El Chanal"
+    },
+    {
+      "at": 86.2,
+      "sound": "whoosh/low",
+      "anchor": 0.6,
+      "gain_db": -7.0,
+      "seed": 3,
+      "why": "de los señoríos a Michoacán"
+    },
+    {
+      "at": 89.2,
+      "sound": "whoosh/low",
+      "anchor": 0.6,
+      "gain_db": -9.0,
+      "seed": 4,
+      "why": "acercamiento al lago de Pátzcuaro"
+    },
+    {
+      "at": 91.2,
+      "sound": "tick/wood",
+      "gain_db": -8.0,
+      "seed": 4,
+      "why": "Tzintzuntzan"
+    },
+    {
+      "at": 92.12,
+      "sound": "tick/wood",
+      "gain_db": -8.0,
+      "seed": 5,
+      "why": "Ihuatzio"
+    },
+    {
+      "at": 92.76,
+      "sound": "tick/wood",
+      "gain_db": -8.0,
+      "seed": 6,
+      "why": "Pátzcuaro"
+    },
+    {
+      "at": 94.65,
+      "sound": "whoosh/low",
+      "anchor": 0.6,
+      "gain_db": -10.0,
+      "seed": 5,
+      "why": "vuelta al relieve amplio, hacia el este"
+    },
+    {
+      "at": 95.17,
+      "sound": "boom/deep",
+      "gain_db": -10.0,
+      "why": "frontera en conflicto con los mexicas"
+    },
+    {
+      "at": 99.68,
+      "sound": "swell/cymbal",
+      "anchor": 5.0,
+      "gain_db": -14.0,
+      "why": "paso al cierre"
+    },
+    {
+      "at": 106.68,
+      "sound": "page/turn",
+      "gain_db": -5.0,
+      "seed": 3,
+      "why": "barrido de página: tarjeta final"
+    }
+  ]
+}

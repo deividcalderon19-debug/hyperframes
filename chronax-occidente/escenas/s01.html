@@ -1,0 +1,99 @@
+<style>
+  #s01-bgwrap { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  #s01-bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 50% 40%; }
+  #s01-bg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  #s01-print { left: 478px; top: 700px; width: 360px; height: 252px; }
+  #s01-plinth { top: 640px; height: 1280px; }
+  #s01-pool { position: absolute; left: 40px; top: 940px; width: 1000px; height: 300px; border-radius: 50%; background: radial-gradient(closest-side, rgba(197, 163, 107, 0.26), rgba(182, 92, 56, 0.08) 60%, rgba(182, 92, 56, 0)); }
+  #s01-dog { left: 104px; top: 640px; width: 336px; height: 446px; }
+  #s01-dog-sh { left: 96px; top: 1060px; width: 360px; height: 48px; }
+  #s01-kneel { left: 712px; top: 776px; width: 206px; height: 306px; }
+  #s01-kneel-sh { left: 694px; top: 1062px; width: 246px; height: 38px; }
+  #s01-title { top: 404px; font-size: 104px; }
+  #s01-sub { top: 616px; color: #eed8a6; text-shadow: 0 2px 12px rgba(10, 10, 9, 0.85); }
+  #s01-rule { left: 120px; top: 688px; width: 320px; }
+  #s01-map { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+  #s01-edge { position: absolute; top: 0; left: 0; width: 70px; height: 1920px; background: linear-gradient(90deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0)); }
+  #s01-cam { width: 1502px; height: 1000px; }
+  #s01-occ { left: 132px; top: 760px; }
+  #s01-occ-sub { left: 132px; top: 800px; font-size: 26px; color: #d8c9a8; }
+</style>
+
+<!-- A. Collage de apertura: paisaje, arquitectura y cerámica -->
+<div id="s01-collage" class="layer">
+  <div id="s01-bgwrap"><div id="s01-bg"><img src="assets/img/fotos/colima_volcano_lagoon.jpg" alt="Volcanes de Colima" /></div></div>
+  <div class="scrim-top"></div>
+  <div id="s01-plinth" class="plinth"></div>
+  <div id="s01-pool"></div>
+  <div id="s01-print" class="print"><img src="assets/img/fotos/guachis_tucci.jpg" alt="Guachimontones" /></div>
+  <div id="s01-dog-sh" class="shadow"></div>
+  <div id="s01-dog" class="piece"><img src="assets/img/piezas/colima_dog.webp" alt="Perro de Colima" /></div>
+  <div id="s01-kneel-sh" class="shadow"></div>
+  <div id="s01-kneel" class="piece"><img src="assets/img/piezas/jalisco_kneeling.webp" alt="Figura de Jalisco" /></div>
+  <div id="s01-cr1" class="credit" data-layout-ignore style="left: 478px; top: 966px">Guachimontones · E. Tucci · CC BY-SA 3.0</div>
+  <div id="s01-cr2" class="credit" data-layout-ignore style="left: 120px; top: 1262px; width: 760px; white-space: normal">Fondo: volcanes de Colima · Jrobertiko · CC BY-SA 3.0 · Perro, Colima: Cleveland Museum of Art (CC0) · Figura, Jalisco: LACMA (dominio público)</div>
+</div>
+
+<!-- B. Lámina del atlas: México y la región occidental -->
+<div id="s01-map" class="layer paper-dark">
+  <div id="s01-cam" class="cam">
+    <img class="map" src="assets/maps/mex_relief.jpg" width="1502" height="1000" alt="Relieve de México" />
+    <svg width="1502" height="1000" viewBox="0 0 1502 1000">
+      <defs>
+        <radialGradient id="s01-glowgrad">
+          <stop offset="0" stop-color="#e0c287" stop-opacity="0.55" />
+          <stop offset="0.55" stop-color="#c5a36b" stop-opacity="0.22" />
+          <stop offset="1" stop-color="#c5a36b" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <g id="s01-states" fill="none" stroke="#e8dbc0" stroke-opacity="0.22" stroke-width="0.8">
+        <path d="{{D:mex:states.Nayarit}}" /><path d="{{D:mex:states.Jalisco}}" /><path d="{{D:mex:states.Colima}}" />
+        <path d="{{D:mex:states.Michoacán}}" /><path d="{{D:mex:states.Guanajuato}}" /><path d="{{D:mex:states.Sinaloa}}" />
+        <path d="{{D:mex:states.Guerrero}}" /><path d="{{D:mex:states.Zacatecas}}" /><path d="{{D:mex:states.Querétaro}}" />
+      </g>
+      <ellipse id="s01-glow" cx="706" cy="690" rx="190" ry="140" transform="rotate(-24 706 690)" fill="url(#s01-glowgrad)" />
+    </svg>
+  </div>
+  <div id="s01-edge"></div>
+  <svg id="s01-leader" class="layer" width="1080" height="1920" viewBox="0 0 1080 1920" style="position: absolute; left: 0; top: 0">
+    <path class="draw" pathLength="100" d="M 300 842 L 452 842 L 528 922" stroke="#e0c287" stroke-width="2" />
+    <circle id="s01-dot" cx="528" cy="922" r="7" fill="#e0c287" />
+  </svg>
+  <div id="s01-occ" class="label gold">Occidente de México</div>
+</div>
+
+<!-- Título: en pantalla desde el primer cuadro -->
+<div id="s01-titleblock" class="layer">
+  <div id="s01-title" class="title"><span class="s01-w">EL</span> <span class="s01-w">OCCIDENTE</span><br /><span class="s01-w">DE</span> <span class="s01-w">MÉXICO</span></div>
+  <div id="s01-sub" class="sub"><span class="s01-s">Del</span> <span class="s01-s">Clásico</span> <span class="s01-s">al</span> <span class="s01-s">Posclásico</span></div>
+  <div id="s01-rule" class="rule"></div>
+</div>
+
+<script>
+      // A. collage: empuje lento del paisaje; la foto de arquitectura cae a 0.95 s (efecto de papel)
+      tl.fromTo("#s01-bg", { scale: 1.0 }, { scale: 1.07, duration: 5.0, ease: "none" }, 0);
+      tl.fromTo("#s01-dog", { y: 0 }, { y: -16, duration: 5.0, ease: "none" }, 0);
+      tl.fromTo("#s01-kneel", { y: 0 }, { y: -10, duration: 5.0, ease: "none" }, 0);
+      tl.fromTo("#s01-print", { autoAlpha: 0, y: -90, rotation: 11 }, { autoAlpha: 1, y: 0, rotation: 4, duration: 0.5, ease: "power3.out" }, 0.45);
+      show("#s01-cr1", 1.4, 0.4);
+      show("#s01-cr2", 1.6, 0.4);
+      wordsIn(".s01-s", 0.35);
+      tl.fromTo("#s01-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.9, ease: "power3.out" }, 0.7);
+
+      // B. la lámina del atlas entra como una página que se vuelve (4.45 s)
+      tl.fromTo("#s01-map", { clipPath: "inset(0px 0px 0px 1080px)" }, { clipPath: "inset(0px 0px 0px 0px)", duration: 0.8, ease: "power2.inOut" }, 4.45);
+      tl.fromTo("#s01-edge", { x: 1080 }, { x: -70, duration: 0.8, ease: "power2.inOut" }, 4.45);
+      tl.set("#s01-collage", { autoAlpha: 0 }, 5.3);
+      tl.fromTo("#s01-cam", cam(751, 520, 0.74, 540, 960), { ...cam(705, 640, 0.9, 540, 900), duration: 3.75, ease: "power1.inOut" }, 4.45);
+      tl.fromTo("#s01-glow", { opacity: 0 }, { opacity: 1, duration: 1.2, ease: "power2.out" }, 5.3);
+      draw("#s01-leader .draw", 6.0, 0.6, "power2.out");
+      tl.fromTo("#s01-dot", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 6.5);
+      show("#s01-occ", 6.05, 0.35, { filter: "blur(6px)" }, "power2.out");
+
+      // salida: el título se desenfoca y la cámara entra al Occidente (continúa en s02 con la misma escala)
+      tl.to("#s01-titleblock", { opacity: 0, filter: "blur(8px)", duration: 0.25, ease: "power2.in" }, 8.1);
+      hide("#s01-occ, #s01-leader", 8.1, 0.2);
+      tl.to("#s01-cam", { ...cam(729.5, 690.6, 4.0, 540, 760), duration: 1.0, ease: "power3.in" }, 8.203);
+      tl.to("#s01-glow", { opacity: 0, duration: 0.6, ease: "power1.in" }, 8.3);
+      tl.set({}, {}, {{DUR}});
+</script>

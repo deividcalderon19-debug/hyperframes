@@ -1,0 +1,6 @@
+# Cachés y temporales que se regeneran con los scripts
+sfx/render/
+exportaciones/work-*/
+exportaciones/.*-transaction-*/
+# Mezcla de referencia: la escribe scripts/sound_design.py
+exportaciones/mezcla_referencia.wav

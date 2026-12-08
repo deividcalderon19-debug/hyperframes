@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<title>Portada · El Occidente de México</title>
+<style>
+  @font-face { font-family: "Cormorant"; src: url("../assets/fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+  @font-face { font-family: "Cormorant"; src: url("../assets/fonts/cormorant-garamond-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+  @font-face { font-family: "Cormorant"; src: url("../assets/fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2"); font-weight: 500; font-style: italic; }
+  @font-face { font-family: "InterC"; src: url("../assets/fonts/inter-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+  @font-face { font-family: "InterC"; src: url("../assets/fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+  html, body { margin: 0; padding: 0; background: #191817; }
+  #c { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #191817 url("../assets/ill/papel_oscuro.jpg") center / cover; }
+  /* Guachimontones: fondo superior que se funde en obsidiana */
+  #bg { position: absolute; left: -380px; top: 300px; width: 1840px; height: 1227px; background: url("../assets/img/fotos/guachis_c2_above.jpg") center / cover; filter: saturate(0.82) contrast(1.04) brightness(0.92); -webkit-mask-image: linear-gradient(180deg, transparent 0px, #000 260px); mask-image: linear-gradient(180deg, transparent 0px, #000 260px); }
+  #fade { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px;
+    background: linear-gradient(180deg, rgba(25,24,23,0.6) 0%, rgba(25,24,23,0.6) 30%, rgba(25,24,23,0.12) 41%, rgba(25,24,23,0.04) 52%, rgba(25,24,23,0.6) 62%, #191817 70%); }
+  #warm { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; background: radial-gradient(ellipse 70% 30% at 50% 58%, rgba(182,92,56,0.22), rgba(182,92,56,0) 70%); mix-blend-mode: soft-light; }
+  #brand { position: absolute; left: 120px; top: 300px; font: 700 34px/1 "Cormorant", serif; letter-spacing: 0.32em; color: #e8dbc0; }
+  #rule { position: absolute; left: 120px; top: 350px; width: 120px; height: 2px; background: #c5a36b; }
+  #title { position: absolute; left: 116px; top: 392px; white-space: nowrap; font: 700 108px/0.98 "Cormorant", serif; color: #f3e9d4; text-shadow: 0 4px 28px rgba(10,10,9,0.55); }
+  #sub { position: absolute; left: 120px; top: 628px; font: italic 500 56px/1 "Cormorant", serif; color: #e6c98f; text-shadow: 0 2px 14px rgba(10,10,9,0.8); }
+  #gtag { position: absolute; left: 120px; top: 984px; font: 600 24px/1 "InterC", sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #f1e6cf; text-shadow: 0 2px 10px rgba(10,10,9,0.95); }
+  /* yácatas como fotografía impresa */
+  #print { position: absolute; left: 610px; top: 1120px; width: 380px; height: 254px; padding: 12px 12px 44px; background: #efe4cc; box-shadow: 0 22px 50px rgba(0,0,0,0.55); transform: rotate(3deg); }
+  #print img { display: block; width: 380px; height: 254px; object-fit: cover; }
+  #print span { position: absolute; left: 14px; bottom: 12px; font: 600 21px/1 "InterC", sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #5a3a2c; }
+  /* piezas del Occidente sobre un piso iluminado */
+  #pool { position: absolute; left: 40px; top: 1500px; width: 1000px; height: 260px; background: radial-gradient(ellipse 50% 42% at 42% 50%, rgba(232,219,192,0.16), rgba(232,219,192,0) 70%); }
+  .sh { position: absolute; height: 40px; border-radius: 50%; background: radial-gradient(ellipse at center, rgba(0,0,0,0.8), rgba(0,0,0,0) 70%); }
+  .pz { position: absolute; display: block; filter: drop-shadow(0 18px 24px rgba(0,0,0,0.45)); }
+  #dog { left: 70px; top: 1040px; width: 420px; }
+  #kneel { left: 450px; top: 1290px; width: 222px; }
+  #credit { position: absolute; left: 120px; top: 1800px; width: 840px; font: 500 18px/1.35 "InterC", sans-serif; color: rgba(236,226,205,0.78); }
+</style>
+</head>
+<body>
+<div id="c">
+  <div id="bg"></div>
+  <div id="fade"></div>
+  <div id="warm"></div>
+  <div id="brand">CHRONAX</div>
+  <div id="rule"></div>
+  <div id="title">EL OCCIDENTE<br />DE MÉXICO</div>
+  <div id="sub">Del Clásico al Posclásico</div>
+  <div id="gtag">Guachimontones, Jalisco</div>
+  <div id="pool"></div>
+  <div class="sh" style="left: 110px; top: 1580px; width: 360px"></div>
+  <div class="sh" style="left: 470px; top: 1600px; width: 190px"></div>
+  <img id="dog" class="pz" src="../assets/img/piezas/colima_dog.webp" alt="Perro de cerámica, Colima" />
+  <img id="kneel" class="pz" src="../assets/img/piezas/jalisco_kneeling.webp" alt="Figura femenina arrodillada, Jalisco" />
+  <div id="print"><img src="../assets/img/fotos/tzin_zwegers.jpg" alt="Yácatas de Tzintzuntzan" /><span>Yácatas de Tzintzuntzan</span></div>
+  <div id="credit">Guachimontones: Tlatollotl, CC BY-SA 4.0 · Yácatas de Tzintzuntzan: Arian Zwegers, CC BY 2.0 · Perro, Colima: Cleveland Museum of Art, CC0 · Figura arrodillada, Jalisco: LACMA, dominio público</div>
+</div>
+</body>
+</html>

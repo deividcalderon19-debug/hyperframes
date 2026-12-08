@@ -1,0 +1,57 @@
+{
+  "voice": "es-MX-DaliaNeural",
+  "rate": "+5%",
+  "pitch": "-5Hz",
+  "scenes": [
+    {
+      "id": "s01",
+      "title": "Introducción",
+      "text": "El Occidente de México fue escenario de sociedades con tradiciones culturales propias, distintas formas de organización política y una extraordinaria diversidad arqueológica."
+    },
+    {
+      "id": "s02",
+      "title": "Geografía y paisaje",
+      "text": "Sus montañas, valles, lagos y ríos favorecieron el desarrollo de culturas locales que, aunque compartían ciertas características, conservaron sus propias tradiciones."
+    },
+    {
+      "id": "s03",
+      "title": "El periodo Clásico",
+      "text": "Para el Clásico, Fernán González de la Vara distingue tres tradiciones culturales: la de Tierra Caliente, la de las Tumbas de Tiro y la del Bajío."
+    },
+    {
+      "id": "s04",
+      "title": "La tradición de las Tumbas de Tiro",
+      "text": "Entre los años 200 y 600 después de Cristo, en Colima, Jalisco y Nayarit se desarrolló la tradición de las Tumbas de Tiro. Sus ofrendas incluían vasijas, figurillas y maquetas con escenas de la vida cotidiana."
+    },
+    {
+      "id": "s05",
+      "title": "Los Guachimontones",
+      "text": "Las maquetas muestran casas en torno a plazas circulares con un montículo central. Ese patrón alcanzó su máxima expresión a fines del Clásico, en los guachimontones de Teuchitlán."
+    },
+    {
+      "id": "s06",
+      "title": "La transición al Posclásico",
+      "text": "Hacia el año 900 comienza el Posclásico. La desertificación empujó a los pueblos sedentarios del norte hacia el sur, y la frontera mesoamericana se retrajo hasta el río Lerma-Santiago."
+    },
+    {
+      "id": "s07",
+      "title": "El desarrollo de la metalurgia",
+      "text": "Otro cambio de gran importancia fue la metalurgia. Con cobre, oro y plata se hicieron cascabeles, orejeras y anillos, pero también hachas, agujas y anzuelos."
+    },
+    {
+      "id": "s08",
+      "title": "Los señoríos occidentales",
+      "text": "En Jalisco, Colima, Nayarit y el sur de Sinaloa subsistieron señoríos y cacicazgos de poca extensión. Los mayores, como Amapa, Ixtlán del Río o El Chanal, podían albergar hasta cinco mil personas."
+    },
+    {
+      "id": "s09",
+      "title": "El Estado purépecha",
+      "text": "En Michoacán, los purépechas crearon un gran poder militar en torno al lago de Pátzcuaro, con tres sedes: Tzintzuntzan, Ihuatzio y Pátzcuaro. Al este, su conflicto con el imperio mexica seguía sin resolverse a la llegada de los españoles."
+    },
+    {
+      "id": "s10",
+      "title": "Cierre",
+      "text": "La historia del Occidente de México nos permite comprender la diversidad de las sociedades prehispánicas y sus distintas formas de desarrollo cultural."
+    }
+  ]
+}

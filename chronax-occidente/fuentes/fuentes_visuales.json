@@ -1,0 +1,267 @@
+{
+  "nota": "Imágenes descargadas de Wikimedia Commons como miniaturas estándar (1920 px o menos). Las fotografías de museo son de acceso abierto (CC0 o dominio público según la política del museo). Las fotos de sitios con CC BY o CC BY-SA exigen atribución; CC BY-SA pide además compartir las adaptaciones bajo la misma licencia.",
+  "piezas": [
+    {
+      "id": "colima_dog",
+      "rotulo": "Perro. Colima, estilo Comala, 200 a.C.–300 d.C.",
+      "museo": "Cleveland Museum of Art, 1964.37",
+      "commons": "File:West Mexico, Colima, Comala style - Male Dog - 1964.37 - Cleveland Museum of Art.tif",
+      "autor": "Cleveland Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "colima_squash",
+      "rotulo": "Vasija en forma de calabaza. Colima, 200 a.C.–500 d.C.",
+      "museo": "LACMA, M.86.296.193",
+      "commons": "File:Squash Vessel LACMA M.86.296.193.jpg",
+      "autor": "Los Angeles County Museum of Art",
+      "licencia": "Dominio público (PD-LACMA)"
+    },
+    {
+      "id": "colima_fig_animal",
+      "rotulo": "Figurilla con un animal. Colima o Jalisco, 300 a.C.–300 d.C.",
+      "museo": "Cleveland Museum of Art, 2008.21",
+      "commons": "File:West Mexico, Colima or Jalisco state, possibly Tuxcacueso-Ortices municipal - Standing figurine holding an animal (dog?) - 2008.21 - Cleveland Museum of Art.tif",
+      "autor": "Cleveland Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "jalisco_kneeling",
+      "rotulo": "Figura femenina arrodillada. Jalisco, estilo Ameca gris, 200 a.C.–500 d.C.",
+      "museo": "LACMA, M.86.296.76",
+      "commons": "File:Kneeling Female Figure LACMA M.86.296.76.jpg",
+      "autor": "Los Angeles County Museum of Art",
+      "licencia": "Dominio público (PD-LACMA)"
+    },
+    {
+      "id": "jalisco_seated_f",
+      "rotulo": "Figura femenina sedente. Jalisco, estilo Zacatecas, 100 a.C.–300 d.C.",
+      "museo": "Cleveland Museum of Art, 1990.269",
+      "commons": "File:Mexico, Jalisco, Zacatecas style - Seated Female Figure - 1990.269 - Cleveland Museum of Art.tif",
+      "autor": "Cleveland Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "jalisco_seated_m",
+      "rotulo": "Figura masculina sedente. Jalisco, estilo Zacatecas, c. 200 d.C.",
+      "museo": "Cleveland Museum of Art, 1990.268",
+      "commons": "File:Mexico, Jalisco, Zacatecas Style - Seated Male Figure - 1990.268 - Cleveland Museum of Art.tif",
+      "autor": "Cleveland Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "nayarit_fig",
+      "rotulo": "Figura. Nayarit occidental, 200 a.C.–300 d.C.",
+      "museo": "Cleveland Museum of Art, 1952.228",
+      "commons": "File:Mexico, Western Nayarit - Figure - 1952.228 - Cleveland Museum of Art.tif",
+      "autor": "Cleveland Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "nayarit_chinesco",
+      "rotulo": "Figura femenina. Nayarit, estilo Chinesco, 100 a.C.–300 d.C.",
+      "museo": "Cleveland Museum of Art, 1990.260",
+      "commons": "File:Mexico, Nayarit, Chinesco style - Standing Female Figure - 1990.260 - Cleveland Museum of Art.tif",
+      "autor": "Cleveland Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "nayarit_house_cma",
+      "rotulo": "Maqueta de casa. Nayarit, 100 a.C.–300 d.C.",
+      "museo": "Cleveland Museum of Art, 1990.258",
+      "commons": "File:Mexico, Nayarit - House Model - 1990.258 - Cleveland Museum of Art.tif",
+      "autor": "Cleveland Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "nayarit_house_group_lacma",
+      "rotulo": "Maqueta con figuras. Nayarit, 200 a.C.–500 d.C.",
+      "museo": "LACMA, M.86.296.30",
+      "commons": "File:House Group LACMA M.86.296.30.jpg",
+      "autor": "Los Angeles County Museum of Art",
+      "licencia": "Dominio público (PD-LACMA)"
+    },
+    {
+      "id": "nayarit_house_met1",
+      "rotulo": "Maqueta de casa. Nayarit, 100 a.C.–200 d.C.",
+      "museo": "The Metropolitan Museum of Art, 2015.306",
+      "commons": "File:House Model MET DP348264.jpg",
+      "autor": "The Metropolitan Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "chupicuaro_fig",
+      "rotulo": "Figurilla femenina. Chupícuaro, Guanajuato, c. 400–100 a.C.",
+      "museo": "Cleveland Museum of Art, 1996.291",
+      "commons": "File:Mexico, Chupicuaro, Guanajuanto - Female Figurine - 1996.291 - Cleveland Museum of Art.tif",
+      "autor": "Cleveland Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "chupicuaro_vessel",
+      "rotulo": "Vasija con figura. Chupícuaro, siglos III–I a.C.",
+      "museo": "The Metropolitan Museum of Art, 1979.206.606",
+      "commons": "File:Figure Vessel MET DP23079.jpg",
+      "autor": "The Metropolitan Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "mezcala_axe",
+      "rotulo": "Figura-hacha de serpentina. Mezcala, Guerrero, 100 a.C.–300 d.C.",
+      "museo": "Cleveland Museum of Art, 1990.189",
+      "commons": "File:Mexico, Guerrero, Mezcala - Axe Figure - 1990.189 - Cleveland Museum of Art.tif",
+      "autor": "Cleveland Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "bell_snakes_met",
+      "rotulo": "Cascabel de cobre fundido, siglos IX–XVI. Occidente o Valle de México, según el museo",
+      "museo": "The Metropolitan Museum of Art, 1987.394.624",
+      "commons": "File:Copper Bell with Snakes MET vs1987 394 624.jpeg",
+      "autor": "The Metropolitan Museum of Art",
+      "licencia": "CC0 1.0"
+    },
+    {
+      "id": "axe_met_64",
+      "rotulo": "Hacha de cobre, siglos XIV–XVI. México; el museo no precisa la región",
+      "museo": "The Metropolitan Museum of Art, 1994.35.64",
+      "commons": "File:Copper Axe MET VS1994 35 64.jpeg",
+      "autor": "The Metropolitan Museum of Art",
+      "licencia": "CC0 1.0"
+    }
+  ],
+  "fotos": [
+    {
+      "id": "guachis_c2_above",
+      "rotulo": "Guachimontones, círculo 2, vista desde un cerro cercano",
+      "commons": "File:Los Guachis Circle 2 above.jpg",
+      "autor": "Tlatollotl",
+      "licencia": "CC BY-SA 4.0"
+    },
+    {
+      "id": "guachis_c4_above",
+      "rotulo": "Guachimontones, círculo 4, vista desde un cerro cercano",
+      "commons": "File:Los Guachis Circle 4 above.jpg",
+      "autor": "Tlatollotl",
+      "licencia": "CC BY-SA 4.0"
+    },
+    {
+      "id": "guachis_tucci",
+      "rotulo": "Guachimontones, Teuchitlán, Jalisco",
+      "commons": "File:Guachimontones Jalisco - Esteban Tucci.jpg",
+      "autor": "Esteban Tucci",
+      "licencia": "CC BY-SA 3.0"
+    },
+    {
+      "id": "guachis_mfuentes",
+      "rotulo": "Guachimontones, estructura circular principal",
+      "commons": "File:Guachimontones - Jalisco Mexico.jpg",
+      "autor": "Mfuentes",
+      "licencia": "CC BY-SA 3.0"
+    },
+    {
+      "id": "tzin_zwegers",
+      "rotulo": "Yácatas de Tzintzuntzan, Michoacán",
+      "commons": "File:Tzintzuntzan, yacatas (20693317751).jpg",
+      "autor": "Arian Zwegers",
+      "licencia": "CC BY 2.0"
+    },
+    {
+      "id": "tzin_yacatas_sanchez",
+      "rotulo": "Yácatas de Tzintzuntzan",
+      "commons": "File:Tzintzuntzan Yacatas.jpg",
+      "autor": "Jaime Rodolfo Sánchez",
+      "licencia": "CC BY-SA 4.0"
+    },
+    {
+      "id": "tzin_yacatas_bellas",
+      "rotulo": "Yácatas de Tzintzuntzan",
+      "commons": "File:YACATAS 2DE2 SEP18.jpg",
+      "autor": "Bellasimagenes",
+      "licencia": "CC BY-SA 4.0"
+    },
+    {
+      "id": "ihuatzio1",
+      "rotulo": "Ihuatzio, Michoacán",
+      "commons": "File:Ihuatzio1.jpg",
+      "autor": "HJPD",
+      "licencia": "CC BY-SA 3.0"
+    },
+    {
+      "id": "ixtlan_round",
+      "rotulo": "Ixtlán del Río, Nayarit: estructura de planta circular",
+      "commons": "File:Ixtlan.jpg",
+      "autor": "HJPD",
+      "licencia": "CC BY-SA 3.0"
+    },
+    {
+      "id": "chanal_altares",
+      "rotulo": "El Chanal, Colima: plaza de los altares",
+      "commons": "File:Plaza de los altares.JPG",
+      "autor": "Diegofotografy",
+      "licencia": "CC BY-SA 3.0"
+    },
+    {
+      "id": "chanal_estructura",
+      "rotulo": "El Chanal, Colima",
+      "commons": "File:Estructurachanal.JPG",
+      "autor": "Yaomautzin Ohtokani Olvera Lara",
+      "licencia": "CC BY-SA 4.0"
+    },
+    {
+      "id": "patzcuaro_from_tzin",
+      "rotulo": "Lago de Pátzcuaro desde Tzintzuntzan",
+      "commons": "File:Lake Patzcuaro, from Tzintzuntzan.jpg",
+      "autor": "Thelmadatter",
+      "licencia": "CC BY-SA 3.0"
+    },
+    {
+      "id": "patzcuaro_sunset",
+      "rotulo": "Lago de Pátzcuaro al atardecer",
+      "commons": "File:Lago de Pátzcuaro en el atardecer.jpg",
+      "autor": "V of Vivaldi (Kaboom)",
+      "licencia": "CC BY-SA 4.0"
+    },
+    {
+      "id": "chapala003",
+      "rotulo": "Lago de Chapala",
+      "commons": "File:Chapala003.JPG",
+      "autor": "Thelmadatter",
+      "licencia": "CC BY-SA 4.0"
+    },
+    {
+      "id": "colima_volcano_lagoon",
+      "rotulo": "Volcanes de Colima desde la laguna de Carrizalillos",
+      "commons": "File:Colima Volcanoes from Carrizalillos Lagoon.jpg",
+      "autor": "Jrobertiko",
+      "licencia": "CC BY-SA 3.0"
+    },
+    {
+      "id": "colima_volcano_nevado",
+      "rotulo": "Volcán y Nevado de Colima",
+      "commons": "File:Volcán y Nevado de Colima.JPG",
+      "autor": "Luisalvaz",
+      "licencia": "CC BY-SA 4.0"
+    }
+  ],
+  "cartografia": [
+    {
+      "id": "relieve",
+      "rotulo": "Relieve sombreado",
+      "fuente": "Teselas de elevación Terrarium, AWS Open Data (Mapzen/Tilezen; SRTM, GMTED2010, ETOPO1)",
+      "licencia": "Datos abiertos; atribución a las fuentes"
+    },
+    {
+      "id": "vectores",
+      "rotulo": "Costas, lagos, ríos y límites estatales",
+      "fuente": "Natural Earth 1:10m",
+      "licencia": "Dominio público"
+    },
+    {
+      "id": "capas_atlas",
+      "rotulo": "Tradiciones del Clásico, fronteras, imperio purhépecha y zonas de conflicto",
+      "fuente": "Redibujado y georreferenciado a partir de los mapas de las pp. 105 y 196 del Atlas histórico de Mesoamérica (F. González de la Vara)",
+      "licencia": "Uso de cita con fines educativos; ver nota en el registro"
+    }
+  ]
+}
