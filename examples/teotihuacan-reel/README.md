@@ -9,6 +9,7 @@ Microdocumental vertical (1080 × 1920, 30 fps, 105 s) basado en _Teotihuacan_ (
 - `compositions/overlays.html`: títulos, fechas, cifras, fichas de crédito y cierre.
 - `compositions/captions.html`: subtítulos, generados por `production/make_captions.py`.
 - `assets/`: audio mezclado, fotografías, mapas, tipografías y bibliotecas.
+- `cover/`: portada (`portada.jpg`, 1080 × 1920), su plantilla HTML y el fotograma de fondo.
 - `production/`: scripts que generan la narración, el audio, los mapas, los recortes y las cámaras de los mapas.
 
 ## Regenerar
@@ -23,6 +24,7 @@ python3 production/dem_fetch.py && python3 production/make_maps.py   # relieve y
 npx hyperframes check
 bash production/render_chunks.sh              # render en tres tramos
 bash production/assemble.sh                   # une los tramos y añade la mezcla de audio
+node production/make_cover.cjs                # portada (requiere playwright)
 ```
 
 En un equipo sin GPU el render usa SwiftShader y tarda unos 25–40 minutos por tramo. Para dejarlo corriendo con `nohup` o `setsid`, el script exporta `HYPERFRAMES_RENDER_DETACHED=1`; sin esa variable la CLI cancela el render cuando termina el proceso que lo lanzó. `renders/teotihuacan_reel.mp4` sale a CRF 16; para subirlo a redes conviene una copia más ligera:
