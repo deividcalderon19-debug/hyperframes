@@ -62,3 +62,9 @@ skills/style-sampling/SKILL.md
 # scripts/generate-media-use-audio-carve.mjs — never hand-edit or reformat.
 skills/media-use/audio/scripts/lib/audio-carve.mjs
 packages/cli/src/audio/scripts/lib/audio-carve.mjs
+# Video projects: vendored bundles, minified builds and generated timing/compositions.
+projects/*/assets/vendor/
+projects/*/assets/world/
+projects/*/src/generated/
+projects/*/compositions/
+projects/*/index.html

@@ -1,0 +1,6 @@
+node_modules/
+renders/
+.hyperframes/
+build/.mix_tmp.wav
+deliverables/narracion.wav
+deliverables/recursos_fotograficos.zip

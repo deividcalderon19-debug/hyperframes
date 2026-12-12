@@ -1,0 +1,23 @@
+{
+  "name": "chronax-periodos-mesoamerica",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes hyperframes@0.10.36 preview",
+    "check": "npx --yes hyperframes@0.10.36 check",
+    "render": "npx --yes hyperframes@0.10.36 render",
+    "share": "npx --yes hyperframes@0.10.36 share",
+    "build:timing": "node build/timing.mjs",
+    "build:world": "node build/bundle.mjs",
+    "build:html": "node build/gen_html.mjs",
+    "build:events": "node build/probe_events.mjs http://127.0.0.1:8765/build/harness.html",
+    "build:audio": "python3 -I build/gen_audio.py .",
+    "build:credits": "python3 -I build/gen_credits.py .",
+    "render:final": "npx --yes hyperframes@0.10.36 render -o renders/chronax_periodos_mesoamerica.mp4 --crf 18 --max-bitrate 16M"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright": "1.63.0",
+    "three": "0.181.2"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "met_tlatilco": {
+    "file": "met_tlatilco.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Female Figure",
+    "culture": "Tlatilco",
+    "date": "12th–10th century BCE",
+    "medium": "Ceramic",
+    "page": "https://www.metmuseum.org/art/collection/search/313199",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979"
+  },
+  "met_olmec_bowl": {
+    "file": "met_olmec_bowl.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Blackware Bowl",
+    "culture": "Olmec",
+    "date": "12th–8th century BCE",
+    "medium": "Ceramic",
+    "page": "https://www.metmuseum.org/art/collection/search/318474",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "Gift of Albert J. Grant and Monique Grant Joint Revocable Trust, 2014"
+  },
+  "met_olmec_duck": {
+    "file": "met_olmec_duck.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Duck head vessel",
+    "culture": "Olmec",
+    "date": "1200–900 BCE",
+    "medium": "Ceramic, cinnabar",
+    "page": "https://www.metmuseum.org/art/collection/search/318464",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "Gift of Albert J. Grant and Monique Grant Joint Revocable Trust, 2014"
+  },
+  "met_teo_tripod": {
+    "file": "met_teo_tripod.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Tripod vessel",
+    "culture": "Teotihuacan",
+    "date": "350–450 CE",
+    "medium": "Ceramic, red ochre",
+    "page": "https://www.metmuseum.org/art/collection/search/312586",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979"
+  },
+  "met_teo_florero": {
+    "file": "met_teo_florero.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Bottle (Florero)",
+    "culture": "Teotihuacan",
+    "date": "1st–5th century",
+    "medium": "Ceramic",
+    "page": "https://www.metmuseum.org/art/collection/search/312161",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "Gift of Arthur M. Bullowa, 1979"
+  },
+  "met_maya_bird": {
+    "file": "met_maya_bird.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Vessel with water bird and hieroglyphic text",
+    "culture": "Maya",
+    "date": "600–900 CE",
+    "medium": "Ceramic, pigment",
+    "page": "https://www.metmuseum.org/art/collection/search/761272",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "Gift of Justin Kerr and Dicey Taylor, 2017"
+  },
+  "met_maya_myth": {
+    "file": "met_maya_myth.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Vessel with mythological scene",
+    "culture": "Maya",
+    "date": "600–800 CE",
+    "medium": "Ceramic",
+    "page": "https://www.metmuseum.org/art/collection/search/662967",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "Gift of Justin Kerr, in memory of Barbara Kerr, 2014"
+  },
+  "met_zapotec_urn": {
+    "file": "met_zapotec_urn.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Effigy urn",
+    "culture": "Zapotec",
+    "date": "350–600 CE",
+    "medium": "Ceramic, pigments",
+    "page": "https://www.metmuseum.org/art/collection/search/319468",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "Gift of Justin Kerr, in memory of Barbara Kerr, 2014"
+  },
+  "met_ma_facejar": {
+    "file": "met_ma_facejar.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Face Jar",
+    "culture": "Monte Alban",
+    "date": "1st–10th century",
+    "medium": "Ceramic",
+    "page": "https://www.metmuseum.org/art/collection/search/310602",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "The Michael C. Rockefeller Memorial Collection, Gift of Mr. and Mrs. Henry Hart Rice, 1966"
+  },
+  "met_aztec_temple": {
+    "file": "met_aztec_temple.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Temple Model",
+    "culture": "Mexica (Aztec)",
+    "date": "1400–1521",
+    "medium": "Ceramic",
+    "page": "https://www.metmuseum.org/art/collection/search/316871",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "Bequest of Arthur M. Bullowa, 1993"
+  },
+  "met_toltec_head": {
+    "file": "met_toltec_head.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Ceramic Head Vessel",
+    "culture": "Toltec (?)",
+    "date": "10th–13th century",
+    "medium": "Ceramic",
+    "page": "https://www.metmuseum.org/art/collection/search/312896",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "The Michael C. Rockefeller Memorial Collection, Bequest of Nelson A. Rockefeller, 1979"
+  },
+  "met_toltec_eagle": {
+    "file": "met_toltec_eagle.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Eagle relief",
+    "culture": "Toltec",
+    "date": "900–1200 CE",
+    "medium": "Andesite or dacite, Maya blue, stucco, red pigment",
+    "page": "https://www.metmuseum.org/art/collection/search/307598",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "Gift of Frederic E. Church, 1893"
+  },
+  "met_colima_dog": {
+    "file": "met_colima_dog.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Snarling dog",
+    "culture": "Colima",
+    "date": "200 BCE–300 CE",
+    "medium": "Ceramic",
+    "page": "https://www.metmuseum.org/art/collection/search/318999",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "Gift of Joanne P. Pearson, in memory of Andrall E. Pearson, 2007"
+  },
+  "met_teo_jar": {
+    "file": "met_teo_jar.jpg",
+    "source": "The Metropolitan Museum of Art, Open Access",
+    "title": "Jar",
+    "culture": "Teotihuacan",
+    "date": "350–550 CE",
+    "medium": "Ceramic",
+    "page": "https://www.metmuseum.org/art/collection/search/316875",
+    "license": "CC0 1.0 (Public Domain)",
+    "credit": "Bequest of Arthur M. Bullowa, 1993"
+  }
+}

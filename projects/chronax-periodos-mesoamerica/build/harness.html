@@ -1,0 +1,19 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<style>html,body{margin:0;background:#000}canvas{width:540px;height:960px;display:block}</style>
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../assets/vendor/three.umd.js"></script>
+<script src="../assets/world/world.bundle.js"></script>
+<script>
+// Banco de pruebas del mundo 3D, fuera de HyperFrames: window.renderAt(t).
+window.ready = (async () => {
+  const fams = ["Chronax Serif", "Chronax Sans", "Chronax Mono"];
+  await Promise.all(fams.flatMap(f => ["400","500","600"].map(w => document.fonts.load(`${w} 40px '${f}'`, "ÁÉÍÓÚáéíóúñ¿"))));
+  const w = await ChronaxWorld.start(document.getElementById("c"), "../assets/");
+  window.renderAt = (t) => { w.render(t); return true; };
+  window.world = w;
+  return true;
+})();
+</script></body></html>

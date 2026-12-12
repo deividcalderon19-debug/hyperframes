@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>¿Cómo surgieron los periodos de Mesoamérica? · Chronax</title>
+    <link rel="stylesheet" href="assets/fonts/fonts.css" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #0a0a0c; }
+      #root { position: relative; width: 1080px; height: 1920px; background: #0a0a0c; }
+      #world { position: absolute; inset: 0; width: 1080px; height: 1920px; display: block; z-index: 1; }
+      .layer { position: absolute; inset: 0; width: 1080px; height: 1920px; pointer-events: none; }
+      #overlay-comp { z-index: 2; }
+      #captions-comp { z-index: 3; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="190.9" data-width="1080" data-height="1920">
+      <canvas id="world" class="clip" width="1080" height="1920" data-start="0" data-duration="190.9" data-track-index="1"></canvas>
+      <div id="overlay-comp" class="layer" data-composition-id="overlay" data-composition-src="compositions/overlay.html" data-start="0" data-duration="190.9" data-track-index="2"></div>
+      <div id="captions-comp" class="layer" data-track-kind="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="190.9" data-track-index="3"></div>
+      <audio id="mix" src="assets/audio/mix.m4a" data-start="0" data-duration="190.9" data-track-index="4" data-volume="1"></audio>
+    </div>
+    <script src="assets/vendor/three.umd.js"></script>
+    <script src="assets/world/world.bundle.js"></script>
+    <script>
+      // Mundo 3D: se construye una vez (buildReady) y cada fotograma se dibuja desde el tiempo.
+      (function () {
+        window.__hf = window.__hf || {};
+        window.__hf.buildReady = window.__hf.buildReady || {};
+        var world = null;
+        var canvas = document.getElementById("world");
+        var fams = ["Chronax Serif", "Chronax Sans", "Chronax Mono"];
+        var loads = [];
+        fams.forEach(function (f) {
+          ["400", "500", "600"].forEach(function (w) {
+            loads.push(document.fonts.load(w + " 40px '" + f + "'", "ÁÉÍÓÚáéíóúñ¿¹⁴"));
+          });
+        });
+        loads.push(document.fonts.load("italic 500 40px 'Chronax Serif'", "abc"));
+        var ready = Promise.all(loads).then(function () {
+          return ChronaxWorld.start(canvas, "assets/");
+        }).then(function (w) {
+          world = w;
+          w.render(0);
+          var gl = w.renderer.getContext();
+          var px = new Uint8Array(4);
+          gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px);
+        });
+        window.__hf.buildReady["world"] = ready;
+        window.addEventListener("hf-seek", function (e) {
+          if (world) world.render(e.detail.time);
+        });
+      })();
+      window.__timelines = window.__timelines || {};
+      var tl = gsap.timeline({ paused: true });
+      tl.set({}, {}, 190.9);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
