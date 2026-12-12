@@ -1,6 +1,6 @@
 # Teotihuacan: nacimiento, esplendor y caída de una gran ciudad
 
-Microdocumental vertical (1080 × 1920, 30 fps, 105 s) basado en *Teotihuacan* (2009), de Eduardo Matos Moctezuma. Fuentes, licencias y criterios de las reconstrucciones en [CREDITS.md](CREDITS.md).
+Microdocumental vertical (1080 × 1920, 30 fps, 105 s) basado en _Teotihuacan_ (2009), de Eduardo Matos Moctezuma. Fuentes, licencias y criterios de las reconstrucciones en [CREDITS.md](CREDITS.md).
 
 ## Estructura
 
@@ -18,7 +18,7 @@ Requisitos de Python: `numpy`, `scipy`, `soundfile`, `pillow`, `onnxruntime`, `e
 ```bash
 python3 production/tts_generate.py +2% -2Hz   # narración (voz es-MX-DaliaNeural) y tiempos por palabra
 python3 production/make_audio.py              # voz, música y ambientes en assets/audio/
-python3 production/make_captions.py           # subtítulos
+python3 production/make_captions.py           # subtítulos (el repositorio los guarda pasados por oxfmt)
 python3 production/dem_fetch.py && python3 production/make_maps.py   # relieve y mapas
 npx hyperframes check
 bash production/render_chunks.sh              # render en tres tramos

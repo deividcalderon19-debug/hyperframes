@@ -92,7 +92,13 @@
       font-weight: 500;
     }
   </style>
-  <div id="root" data-composition-id="world" data-width="1080" data-height="1920" data-duration="105">
+  <div
+    id="root"
+    data-composition-id="world"
+    data-width="1080"
+    data-height="1920"
+    data-duration="105"
+  >
     <canvas id="world-canvas" width="1080" height="1920" data-layout-allow-overflow></canvas>
     <div id="world-labels">
       <!-- Etiquetas ancladas a posiciones del mapa o de la ciudad; el motor las coloca y las funde. -->
@@ -101,7 +107,9 @@
       <div class="wl wl-site" id="wl-teoti"><span class="wl-dot"></span>Valle de Teotihuacan</div>
       <div class="wl wl-small" id="wl-manantiales"><span class="wl-dot"></span>Manantiales</div>
       <div class="wl wl-small" id="wl-obs1"><span class="wl-dot"></span>Obsidiana · Otumba</div>
-      <div class="wl wl-small" id="wl-obs2"><span class="wl-dot"></span>Obsidiana · Sierra de las Navajas</div>
+      <div class="wl wl-small" id="wl-obs2">
+        <span class="wl-dot"></span>Obsidiana · Sierra de las Navajas
+      </div>
       <div class="wl wl-site" id="wl-cuicuilco"><span class="wl-dot"></span>Cuicuilco</div>
       <div class="wl wl-small" id="wl-xitle"><span class="wl-dot"></span>Volcán Xitle</div>
       <div class="wl wl-note" id="wl-hipo">Desplazamiento hipotético</div>
@@ -117,9 +125,13 @@
       <div class="wl wl-region" id="wl-r-maya">Región maya</div>
       <div class="wl wl-small" id="wl-c-sol"><span class="wl-dot"></span>Pirámide del Sol</div>
       <div class="wl wl-small" id="wl-c-luna"><span class="wl-dot"></span>Pirámide de la Luna</div>
-      <div class="wl wl-small" id="wl-c-calzada"><span class="wl-dot"></span>Calzada de los Muertos</div>
+      <div class="wl wl-small" id="wl-c-calzada">
+        <span class="wl-dot"></span>Calzada de los Muertos
+      </div>
       <div class="wl wl-small" id="wl-c-ciudadela"><span class="wl-dot"></span>La Ciudadela</div>
-      <div class="wl wl-small" id="wl-c-serpiente"><span class="wl-dot"></span>Templo de la Serpiente Emplumada</div>
+      <div class="wl wl-small" id="wl-c-serpiente">
+        <span class="wl-dot"></span>Templo de la Serpiente Emplumada
+      </div>
     </div>
   </div>
   <script>
@@ -200,7 +212,8 @@
         // keys: [{t, pos, tgt, fov}]. Un solo ease suave sobre toda la toma (la cámara nunca se detiene
         // del todo en las claves intermedias) y Catmull-Rom entre posiciones.
         const n = keys.length;
-        const t0 = keys[0].t, t1 = keys[n - 1].t;
+        const t0 = keys[0].t,
+          t1 = keys[n - 1].t;
         let u = clamp((t - t0) / (t1 - t0), 0, 1);
         u = 0.55 * (u * u * (3 - 2 * u)) + 0.45 * u;
         const tt = t0 + u * (t1 - t0);
@@ -261,7 +274,8 @@
           uWarm: { value: 0.04 },
           uSat: { value: 0.92 },
         },
-        vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }",
+        vertexShader:
+          "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }",
         fragmentShader: [
           "uniform sampler2D tA; uniform sampler2D tB; uniform float uMix, uExpA, uExpB, uFilmA, uFilmB, uFrame, uVig, uFade, uWarm, uSat;",
           "varying vec2 vUv;",
@@ -328,7 +342,55 @@
         });
       }
       // metadatos de assets/maps/maps.json (generados por production/make_maps.py)
-      const MAPS = {"cuenca":{"lon0":-100.15,"lat0":18.4,"lon1":-97.85,"lat1":20.65,"z":10,"px0":58144.99555555555,"py0":115698.60391334762,"w":1675,"h":1739,"zmin":100,"zmax":5450,"widthMeters":241339.2680190967,"heightMeters":250560.5893046025},"meso":{"lon0":-108.0,"lat0":7.5,"lon1":-81.5,"lat1":27.5,"z":7,"px0":6553.6,"py0":13778.848818004986,"w":2412,"h":1921,"zmin":-50,"zmax":5400,"widthMeters":2813329.3113496997,"heightMeters":2240632.507090702},"valle":{"lon0":-98.99,"lat0":19.6,"lon1":-98.7,"lat1":19.83,"z":13,"px0":471917.45422222227,"py0":930680.1068361044,"w":1689,"h":1423,"zmin":2200,"zmax":3100,"widthMeters":30383.615539970946,"heightMeters":25598.51090194118,"cityUV":[0.5018347740280037,0.6089856378917039],"cityElev":2294.93359375}};
+      const MAPS = {
+        cuenca: {
+          lon0: -100.15,
+          lat0: 18.4,
+          lon1: -97.85,
+          lat1: 20.65,
+          z: 10,
+          px0: 58144.99555555555,
+          py0: 115698.60391334762,
+          w: 1675,
+          h: 1739,
+          zmin: 100,
+          zmax: 5450,
+          widthMeters: 241339.2680190967,
+          heightMeters: 250560.5893046025,
+        },
+        meso: {
+          lon0: -108.0,
+          lat0: 7.5,
+          lon1: -81.5,
+          lat1: 27.5,
+          z: 7,
+          px0: 6553.6,
+          py0: 13778.848818004986,
+          w: 2412,
+          h: 1921,
+          zmin: -50,
+          zmax: 5400,
+          widthMeters: 2813329.3113496997,
+          heightMeters: 2240632.507090702,
+        },
+        valle: {
+          lon0: -98.99,
+          lat0: 19.6,
+          lon1: -98.7,
+          lat1: 19.83,
+          z: 13,
+          px0: 471917.45422222227,
+          py0: 930680.1068361044,
+          w: 1689,
+          h: 1423,
+          zmin: 2200,
+          zmax: 3100,
+          widthMeters: 30383.615539970946,
+          heightMeters: 25598.51090194118,
+          cityUV: [0.5018347740280037, 0.6089856378917039],
+          cityElev: 2294.93359375,
+        },
+      };
 
       // ------------------------------------------------------------------ GLSL compartido
       const NOISE_GLSL = [
@@ -377,7 +439,9 @@
               "float kR = 1.0 - smoothstep(uSweepR - 160.0, uSweepR, length(wp0.xz - uSweepC));",
               "if (aSuper > 0.5) { transformed.y = aBaseY + (transformed.y - aBaseY) * kR; }",
               // los conjuntos habitacionales sin excavar quedan como montículos bajos en el estado actual
-              instanced ? "transformed.y = aBaseY + (transformed.y - aBaseY) * mix(0.14, 1.0, kR);" : "",
+              instanced
+                ? "transformed.y = aBaseY + (transformed.y - aBaseY) * mix(0.14, 1.0, kR);"
+                : "",
               "if (b < 0.002) transformed = vec3(0.0);",
               withVaryings ? "vRestore = kR;" : "",
             ].join("\n"),
@@ -385,7 +449,9 @@
         if (withVaryings) {
           sh.vertexShader = sh.vertexShader.replace(
             "#include <worldpos_vertex>",
-            "#include <worldpos_vertex>\nvWPos = (modelMatrix * " + IM + "vec4(transformed, 1.0)).xyz;",
+            "#include <worldpos_vertex>\nvWPos = (modelMatrix * " +
+              IM +
+              "vec4(transformed, 1.0)).xyz;",
           );
         }
       }
@@ -458,11 +524,19 @@
         this.su = 0;
       }
       Builder.prototype.tri = function (a, b, c, col) {
-        const ux = b[0] - a[0], uy = b[1] - a[1], uz = b[2] - a[2];
-        const vx = c[0] - a[0], vy = c[1] - a[1], vz = c[2] - a[2];
-        let nx = uy * vz - uz * vy, ny = uz * vx - ux * vz, nz = ux * vy - uy * vx;
+        const ux = b[0] - a[0],
+          uy = b[1] - a[1],
+          uz = b[2] - a[2];
+        const vx = c[0] - a[0],
+          vy = c[1] - a[1],
+          vz = c[2] - a[2];
+        let nx = uy * vz - uz * vy,
+          ny = uz * vx - ux * vz,
+          nz = ux * vy - uy * vx;
         const l = Math.hypot(nx, ny, nz) || 1;
-        nx /= l; ny /= l; nz /= l;
+        nx /= l;
+        ny /= l;
+        nz /= l;
         for (const p of [a, b, c]) {
           this.pos.push(p[0], p[1], p[2]);
           this.nor.push(nx, ny, nz);
@@ -479,8 +553,18 @@
       // prisma truncado: base (x0..x1, z0..z1) en y0, techo recogido "inset" en y1
       Builder.prototype.frustum = function (x0, z0, x1, z1, y0, y1, ix, iz, col, colTop) {
         const t = [x0 + ix, z0 + iz, x1 - ix, z1 - iz];
-        const B = [[x0, y0, z0], [x1, y0, z0], [x1, y0, z1], [x0, y0, z1]];
-        const T = [[t[0], y1, t[1]], [t[2], y1, t[1]], [t[2], y1, t[3]], [t[0], y1, t[3]]];
+        const B = [
+          [x0, y0, z0],
+          [x1, y0, z0],
+          [x1, y0, z1],
+          [x0, y0, z1],
+        ];
+        const T = [
+          [t[0], y1, t[1]],
+          [t[2], y1, t[1]],
+          [t[2], y1, t[3]],
+          [t[0], y1, t[3]],
+        ];
         this.quad(B[1], B[0], T[0], T[1], col); // norte (-z)
         this.quad(B[2], B[1], T[1], T[2], col); // este
         this.quad(B[3], B[2], T[2], T[3], col); // sur
@@ -492,23 +576,71 @@
       };
       // un cuerpo de talud y tablero; devuelve la altura final
       Builder.prototype.tt = function (cx, cz, w, d, y0, hTal, hTab, inset, cTal, cTab, cFrame) {
-        const x0 = cx - w / 2, x1 = cx + w / 2, z0 = cz - d / 2, z1 = cz + d / 2;
+        const x0 = cx - w / 2,
+          x1 = cx + w / 2,
+          z0 = cz - d / 2,
+          z1 = cz + d / 2;
         this.frustum(x0, z0, x1, z1, y0, y0 + hTal, inset, inset, cTal);
         const y1 = y0 + hTal;
         const o = inset * 0.55; // el tablero sobresale sobre el talud
-        const fx0 = x0 + o, fx1 = x1 - o, fz0 = z0 + o, fz1 = z1 - o;
+        const fx0 = x0 + o,
+          fx1 = x1 - o,
+          fz0 = z0 + o,
+          fz1 = z1 - o;
         const fb = hTab * 0.16;
         this.box(fx0, y1, fz0, fx1, y1 + fb, fz1, cFrame);
-        this.box(fx0 + 0.35, y1 + fb, fz0 + 0.35, fx1 - 0.35, y1 + hTab - fb * 1.3, fz1 - 0.35, cTab);
-        this.box(fx0 - 0.1, y1 + hTab - fb * 1.3, fz0 - 0.1, fx1 + 0.1, y1 + hTab, fz1 + 0.1, cFrame, cTal);
+        this.box(
+          fx0 + 0.35,
+          y1 + fb,
+          fz0 + 0.35,
+          fx1 - 0.35,
+          y1 + hTab - fb * 1.3,
+          fz1 - 0.35,
+          cTab,
+        );
+        this.box(
+          fx0 - 0.1,
+          y1 + hTab - fb * 1.3,
+          fz0 - 0.1,
+          fx1 + 0.1,
+          y1 + hTab,
+          fz1 + 0.1,
+          cFrame,
+          cTal,
+        );
         return y1 + hTab;
       };
-      Builder.prototype.ttStack = function (cx, cz, w, d, y0, n, hTal, hTab, step, cols, group0, groupStep) {
+      Builder.prototype.ttStack = function (
+        cx,
+        cz,
+        w,
+        d,
+        y0,
+        n,
+        hTal,
+        hTab,
+        step,
+        cols,
+        group0,
+        groupStep,
+      ) {
         let y = y0;
         for (let i = 0; i < n; i++) {
           if (group0 !== undefined) this.g = group0 + Math.floor(i * (groupStep || 0));
           this.by = y;
-          y = this.tt(cx, cz, w - i * step * 2, d - i * step * 2, y, hTal, hTab, Math.min(1.6, hTal * 0.45), cols.tal, cols.tab, cols.frame);
+          y = this.tt(
+            cx,
+            cz,
+            w - i * step * 2,
+            d - i * step * 2,
+            y,
+            hTal,
+            hTab,
+            Math.min(1.6, hTal * 0.45),
+            cols.tal,
+            cols.tab,
+            cols.frame,
+          );
         }
         return { top: y, w: w - (n - 1) * step * 2, d: d - (n - 1) * step * 2 };
       };
@@ -520,12 +652,30 @@
         const dr = run / steps;
         for (let i = 0; i < steps; i++) {
           const r0 = run - i * dr; // distancia desde el borde superior
-          const ya = y0 + i * dy, yb = ya + dy;
+          const ya = y0 + i * dy,
+            yb = ya + dy;
           let x0, x1, z0, z1;
-          if (dir === "w") { x0 = cx - r0; x1 = cx - r0 + dr * 1.02 + 0.01; z0 = cz - width / 2; z1 = cz + width / 2; }
-          else if (dir === "e") { x0 = cx + r0 - dr; x1 = cx + r0; z0 = cz - width / 2; z1 = cz + width / 2; }
-          else if (dir === "s") { z0 = cz + r0 - dr; z1 = cz + r0; x0 = cx - width / 2; x1 = cx + width / 2; }
-          else { z0 = cz - r0; z1 = cz - r0 + dr; x0 = cx - width / 2; x1 = cx + width / 2; }
+          if (dir === "w") {
+            x0 = cx - r0;
+            x1 = cx - r0 + dr * 1.02 + 0.01;
+            z0 = cz - width / 2;
+            z1 = cz + width / 2;
+          } else if (dir === "e") {
+            x0 = cx + r0 - dr;
+            x1 = cx + r0;
+            z0 = cz - width / 2;
+            z1 = cz + width / 2;
+          } else if (dir === "s") {
+            z0 = cz + r0 - dr;
+            z1 = cz + r0;
+            x0 = cx - width / 2;
+            x1 = cx + width / 2;
+          } else {
+            z0 = cz - r0;
+            z1 = cz - r0 + dr;
+            x0 = cx - width / 2;
+            x1 = cx + width / 2;
+          }
           this.box(x0, y0, z0, x1, yb, z1, col);
         }
         // alfardas
@@ -534,14 +684,34 @@
           if (dir === "w" || dir === "e") {
             const s = dir === "w" ? -1 : 1;
             const zA = cz + o * (width / 2 + aw / 2);
-            const xa = cx + s * run, xb = cx;
-            this.quad([xa, y0, zA - aw / 2], [xa, y0, zA + aw / 2], [xb, y1 + 0.6, zA + aw / 2], [xb, y1 + 0.6, zA - aw / 2], colA);
-            this.quad([xa, y0, zA + aw / 2], [xa, y0, zA - aw / 2], [xa, y0 + 0.01, zA - aw / 2], [xa, y0 + 0.01, zA + aw / 2], colA);
+            const xa = cx + s * run,
+              xb = cx;
+            this.quad(
+              [xa, y0, zA - aw / 2],
+              [xa, y0, zA + aw / 2],
+              [xb, y1 + 0.6, zA + aw / 2],
+              [xb, y1 + 0.6, zA - aw / 2],
+              colA,
+            );
+            this.quad(
+              [xa, y0, zA + aw / 2],
+              [xa, y0, zA - aw / 2],
+              [xa, y0 + 0.01, zA - aw / 2],
+              [xa, y0 + 0.01, zA + aw / 2],
+              colA,
+            );
           } else {
             const s = dir === "s" ? 1 : -1;
             const xA = cx + o * (width / 2 + aw / 2);
-            const za = cz + s * run, zb = cz;
-            this.quad([xA + aw / 2, y0, za], [xA - aw / 2, y0, za], [xA - aw / 2, y1 + 0.6, zb], [xA + aw / 2, y1 + 0.6, zb], colA);
+            const za = cz + s * run,
+              zb = cz;
+            this.quad(
+              [xA + aw / 2, y0, za],
+              [xA - aw / 2, y0, za],
+              [xA - aw / 2, y1 + 0.6, zb],
+              [xA + aw / 2, y1 + 0.6, zb],
+              colA,
+            );
           }
         };
         side(-1);
@@ -592,25 +762,36 @@
       function buildCity() {
         const b = new Builder();
         // --- Pirámide del Sol: cuatro cuerpos en talud, orientada al poniente
-        const sunBodies = [[225, 196, 20], [182, 154, 18], [140, 116, 14], [102, 82, 11]];
+        const sunBodies = [
+          [225, 196, 20],
+          [182, 154, 18],
+          [140, 116, 14],
+          [102, 82, 11],
+        ];
         let y = 0;
         sunBodies.forEach(function (s, i) {
-          b.g = i; b.by = y; b.su = 0;
-          const half = s[0] / 2, ins = (s[0] - s[1]) / 2;
+          b.g = i;
+          b.by = y;
+          b.su = 0;
+          const half = s[0] / 2,
+            ins = (s[0] - s[1]) / 2;
           b.frustum(-half, -half, half, half, y, y + s[2], ins, ins, COL.stucco, COL.plaza);
           // franja roja en la base de cada cuerpo
           y += s[2];
         });
         // escalinata del frente poniente
-        b.g = 4; b.by = 0;
+        b.g = 4;
+        b.by = 0;
         let yy = 0;
         sunBodies.forEach(function (s) {
-          const half = s[0] / 2, ins = (s[0] - s[1]) / 2;
+          const half = s[0] / 2,
+            ins = (s[0] - s[1]) / 2;
           b.stairs(-half + ins, 0, yy, yy + s[2], 26, ins, "w", COL.stuccoW, COL.redL);
           yy += s[2];
         });
         // templo superior (perecedero: desaparece en las ruinas)
-        b.su = 1; b.by = y;
+        b.su = 1;
+        b.by = y;
         b.box(-14, y, -14, 14, y + 1.2, 14, COL.redL);
         b.box(-11, y + 1.2, -11, 11, y + 6.5, 11, COL.stuccoW);
         b.box(-12.5, y + 6.5, -12.5, 12.5, y + 8.2, 12.5, COL.red);
@@ -621,7 +802,8 @@
         b.by = 0;
         b.stairs(-176 + 3, 0, 0, ad.top, 22, 14, "w", COL.stuccoW, COL.redL);
         // plataforma en U que rodea la pirámide (abierta al poniente)
-        b.g = 6; b.by = 0;
+        b.g = 6;
+        b.by = 0;
         b.frustum(-175, -205, 205, -165, 0, 6, 2, 2, COL.stucco, COL.plaza);
         b.frustum(-175, 165, 205, 205, 0, 6, 2, 2, COL.stucco, COL.plaza);
         b.frustum(165, -165, 205, 165, 0, 6, 2, 2, COL.stucco, COL.plaza);
@@ -631,21 +813,48 @@
           b.tt(-140 + i * 60, 185, 16, 16, 6, 1.4, 2.0, 0.8, TT.tal, TT.tab, TT.frame);
         }
         // piso de la plaza frente al Sol
-        b.g = 6; b.by = 0;
+        b.g = 6;
+        b.by = 0;
         b.box(-250, 0, -160, -176, 0.3, 160, COL.plaza);
 
         // --- Pirámide de la Luna
         // primera fase (c. 100 d.C.): planta cuadrada de 23.5 m, muros en talud
-        b.g = 7; b.by = 0;
-        b.frustum(MOON[0] - 11.75, MOON[1] - 11.75, MOON[0] + 11.75, MOON[1] + 11.75, 0, 9, 2.4, 2.4, COL.stucco, COL.plaza);
+        b.g = 7;
+        b.by = 0;
+        b.frustum(
+          MOON[0] - 11.75,
+          MOON[1] - 11.75,
+          MOON[0] + 11.75,
+          MOON[1] + 11.75,
+          0,
+          9,
+          2.4,
+          2.4,
+          COL.stucco,
+          COL.plaza,
+        );
         // ampliaciones posteriores
         const moonCols = TT;
         let my = 0;
         for (let i = 0; i < 5; i++) {
-          b.g = i < 2 ? 8 : 9; b.by = my;
-          my = b.tt(MOON[0], MOON[1], 140 - i * 22, 150 - i * 22, my, 4.2, 4.4, 1.6, moonCols.tal, moonCols.tab, moonCols.frame);
+          b.g = i < 2 ? 8 : 9;
+          b.by = my;
+          my = b.tt(
+            MOON[0],
+            MOON[1],
+            140 - i * 22,
+            150 - i * 22,
+            my,
+            4.2,
+            4.4,
+            1.6,
+            moonCols.tal,
+            moonCols.tab,
+            moonCols.frame,
+          );
         }
-        b.su = 1; b.by = my;
+        b.su = 1;
+        b.by = my;
         b.box(MOON[0] - 12, my, MOON[1] - 10, MOON[0] + 12, my + 6, MOON[1] + 10, COL.stuccoW);
         b.box(MOON[0] - 13, my + 6, MOON[1] - 11, MOON[0] + 13, my + 7.6, MOON[1] + 11, COL.red);
         b.su = 0;
@@ -658,20 +867,74 @@
         b.stairs(MOON[0], MOON[1] + 64, mad.top, my - 4, 18, 18, "s", COL.stuccoW, COL.redL);
 
         // --- Plaza de la Luna: altar central y templos de tres cuerpos alrededor
-        b.g = 16; b.by = 0;
+        b.g = 16;
+        b.by = 0;
         b.box(MOON[0] - 75, 0, MOON[1] + 125, MOON[0] + 75, 0.35, MOON[1] + 275, COL.plaza);
         b.ttStack(MOON[0], MOON[1] + 200, 20, 20, 0.35, 1, 1.4, 1.8, 0, TT, 16, 0);
-        const plazaT = [[-62, 150], [-62, 195], [-62, 240], [62, 150], [62, 195], [62, 240], [-95, 290], [95, 290], [-35, 300], [35, 300]];
+        const plazaT = [
+          [-62, 150],
+          [-62, 195],
+          [-62, 240],
+          [62, 150],
+          [62, 195],
+          [62, 240],
+          [-95, 290],
+          [95, 290],
+          [-35, 300],
+          [35, 300],
+        ];
         plazaT.forEach(function (p) {
-          const st = b.ttStack(MOON[0] + p[0], MOON[1] + p[1], 26, 24, 0, 3, 2.0, 2.4, 2.2, TT, 16, 0);
-          b.su = 1; b.by = st.top;
-          b.box(MOON[0] + p[0] - 5, st.top, MOON[1] + p[1] - 4, MOON[0] + p[0] + 5, st.top + 3.5, MOON[1] + p[1] + 4, COL.stuccoW);
+          const st = b.ttStack(
+            MOON[0] + p[0],
+            MOON[1] + p[1],
+            26,
+            24,
+            0,
+            3,
+            2.0,
+            2.4,
+            2.2,
+            TT,
+            16,
+            0,
+          );
+          b.su = 1;
+          b.by = st.top;
+          b.box(
+            MOON[0] + p[0] - 5,
+            st.top,
+            MOON[1] + p[1] - 4,
+            MOON[0] + p[0] + 5,
+            st.top + 3.5,
+            MOON[1] + p[1] + 4,
+            COL.stuccoW,
+          );
           b.su = 0;
         });
         // Palacio de Quetzalpapálotl (esquina suroeste de la plaza)
-        b.g = 16; b.by = 0;
-        b.frustum(MOON[0] - 170, MOON[1] + 230, MOON[0] - 100, MOON[1] + 300, 0, 2.0, 0.6, 0.6, COL.redL);
-        b.box(MOON[0] - 166, 2, MOON[1] + 234, MOON[0] - 104, 7, MOON[1] + 296, COL.stucco, COL.roof);
+        b.g = 16;
+        b.by = 0;
+        b.frustum(
+          MOON[0] - 170,
+          MOON[1] + 230,
+          MOON[0] - 100,
+          MOON[1] + 300,
+          0,
+          2.0,
+          0.6,
+          0.6,
+          COL.redL,
+        );
+        b.box(
+          MOON[0] - 166,
+          2,
+          MOON[1] + 234,
+          MOON[0] - 104,
+          7,
+          MOON[1] + 296,
+          COL.stucco,
+          COL.roof,
+        );
 
         // --- Calzada de los Muertos: plataformas a ambos lados
         const rnd = mulberry32(11);
@@ -683,30 +946,75 @@
             if (side === 1 && z > 935 && z < 1365) continue;
             if (side === -1 && z > 960 && z < 1340) continue;
             if (rnd() < 0.12) continue;
-            const w = 26 + rnd() * 14, d = 34 + rnd() * 18;
+            const w = 26 + rnd() * 14,
+              d = 34 + rnd() * 18;
             const n = 2 + Math.floor(rnd() * 2.2);
-            b.g = 16; b.by = 0;
-            const st = b.ttStack(xC + side * w * 0.5, z, w, d, 0, n, 2.1 + rnd() * 0.6, 2.6 + rnd() * 0.8, 2.0, rnd() < 0.3 ? TT2 : TT, 16, 0);
+            b.g = 16;
             b.by = 0;
-            b.stairs(xC + side * (w * 0.0), z, 0, st.top, 10, 6, side === 1 ? "w" : "e", COL.stuccoW, COL.redL);
+            const st = b.ttStack(
+              xC + side * w * 0.5,
+              z,
+              w,
+              d,
+              0,
+              n,
+              2.1 + rnd() * 0.6,
+              2.6 + rnd() * 0.8,
+              2.0,
+              rnd() < 0.3 ? TT2 : TT,
+              16,
+              0,
+            );
+            b.by = 0;
+            b.stairs(
+              xC + side * (w * 0.0),
+              z,
+              0,
+              st.top,
+              10,
+              6,
+              side === 1 ? "w" : "e",
+              COL.stuccoW,
+              COL.redL,
+            );
             if (rnd() < 0.7) {
-              b.su = 1; b.by = st.top;
+              b.su = 1;
+              b.by = st.top;
               const cx = xC + side * w * 0.5;
-              b.box(cx - st.w * 0.3, st.top, z - st.d * 0.3, cx + st.w * 0.3, st.top + 3.4, z + st.d * 0.3, COL.stuccoW);
-              b.box(cx - st.w * 0.34, st.top + 3.4, z - st.d * 0.34, cx + st.w * 0.34, st.top + 4.4, z + st.d * 0.34, COL.red);
+              b.box(
+                cx - st.w * 0.3,
+                st.top,
+                z - st.d * 0.3,
+                cx + st.w * 0.3,
+                st.top + 3.4,
+                z + st.d * 0.3,
+                COL.stuccoW,
+              );
+              b.box(
+                cx - st.w * 0.34,
+                st.top + 3.4,
+                z - st.d * 0.34,
+                cx + st.w * 0.34,
+                st.top + 4.4,
+                z + st.d * 0.34,
+                COL.red,
+              );
               b.su = 0;
             }
           }
         }
         // muros transversales con escalinatas entre el Sol y la Ciudadela
         [330, 520, 700].forEach(function (z) {
-          b.g = 16; b.by = 0;
+          b.g = 16;
+          b.by = 0;
           b.frustum(CAL_X - 21, z - 6, CAL_X + 21, z + 6, 0, 3.2, 0.8, 0.8, COL.stucco, COL.plaza);
         });
 
         // --- La Ciudadela
-        const cx0 = CIUD[0], cz0 = CIUD[1];
-        b.g = 11; b.by = 0;
+        const cx0 = CIUD[0],
+          cz0 = CIUD[1];
+        b.g = 11;
+        b.by = 0;
         b.frustum(cx0 - 200, cz0 - 200, cx0 + 200, cz0 - 125, 0, 7, 3, 3, COL.stucco, COL.plaza); // norte
         b.frustum(cx0 - 200, cz0 + 125, cx0 + 200, cz0 + 200, 0, 7, 3, 3, COL.stucco, COL.plaza); // sur
         b.frustum(cx0 + 125, cz0 - 125, cx0 + 200, cz0 + 125, 0, 7, 3, 3, COL.stucco, COL.plaza); // este
@@ -725,37 +1033,70 @@
         small.forEach(function (p) {
           b.g = 12;
           const st = b.ttStack(p[0], p[1], 22, 22, p[2], 3, 1.8, 2.2, 2.0, TT, 12, 0);
-          b.su = 1; b.by = st.top;
+          b.su = 1;
+          b.by = st.top;
           b.box(p[0] - 5, st.top, p[1] - 5, p[0] + 5, st.top + 3.2, p[1] + 5, COL.stuccoW);
           b.su = 0;
         });
         // altar central con cuatro escalinatas
-        b.g = 15; b.by = 0.3;
+        b.g = 15;
+        b.by = 0.3;
         b.ttStack(cx0 - 40, cz0, 16, 16, 0.3, 1, 1.2, 1.6, 0, TT, 15, 0);
         // conjuntos de élite al norte y al sur del templo
-        [[TFS[0], cz0 - 85], [TFS[0], cz0 + 85]].forEach(function (p) {
-          b.g = 15; b.by = 0.3;
+        [
+          [TFS[0], cz0 - 85],
+          [TFS[0], cz0 + 85],
+        ].forEach(function (p) {
+          b.g = 15;
+          b.by = 0.3;
           b.box(p[0] - 36, 0.3, p[1] - 30, p[0] + 36, 4.2, p[1] + 30, COL.stucco, COL.roof);
           b.box(p[0] - 14, 0.3, p[1] - 10, p[0] + 14, 4.4, p[1] + 10, COL.plaza, COL.plaza);
         });
         // Templo de la Serpiente Emplumada: siete cuerpos de talud y tablero
         let ty = 0.3;
         for (let i = 0; i < 7; i++) {
-          b.g = 13; b.by = ty;
+          b.g = 13;
+          b.by = ty;
           const w = 65 - i * 7;
           ty = b.tt(TFS[0], TFS[1], w, w, ty, 1.15, 1.85, 0.9, COL.stucco, COL.redD, COL.redL);
           // cabezas de serpiente que sobresalen del tablero
           const yH = ty - 1.0;
           const half = w / 2 - 0.9 * 0.55;
           for (let k = -half + 2.5; k < half - 1; k += 4.6) {
-            b.box(TFS[0] + k - 0.55, yH - 0.55, TFS[1] - half - 1.3, TFS[0] + k + 0.55, yH + 0.45, TFS[1] - half, COL.ochre);
-            b.box(TFS[0] + k - 0.55, yH - 0.55, TFS[1] + half, TFS[0] + k + 0.55, yH + 0.45, TFS[1] + half + 1.3, COL.ochre);
-            b.box(TFS[0] - half - 1.3, yH - 0.55, TFS[1] + k - 0.55, TFS[0] - half, yH + 0.45, TFS[1] + k + 0.55, COL.ochre);
+            b.box(
+              TFS[0] + k - 0.55,
+              yH - 0.55,
+              TFS[1] - half - 1.3,
+              TFS[0] + k + 0.55,
+              yH + 0.45,
+              TFS[1] - half,
+              COL.ochre,
+            );
+            b.box(
+              TFS[0] + k - 0.55,
+              yH - 0.55,
+              TFS[1] + half,
+              TFS[0] + k + 0.55,
+              yH + 0.45,
+              TFS[1] + half + 1.3,
+              COL.ochre,
+            );
+            b.box(
+              TFS[0] - half - 1.3,
+              yH - 0.55,
+              TFS[1] + k - 0.55,
+              TFS[0] - half,
+              yH + 0.45,
+              TFS[1] + k + 0.55,
+              COL.ochre,
+            );
           }
         }
-        b.g = 13; b.by = 0.3;
+        b.g = 13;
+        b.by = 0.3;
         b.stairs(TFS[0] - 32.5 + 3, TFS[1], 0.3, ty, 14, 18, "w", COL.stuccoW, COL.ochre);
-        b.su = 1; b.by = ty;
+        b.su = 1;
+        b.by = ty;
         b.box(TFS[0] - 7, ty, TFS[1] - 7, TFS[0] + 7, ty + 4, TFS[1] + 7, COL.stuccoW);
         b.su = 0;
         // edificio adosado posterior (cubrió el frente del templo, fase Tlamimilolpa)
@@ -765,7 +1106,8 @@
         b.stairs(TFS[0] - 74 + 2, TFS[1], 0.3, tad.top, 12, 9, "w", COL.stuccoW, COL.redL);
 
         // --- Gran Conjunto (frente a la Ciudadela)
-        b.g = 17; b.by = 0;
+        b.g = 17;
+        b.by = 0;
         b.frustum(CAL_X - 420, cz0 - 180, CAL_X - 40, cz0 - 110, 0, 6, 2, 2, COL.stucco, COL.plaza);
         b.frustum(CAL_X - 420, cz0 + 110, CAL_X - 40, cz0 + 180, 0, 6, 2, 2, COL.stucco, COL.plaza);
         b.box(CAL_X - 420, 0, cz0 - 110, CAL_X - 40, 0.25, cz0 + 110, COL.plaza);
@@ -779,9 +1121,12 @@
       // Un conjunto de departamentos de ~60 x 60 m: muro perimetral, patio principal con templete,
       // cuartos sobre plataformas de talud y tablero, patios menores y corredores.
       function buildCompound(b, cx, cz) {
-        b.g = 19; b.su = 0;
-        const H = 3.6, T = 0.7;
-        const wallC = COL.stucco, base = COL.redL;
+        b.g = 19;
+        b.su = 0;
+        const H = 3.6,
+          T = 0.7;
+        const wallC = COL.stucco,
+          base = COL.redL;
         function wall(x0, z0, x1, z1, h) {
           b.by = 0;
           b.box(x0, 0, z0, x1, 0.9, z1, base);
@@ -816,10 +1161,19 @@
           for (let k = 0; k < 4; k++) {
             const f = (k + 0.5) / 4;
             let x, z;
-            if (px === "s") { x = lerp(r[0] + 1.5, r[2] - 1.5, f); z = r[3] - 1.2; }
-            else if (px === "n") { x = lerp(r[0] + 1.5, r[2] - 1.5, f); z = r[1] + 1.2; }
-            else if (px === "e") { z = lerp(r[1] + 1.5, r[3] - 1.5, f); x = r[2] - 1.2; }
-            else { z = lerp(r[1] + 1.5, r[3] - 1.5, f); x = r[0] + 1.2; }
+            if (px === "s") {
+              x = lerp(r[0] + 1.5, r[2] - 1.5, f);
+              z = r[3] - 1.2;
+            } else if (px === "n") {
+              x = lerp(r[0] + 1.5, r[2] - 1.5, f);
+              z = r[1] + 1.2;
+            } else if (px === "e") {
+              z = lerp(r[1] + 1.5, r[3] - 1.5, f);
+              x = r[2] - 1.2;
+            } else {
+              z = lerp(r[1] + 1.5, r[3] - 1.5, f);
+              x = r[0] + 1.2;
+            }
             b.box(x - 0.45, 1.25, z - 0.45, x + 0.45, H + 1.0, z + 0.45, COL.stucco);
           }
           // techo plano: cubre el fondo, deja el pórtico abierto en sombra
@@ -832,12 +1186,18 @@
         });
         // patios menores y habitaciones en las esquinas, separados por corredores de 2 m
         const cells = [
-          [cx - 30, cz - 30, cx - 21, cz - 21], [cx + 21, cz - 30, cx + 30, cz - 21],
-          [cx - 30, cz + 21, cx - 21, cz + 30], [cx + 21, cz + 21, cx + 30, cz + 30],
-          [cx - 19, cz - 30, cx - 2, cz - 22], [cx + 2, cz - 30, cx + 19, cz - 22],
-          [cx - 19, cz + 22, cx - 2, cz + 30], [cx + 2, cz + 22, cx + 19, cz + 30],
-          [cx - 30, cz - 19, cx - 22, cz - 2], [cx - 30, cz + 2, cx - 22, cz + 19],
-          [cx + 22, cz - 19, cx + 30, cz - 10], [cx + 22, cz + 2, cx + 30, cz + 19],
+          [cx - 30, cz - 30, cx - 21, cz - 21],
+          [cx + 21, cz - 30, cx + 30, cz - 21],
+          [cx - 30, cz + 21, cx - 21, cz + 30],
+          [cx + 21, cz + 21, cx + 30, cz + 30],
+          [cx - 19, cz - 30, cx - 2, cz - 22],
+          [cx + 2, cz - 30, cx + 19, cz - 22],
+          [cx - 19, cz + 22, cx - 2, cz + 30],
+          [cx + 2, cz + 22, cx + 19, cz + 30],
+          [cx - 30, cz - 19, cx - 22, cz - 2],
+          [cx - 30, cz + 2, cx - 22, cz + 19],
+          [cx + 22, cz - 19, cx + 30, cz - 10],
+          [cx + 22, cz + 2, cx + 30, cz + 19],
         ];
         cells.forEach(function (c, i) {
           b.by = 0;
@@ -855,7 +1215,8 @@
       // Geometría simple de un conjunto (para instanciar miles): anillo de cuartos y templete.
       function compoundInstanceGeometry() {
         const b = new Builder();
-        b.g = 18; b.by = 0;
+        b.g = 18;
+        b.by = 0;
         const H = 4.2;
         const r = 0.5; // medio lado normalizado (escala por instancia a ~50-60 m)
         const t = 0.2;
@@ -903,13 +1264,15 @@
       function terrainMesh(img, meta, opts) {
         // malla de relieve a partir de la imagen de alturas RG16 (submuestreada cada `step` píxeles)
         const st = opts.step || 1;
-        const nx = Math.floor((img.width - 1) / st) + 1, ny = Math.floor((img.height - 1) / st) + 1;
+        const nx = Math.floor((img.width - 1) / st) + 1,
+          ny = Math.floor((img.height - 1) / st) + 1;
         const geo = new THREE.PlaneGeometry(opts.width, opts.height, nx - 1, ny - 1);
         geo.rotateX(-Math.PI / 2);
         const p = geo.attributes.position;
         const d = img.data;
         for (let i = 0; i < p.count; i++) {
-          const ix = Math.min(img.width - 1, (i % nx) * st), iy = Math.min(img.height - 1, Math.floor(i / nx) * st);
+          const ix = Math.min(img.width - 1, (i % nx) * st),
+            iy = Math.min(img.height - 1, Math.floor(i / nx) * st);
           const k4 = (iy * img.width + ix) * 4;
           const v = (d[k4] * 256 + d[k4 + 1]) / 65535;
           let h = meta.zmin + v * (meta.zmax - meta.zmin);
@@ -968,7 +1331,8 @@
           height: meta.heightMeters,
           step: 3,
           height_fn: function (h, x, z) {
-            const wx = x + offX, wz = z + offZ;
+            const wx = x + offX,
+              wz = z + offZ;
             const r = Math.hypot(wx / 3500, wz / 3300);
             const k = sstep(0.95, 1.35, r);
             return lerp(0, (h - meta.cityElev) * 1.0, k) - 0.4;
@@ -979,9 +1343,16 @@
           Object.assign(sh.uniforms, archU);
           sh.vertexShader = sh.vertexShader
             .replace("#include <common>", "#include <common>\nvarying vec3 vWP;")
-            .replace("#include <worldpos_vertex>", "#include <worldpos_vertex>\nvWP = (modelMatrix * vec4(transformed,1.0)).xyz;");
+            .replace(
+              "#include <worldpos_vertex>",
+              "#include <worldpos_vertex>\nvWP = (modelMatrix * vec4(transformed,1.0)).xyz;",
+            );
           sh.fragmentShader = sh.fragmentShader
-            .replace("#include <common>", "#include <common>\nvarying vec3 vWP;\nuniform float uSweepR; uniform vec2 uSweepC; uniform float uGrowth;\n" + NOISE_GLSL)
+            .replace(
+              "#include <common>",
+              "#include <common>\nvarying vec3 vWP;\nuniform float uSweepR; uniform vec2 uSweepC; uniform float uGrowth;\n" +
+                NOISE_GLSL,
+            )
             .replace(
               "#include <map_fragment>",
               [
@@ -1021,7 +1392,10 @@
         city.add(arch);
 
         // calzadas y río (superficies planas que se trazan)
-        const calMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(0xd6c8ad), roughness: 0.95 });
+        const calMat = new THREE.MeshStandardMaterial({
+          color: new THREE.Color(0xd6c8ad),
+          roughness: 0.95,
+        });
         const calzada = new THREE.Mesh(new THREE.BoxGeometry(40, 0.5, 2600), calMat);
         calzada.geometry.translate(0, 0.25, 1300);
         calzada.position.set(CAL_X, 0, -560);
@@ -1035,11 +1409,25 @@
         aveW.position.set(CAL_X - 420 - 1100, 0.2, CIUD[1]);
         aveW.receiveShadow = true;
         city.add(aveW);
-        const riverMat = new THREE.MeshStandardMaterial({ color: new THREE.Color(0x2c4f4b), roughness: 0.25, metalness: 0.0 });
-        const riverPts = [[-2600, 960], [-1200, 940], [-700, 900], [-273, 905], [200, 880], [800, 860], [1500, 840], [2300, 820]];
+        const riverMat = new THREE.MeshStandardMaterial({
+          color: new THREE.Color(0x2c4f4b),
+          roughness: 0.25,
+          metalness: 0.0,
+        });
+        const riverPts = [
+          [-2600, 960],
+          [-1200, 940],
+          [-700, 900],
+          [-273, 905],
+          [200, 880],
+          [800, 860],
+          [1500, 840],
+          [2300, 820],
+        ];
         const river = new THREE.Group();
         for (let i = 0; i < riverPts.length - 1; i++) {
-          const a = riverPts[i], c = riverPts[i + 1];
+          const a = riverPts[i],
+            c = riverPts[i + 1];
           const len = Math.hypot(c[0] - a[0], c[1] - a[1]);
           const seg = new THREE.Mesh(new THREE.BoxGeometry(len + 14, 0.3, 14), riverMat);
           seg.position.set((a[0] + c[0]) / 2, 0.15, (a[1] + c[1]) / 2);
@@ -1049,7 +1437,12 @@
         city.add(river);
 
         // traza dorada de la calzada (fase Tzacualli)
-        const traceMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(3.2, 2.3, 1.1), transparent: true, opacity: 0.9, fog: false });
+        const traceMat = new THREE.MeshBasicMaterial({
+          color: new THREE.Color(3.2, 2.3, 1.1),
+          transparent: true,
+          opacity: 0.9,
+          fog: false,
+        });
         const trace = new THREE.Mesh(new THREE.BoxGeometry(5, 0.6, 2600), traceMat);
         trace.geometry.translate(0, 0.9, 1300);
         trace.position.set(CAL_X, 0, -560);
@@ -1060,16 +1453,33 @@
         const quadGroup = new THREE.Group();
         const qcols = [0xc79a5b, 0x9e3a26, 0x3f6b58, 0xd9c7a2];
         const QS = 2400;
-        [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(function (q, i) {
-          const m = new THREE.MeshBasicMaterial({ color: qcols[i], transparent: true, opacity: 0, depthWrite: false, fog: false });
+        [
+          [-1, -1],
+          [1, -1],
+          [1, 1],
+          [-1, 1],
+        ].forEach(function (q, i) {
+          const m = new THREE.MeshBasicMaterial({
+            color: qcols[i],
+            transparent: true,
+            opacity: 0,
+            depthWrite: false,
+            fog: false,
+          });
           const mesh = new THREE.Mesh(new THREE.PlaneGeometry(QS, QS), m);
           mesh.rotation.x = -Math.PI / 2;
-          mesh.position.set(CAL_X + q[0] * QS / 2, 9, CIUD[1] + q[1] * QS / 2);
+          mesh.position.set(CAL_X + (q[0] * QS) / 2, 9, CIUD[1] + (q[1] * QS) / 2);
           mesh.renderOrder = 5;
           quadGroup.add(mesh);
           quadMats.push(m);
         });
-        const axisMat = new THREE.MeshBasicMaterial({ color: new THREE.Color(3.0, 2.2, 1.0), transparent: true, opacity: 0, depthWrite: false, fog: false });
+        const axisMat = new THREE.MeshBasicMaterial({
+          color: new THREE.Color(3.0, 2.2, 1.0),
+          transparent: true,
+          opacity: 0,
+          depthWrite: false,
+          fog: false,
+        });
         const axNS = new THREE.Mesh(new THREE.PlaneGeometry(14, 4800), axisMat);
         axNS.rotation.x = -Math.PI / 2;
         axNS.position.set(CAL_X, 10, CIUD[1] - 400);
@@ -1085,7 +1495,8 @@
         const SP = 72;
         for (let x = -2700; x <= 2400; x += SP) {
           for (let z = -2100; z <= 2900; z += SP) {
-            const jx = x + (rnd() - 0.5) * 8, jz = z + (rnd() - 0.5) * 8;
+            const jx = x + (rnd() - 0.5) * 8,
+              jz = z + (rnd() - 0.5) * 8;
             if (Math.abs(jx - CAL_X) < 120 && jz < 2400) continue; // calzada y edificios que la flanquean
             if (jx > -260 && jx < 240 && jz > -240 && jz < 240) continue; // complejo del Sol
             if (Math.abs(jx - MOON[0]) < 200 && jz > MOON[1] - 120 && jz < MOON[1] + 330) continue;
@@ -1161,8 +1572,14 @@
 
         // fuego y humo (partículas deterministas: posición = f(t, semilla))
         const FIRE_SITES = [
-          [TFS[0], 22, TFS[1]], [CAL_X + 55, 14, 300], [CAL_X - 55, 14, 450], [CAL_X + 55, 14, 640],
-          [CAL_X - 55, 14, 820], [-150, 20, 0], [CIUD[0] - 135, 18, CIUD[1] - 162], [MOON[0], 3.6, MOON[1] + 200],
+          [TFS[0], 22, TFS[1]],
+          [CAL_X + 55, 14, 300],
+          [CAL_X - 55, 14, 450],
+          [CAL_X + 55, 14, 640],
+          [CAL_X - 55, 14, 820],
+          [-150, 20, 0],
+          [CIUD[0] - 135, 18, CIUD[1] - 162],
+          [MOON[0], 3.6, MOON[1] + 200],
         ];
         const P = 2600;
         const fpos = new Float32Array(P * 3);
@@ -1190,7 +1607,9 @@
             vertexShader: [
               "attribute vec4 aSeed; uniform float uTime; uniform float uAmt[8]; varying float vLife; varying float vA;",
               "void main(){",
-              kind === 0 ? " float life = fract(uTime * (0.9 + aSeed.x * 0.8) + aSeed.y);" : " float life = fract(uTime * (0.16 + aSeed.x * 0.1) + aSeed.y);",
+              kind === 0
+                ? " float life = fract(uTime * (0.9 + aSeed.x * 0.8) + aSeed.y);"
+                : " float life = fract(uTime * (0.16 + aSeed.x * 0.1) + aSeed.y);",
               " float amt = uAmt[int(aSeed.w + 0.5)];",
               " vec3 p = position;",
               " float ang = aSeed.z * 6.2831; float rad = (kind0 ? 9.0 : 14.0) * sqrt(aSeed.x);",
@@ -1201,7 +1620,9 @@
               " vLife = life; vA = amt;",
               " gl_PointSize = amt <= 0.001 ? 0.0 : clamp((kind0 ? 24000.0 : 60000.0) * (kind0 ? (1.0 - life) : (0.4 + life)) / -mv.z, 1.5, kind0 ? 90.0 : 220.0);",
               "}",
-            ].join("\n").replace(/kind0/g, kind === 0 ? "true" : "false"),
+            ]
+              .join("\n")
+              .replace(/kind0/g, kind === 0 ? "true" : "false"),
             fragmentShader: [
               "varying float vLife; varying float vA;",
               "void main(){ vec2 q = gl_PointCoord - 0.5; float d = length(q); float a = smoothstep(0.5, 0.05, d);",
@@ -1226,10 +1647,15 @@
         const crowdN = 700;
         const crowdGeo = new THREE.CylinderGeometry(0.2, 0.24, 1.6, 5);
         crowdGeo.translate(0, 0.83, 0);
-        const crowd = new THREE.InstancedMesh(crowdGeo, new THREE.MeshStandardMaterial({ color: 0x1c1410, roughness: 1 }), crowdN);
+        const crowd = new THREE.InstancedMesh(
+          crowdGeo,
+          new THREE.MeshStandardMaterial({ color: 0x1c1410, roughness: 1 }),
+          crowdN,
+        );
         const cr = mulberry32(3);
         for (let i = 0; i < crowdN; i++) {
-          const a = cr() * Math.PI * 2, rr = 14 + Math.sqrt(cr()) * 50;
+          const a = cr() * Math.PI * 2,
+            rr = 14 + Math.sqrt(cr()) * 50;
           dm.position.set(MOON[0] + Math.cos(a) * rr * 1.1, 0.35, MOON[1] + 200 + Math.sin(a) * rr);
           dm.scale.set(1, 0.85 + cr() * 0.3, 1);
           dm.rotation.set(0, 0, 0);
@@ -1255,7 +1681,11 @@
           transparent: true,
           depthWrite: false,
           blending: THREE.AdditiveBlending,
-          uniforms: { uTime: archU.uTime, uAmt: { value: 0.5 }, uCol: { value: new THREE.Color(1, 0.85, 0.6) } },
+          uniforms: {
+            uTime: archU.uTime,
+            uAmt: { value: 0.5 },
+            uCol: { value: new THREE.Color(1, 0.85, 0.6) },
+          },
           vertexShader: [
             "uniform float uTime; varying float vA;",
             "void main(){ vec3 r = position; float z = mix(-6.0, -60.0, r.z);",
@@ -1274,8 +1704,25 @@
         scene.add(camera);
 
         return {
-          scene, camera, sun, hemi, skyU, city, trace, traceMat, calzada, quadMats, axisMat, lightPts, lMat,
-          fireMat, smokeMat, fireLights, FIRE_SITES, crowd, dustMat,
+          scene,
+          camera,
+          sun,
+          hemi,
+          skyU,
+          city,
+          trace,
+          traceMat,
+          calzada,
+          quadMats,
+          axisMat,
+          lightPts,
+          lMat,
+          fireMat,
+          smokeMat,
+          fireLights,
+          FIRE_SITES,
+          crowd,
+          dustMat,
         };
       }
 
@@ -1321,7 +1768,11 @@
           const k = (iy * hImg.width + ix) * 4;
           const v = (hImg.data[k] * 256 + hImg.data[k + 1]) / 65535;
           const h = meta.zmin + v * (meta.zmax - meta.zmin);
-          return new THREE.Vector3(x, (Math.max(h, opts.seaLevel) - opts.base) * S0 * opts.exag + (lift || 0), z);
+          return new THREE.Vector3(
+            x,
+            (Math.max(h, opts.seaLevel) - opts.base) * S0 * opts.exag + (lift || 0),
+            z,
+          );
         }
         return { scene, camera, at, meta, S0 };
       }
@@ -1330,12 +1781,26 @@
         const g = new THREE.Group();
         const disc = new THREE.Mesh(
           new THREE.RingGeometry(r * 0.55, r, 40),
-          new THREE.MeshBasicMaterial({ color: color, transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, fog: false }),
+          new THREE.MeshBasicMaterial({
+            color: color,
+            transparent: true,
+            opacity: 0,
+            side: THREE.DoubleSide,
+            depthWrite: false,
+            fog: false,
+          }),
         );
         disc.rotation.x = -Math.PI / 2;
         const core = new THREE.Mesh(
           new THREE.CircleGeometry(r * 0.38, 32),
-          new THREE.MeshBasicMaterial({ color: color, transparent: true, opacity: 0, side: THREE.DoubleSide, depthWrite: false, fog: false }),
+          new THREE.MeshBasicMaterial({
+            color: color,
+            transparent: true,
+            opacity: 0,
+            side: THREE.DoubleSide,
+            depthWrite: false,
+            fog: false,
+          }),
         );
         core.rotation.x = -Math.PI / 2;
         core.position.y = 0.01;
@@ -1356,7 +1821,13 @@
         mid.y += height;
         const curve = new THREE.QuadraticBezierCurve3(p0, mid, p1);
         const geo = new THREE.TubeGeometry(curve, 96, radius, 6, false);
-        const mat = new THREE.MeshBasicMaterial({ color: color, transparent: true, opacity: 0.95, fog: false, depthWrite: false });
+        const mat = new THREE.MeshBasicMaterial({
+          color: color,
+          transparent: true,
+          opacity: 0.95,
+          fog: false,
+          depthWrite: false,
+        });
         const mesh = new THREE.Mesh(geo, mat);
         mesh.userData.total = geo.index.count;
         geo.setDrawRange(0, 0);
@@ -1377,8 +1848,13 @@
         const mat = new THREE.ShaderMaterial({
           transparent: true,
           depthWrite: false,
-          uniforms: { uK: { value: 0 }, uOff: { value: 0 }, uCol: { value: new THREE.Color(color) } },
-          vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+          uniforms: {
+            uK: { value: 0 },
+            uOff: { value: 0 },
+            uCol: { value: new THREE.Color(color) },
+          },
+          vertexShader:
+            "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
           fragmentShader:
             "uniform float uK; uniform float uOff; uniform vec3 uCol; varying vec2 vUv; void main(){ if (vUv.x > uK) discard; float d = step(0.45, fract(vUv.x * 22.0 - uOff)); gl_FragColor = vec4(uCol * 1.6, d * 0.95); }",
         });
@@ -1401,7 +1877,8 @@
             uBg: { value: new THREE.Color(0.02, 0.018, 0.015) },
             uBright: { value: 1 },
           },
-          vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }",
+          vertexShader:
+            "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }",
           fragmentShader: [
             "uniform sampler2D map; uniform sampler2D depth; uniform float uAspect, uZoom, uDolly, uBright; uniform vec2 uPan, uPar; uniform vec3 uBg;",
             "varying vec2 vUv;",
@@ -1434,7 +1911,8 @@
         const bgMat = new THREE.ShaderMaterial({
           depthWrite: false,
           uniforms: { uTime: archU.uTime },
-          vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.9999, 1.0); }",
+          vertexShader:
+            "varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.9999, 1.0); }",
           fragmentShader: [
             NOISE_GLSL,
             "uniform float uTime; varying vec2 vUv;",
@@ -1525,10 +2003,26 @@
         build: function (i, t) {
           if (t < 21.0 || t > 44.0) return 1;
           const R = {
-            0: [22.5, 23.5], 1: [23.3, 24.2], 2: [24.0, 24.8], 3: [24.6, 25.3], 4: [25.2, 25.8], 5: [25.4, 26.2], 6: [24.2, 25.6],
-            7: [22.9, 23.6], 8: [27.9, 28.8], 9: [28.6, 29.5], 10: [34.4, 35.4],
-            11: [27.6, 28.6], 12: [28.3, 29.1], 13: [28.9, 30.3], 14: [34.0, 35.0], 15: [29.2, 30.0],
-            16: [25.6, 31.0], 17: [29.6, 30.6], 18: [0, 0], 19: [33.6, 34.4],
+            0: [22.5, 23.5],
+            1: [23.3, 24.2],
+            2: [24.0, 24.8],
+            3: [24.6, 25.3],
+            4: [25.2, 25.8],
+            5: [25.4, 26.2],
+            6: [24.2, 25.6],
+            7: [22.9, 23.6],
+            8: [27.9, 28.8],
+            9: [28.6, 29.5],
+            10: [34.4, 35.4],
+            11: [27.6, 28.6],
+            12: [28.3, 29.1],
+            13: [28.9, 30.3],
+            14: [34.0, 35.0],
+            15: [29.2, 30.0],
+            16: [25.6, 31.0],
+            17: [29.6, 30.6],
+            18: [0, 0],
+            19: [33.6, 34.4],
           };
           const r = R[i];
           if (!r) return 1;
@@ -1537,7 +2031,19 @@
         },
         growth: function (t) {
           if (t < 21.0) return 1;
-          return track([[21.0, 0.0], [22.4, 0.04], [26.6, 0.3], [31.0, 0.46], [34.2, 0.48], [38.6, 0.8], [45.0, 0.84], [48.5, 1.0]], t);
+          return track(
+            [
+              [21.0, 0.0],
+              [22.4, 0.04],
+              [26.6, 0.3],
+              [31.0, 0.46],
+              [34.2, 0.48],
+              [38.6, 0.8],
+              [45.0, 0.84],
+              [48.5, 1.0],
+            ],
+            t,
+          );
         },
         calzada: function (t) {
           if (t < 21.0 || t > 33) return 1;
@@ -1545,34 +2051,127 @@
         },
         restoreR: function (t) {
           // radio del barrido de restauración alrededor de la Pirámide del Sol
-          if (t < 9.5) return track([[0, -300], [5.0, -300], [8.7, 4200]], t);
+          if (t < 9.5)
+            return track(
+              [
+                [0, -300],
+                [5.0, -300],
+                [8.7, 4200],
+              ],
+              t,
+            );
           if (t < 82.0) return 6000;
-          if (t < 90.0) return track([[82.4, 6000], [85.6, -400]], t);
+          if (t < 90.0)
+            return track(
+              [
+                [82.4, 6000],
+                [85.6, -400],
+              ],
+              t,
+            );
           return -400;
         },
       };
 
       // iluminación por hora del día
       const LIGHT = {
-        morning: { el: 26, az: 108, sun: [1.0, 0.84, 0.66], si: 1.3, hemi: 0.34, hz: [0.66, 0.56, 0.44], ze: [0.16, 0.25, 0.42], fog: 0.00006, exp: 1.0 },
-        day: { el: 40, az: 235, sun: [1.0, 0.92, 0.8], si: 1.4, hemi: 0.36, hz: [0.62, 0.56, 0.46], ze: [0.15, 0.25, 0.44], fog: 0.000055, exp: 1.0 },
-        golden: { el: 12, az: 262, sun: [1.0, 0.66, 0.4], si: 1.35, hemi: 0.26, hz: [0.8, 0.5, 0.3], ze: [0.16, 0.2, 0.32], fog: 0.00007, exp: 1.05 },
-        dusk: { el: 2.0, az: 268, sun: [1.0, 0.45, 0.22], si: 0.5, hemi: 0.15, hz: [0.42, 0.22, 0.14], ze: [0.05, 0.06, 0.12], fog: 0.00009, exp: 1.25 },
-        night: { el: 34, az: 140, sun: [0.5, 0.6, 0.9], si: 0.09, hemi: 0.07, hz: [0.05, 0.05, 0.075], ze: [0.008, 0.011, 0.022], fog: 0.0001, exp: 1.45 },
-        grey: { el: 38, az: 220, sun: [0.92, 0.9, 0.86], si: 0.95, hemi: 0.42, hz: [0.5, 0.48, 0.45], ze: [0.25, 0.28, 0.33], fog: 0.00008, exp: 1.0 },
-        sunset: { el: 6, az: 272, sun: [1.0, 0.58, 0.3], si: 1.4, hemi: 0.22, hz: [0.85, 0.46, 0.26], ze: [0.12, 0.13, 0.24], fog: 0.00007, exp: 1.08 },
+        morning: {
+          el: 26,
+          az: 108,
+          sun: [1.0, 0.84, 0.66],
+          si: 1.3,
+          hemi: 0.34,
+          hz: [0.66, 0.56, 0.44],
+          ze: [0.16, 0.25, 0.42],
+          fog: 0.00006,
+          exp: 1.0,
+        },
+        day: {
+          el: 40,
+          az: 235,
+          sun: [1.0, 0.92, 0.8],
+          si: 1.4,
+          hemi: 0.36,
+          hz: [0.62, 0.56, 0.46],
+          ze: [0.15, 0.25, 0.44],
+          fog: 0.000055,
+          exp: 1.0,
+        },
+        golden: {
+          el: 12,
+          az: 262,
+          sun: [1.0, 0.66, 0.4],
+          si: 1.35,
+          hemi: 0.26,
+          hz: [0.8, 0.5, 0.3],
+          ze: [0.16, 0.2, 0.32],
+          fog: 0.00007,
+          exp: 1.05,
+        },
+        dusk: {
+          el: 2.0,
+          az: 268,
+          sun: [1.0, 0.45, 0.22],
+          si: 0.5,
+          hemi: 0.15,
+          hz: [0.42, 0.22, 0.14],
+          ze: [0.05, 0.06, 0.12],
+          fog: 0.00009,
+          exp: 1.25,
+        },
+        night: {
+          el: 34,
+          az: 140,
+          sun: [0.5, 0.6, 0.9],
+          si: 0.09,
+          hemi: 0.07,
+          hz: [0.05, 0.05, 0.075],
+          ze: [0.008, 0.011, 0.022],
+          fog: 0.0001,
+          exp: 1.45,
+        },
+        grey: {
+          el: 38,
+          az: 220,
+          sun: [0.92, 0.9, 0.86],
+          si: 0.95,
+          hemi: 0.42,
+          hz: [0.5, 0.48, 0.45],
+          ze: [0.25, 0.28, 0.33],
+          fog: 0.00008,
+          exp: 1.0,
+        },
+        sunset: {
+          el: 6,
+          az: 272,
+          sun: [1.0, 0.58, 0.3],
+          si: 1.4,
+          hemi: 0.22,
+          hz: [0.85, 0.46, 0.26],
+          ze: [0.12, 0.13, 0.24],
+          fog: 0.00007,
+          exp: 1.08,
+        },
       };
       function mixLight(a, b, k) {
-        const A = LIGHT[a], B = LIGHT[b];
+        const A = LIGHT[a],
+          B = LIGHT[b];
         const o = {};
         for (const key in A) {
-          o[key] = Array.isArray(A[key]) ? A[key].map((v, i) => lerp(v, B[key][i], k)) : lerp(A[key], B[key], k);
+          o[key] = Array.isArray(A[key])
+            ? A[key].map((v, i) => lerp(v, B[key][i], k))
+            : lerp(A[key], B[key], k);
         }
         return o;
       }
       function applyLight(set, L, focus, span) {
-        const el = L.el * DEG, az = L.az * DEG;
-        const dir = new THREE.Vector3(Math.sin(az) * Math.cos(el), Math.sin(el), -Math.cos(az) * Math.cos(el));
+        const el = L.el * DEG,
+          az = L.az * DEG;
+        const dir = new THREE.Vector3(
+          Math.sin(az) * Math.cos(el),
+          Math.sin(el),
+          -Math.cos(az) * Math.cos(el),
+        );
         set.sun.color.setRGB(L.sun[0], L.sun[1], L.sun[2]);
         set.sun.intensity = L.si;
         set.hemi.intensity = L.hemi;
@@ -1581,8 +2180,12 @@
         set.sun.target.position.copy(f);
         set.sun.position.copy(f).addScaledVector(dir, span * 1.2);
         const cam = set.sun.shadow.camera;
-        cam.left = -span; cam.right = span; cam.top = span; cam.bottom = -span;
-        cam.near = 1; cam.far = span * 3;
+        cam.left = -span;
+        cam.right = span;
+        cam.top = span;
+        cam.bottom = -span;
+        cam.near = 1;
+        cam.far = span * 3;
         cam.updateProjectionMatrix();
         set.skyU.uHorizon.value.setRGB(L.hz[0], L.hz[1], L.hz[2]);
         set.skyU.uZenith.value.setRGB(L.ze[0], L.ze[1], L.ze[2]);
@@ -1600,7 +2203,8 @@
       const shownLabels = new Set();
       const labelSize = {};
       function measureLabels() {
-        for (const id in labelEls) labelSize[id] = [labelEls[id].offsetWidth, labelEls[id].offsetHeight];
+        for (const id in labelEls)
+          labelSize[id] = [labelEls[id].offsetWidth, labelEls[id].offsetHeight];
       }
       function showLabel(id, v3, camera, alpha, dx, dy, align) {
         const el = labelEls[id];
@@ -1648,46 +2252,132 @@
         measureLabels();
         const maps = MAPS;
         const city = await buildCitySet(maps);
-        const basin = await buildMapSet("cuenca", maps, { bg: 0x17120d, fogNear: 2000, fogFar: 5000, scale: 0.01, exag: 2.4, base: 2200, seaLevel: 0 });
-        const meso = await buildMapSet("meso", maps, { bg: 0x18262b, fogNear: 4000, fogFar: 12000, scale: 0.0016, exag: 9.0, base: 0, seaLevel: -50 });
+        const basin = await buildMapSet("cuenca", maps, {
+          bg: 0x17120d,
+          fogNear: 2000,
+          fogFar: 5000,
+          scale: 0.01,
+          exag: 2.4,
+          base: 2200,
+          seaLevel: 0,
+        });
+        const meso = await buildMapSet("meso", maps, {
+          bg: 0x18262b,
+          fogNear: 4000,
+          fogFar: 12000,
+          scale: 0.0016,
+          exag: 9.0,
+          base: 0,
+          seaLevel: -50,
+        });
         const photo = photoSet();
         const photos = {
-          p1906: { tex: await loadTex("assets/photos/loc_1906_sol.jpg", true), dep: await loadTex("assets/photos/loc_1906_sol.depth.png", false), aspect: 1351 / 2400 },
-          p1922: { tex: await loadTex("assets/photos/loc_1922_sol.jpg", true), dep: await loadTex("assets/photos/loc_1922_sol.depth.png", false), aspect: 1200 / 2132 },
-          mural: { tex: await loadTex("assets/photos/met_321291.jpg", true), dep: await loadTex("assets/photos/met_321291.depth.png", false), aspect: 1600 / 1363 },
+          p1906: {
+            tex: await loadTex("assets/photos/loc_1906_sol.jpg", true),
+            dep: await loadTex("assets/photos/loc_1906_sol.depth.png", false),
+            aspect: 1351 / 2400,
+          },
+          p1922: {
+            tex: await loadTex("assets/photos/loc_1922_sol.jpg", true),
+            dep: await loadTex("assets/photos/loc_1922_sol.depth.png", false),
+            aspect: 1200 / 2132,
+          },
+          mural: {
+            tex: await loadTex("assets/photos/met_321291.jpg", true),
+            dep: await loadTex("assets/photos/met_321291.depth.png", false),
+            aspect: 1600 / 1363,
+          },
         };
         const masks = await objectsSet([
-          { src: "assets/photos/met_315802.cut.png", depth: "assets/photos/met_315802.cut.depth.png", size: 2.3, pos: [-0.95, 1.45, -3.2], rot: [0, 0.25, 0.04], relief: 0.45 },
-          { src: "assets/photos/met_307771.cut.png", depth: "assets/photos/met_307771.cut.depth.png", size: 2.2, pos: [0.85, 0.2, -1.6], rot: [0, -0.3, -0.03], relief: 0.4 },
-          { src: "assets/photos/met_310647.cut.png", depth: "assets/photos/met_310647.cut.depth.png", size: 1.9, pos: [-0.7, -1.5, -0.6], rot: [0, 0.35, 0.02], relief: 0.4 },
-          { src: "assets/photos/met_312736.cut.png", depth: "assets/photos/met_312736.cut.depth.png", size: 1.8, pos: [1.0, -2.9, -2.4], rot: [0, -0.2, 0], relief: 0.38 },
-          { src: "assets/photos/met_315030.cut.png", size: 2.0, pos: [-0.6, -5.6, -2.0], rot: [0, 0.2, 0] },
-          { src: "assets/photos/met_312586.cut.png", size: 1.7, pos: [0.9, -7.4, -1.1], rot: [0, -0.25, 0] },
+          {
+            src: "assets/photos/met_315802.cut.png",
+            depth: "assets/photos/met_315802.cut.depth.png",
+            size: 2.3,
+            pos: [-0.95, 1.45, -3.2],
+            rot: [0, 0.25, 0.04],
+            relief: 0.45,
+          },
+          {
+            src: "assets/photos/met_307771.cut.png",
+            depth: "assets/photos/met_307771.cut.depth.png",
+            size: 2.2,
+            pos: [0.85, 0.2, -1.6],
+            rot: [0, -0.3, -0.03],
+            relief: 0.4,
+          },
+          {
+            src: "assets/photos/met_310647.cut.png",
+            depth: "assets/photos/met_310647.cut.depth.png",
+            size: 1.9,
+            pos: [-0.7, -1.5, -0.6],
+            rot: [0, 0.35, 0.02],
+            relief: 0.4,
+          },
+          {
+            src: "assets/photos/met_312736.cut.png",
+            depth: "assets/photos/met_312736.cut.depth.png",
+            size: 1.8,
+            pos: [1.0, -2.9, -2.4],
+            rot: [0, -0.2, 0],
+            relief: 0.38,
+          },
+          {
+            src: "assets/photos/met_315030.cut.png",
+            size: 2.0,
+            pos: [-0.6, -5.6, -2.0],
+            rot: [0, 0.2, 0],
+          },
+          {
+            src: "assets/photos/met_312586.cut.png",
+            size: 1.7,
+            pos: [0.9, -7.4, -1.1],
+            rot: [0, -0.25, 0],
+          },
         ]);
         const serpObj = await objectsSet([
-          { src: "assets/photos/met_320347.cut.png", depth: null, size: 1.4, pos: [0, 0, -1.0], rot: [0, -0.22, 0] },
+          {
+            src: "assets/photos/met_320347.cut.png",
+            depth: null,
+            size: 1.4,
+            pos: [0, 0, -1.0],
+            rot: [0, -0.22, 0],
+          },
         ]);
 
         // ---- marcadores y arcos de los mapas
         const B = basin;
         const bm = {};
         const bpts = {
-          teoti: [-98.8435, 19.6925], man: [-98.875, 19.668], obs1: [-98.756, 19.698], obs2: [-98.565, 20.19],
-          cuic: [-99.1817, 19.3014], xitle: [-99.22, 19.2486],
+          teoti: [-98.8435, 19.6925],
+          man: [-98.875, 19.668],
+          obs1: [-98.756, 19.698],
+          obs2: [-98.565, 20.19],
+          cuic: [-99.1817, 19.3014],
+          xitle: [-99.22, 19.2486],
         };
         for (const k in bpts) {
-          bm[k] = markerMesh(k === "teoti" || k === "cuic" ? 0xb33a24 : 0xd8b46a, k === "teoti" || k === "cuic" ? 3.6 : 2.4);
+          bm[k] = markerMesh(
+            k === "teoti" || k === "cuic" ? 0xb33a24 : 0xd8b46a,
+            k === "teoti" || k === "cuic" ? 3.6 : 2.4,
+          );
           bm[k].position.copy(B.at(bpts[k][0], bpts[k][1], 0.6));
           B.scene.add(bm[k]);
         }
-        const migr = dashedArc(B.at(-99.1817, 19.3014, 1), B.at(-98.8435, 19.6925, 1), 22, 0.55, 0xf0d39a);
+        const migr = dashedArc(
+          B.at(-99.1817, 19.3014, 1),
+          B.at(-98.8435, 19.6925, 1),
+          22,
+          0.55,
+          0xf0d39a,
+        );
         B.scene.add(migr);
         // campo de lava del Xitle (Pedregal): mancha oscura que se extiende
         const lavaMat = new THREE.ShaderMaterial({
           transparent: true,
           depthWrite: false,
           uniforms: { uK: { value: 0 } },
-          vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+          vertexShader:
+            "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
           fragmentShader: [
             NOISE_GLSL,
             "uniform float uK; varying vec2 vUv;",
@@ -1707,7 +2397,8 @@
           transparent: true,
           depthWrite: false,
           uniforms: { uK: { value: 0 } },
-          vertexShader: "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+          vertexShader:
+            "varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
           fragmentShader: [
             "uniform float uK; varying vec2 vUv;",
             "float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233))) * 43758.5453); }",
@@ -1724,8 +2415,13 @@
 
         const M = meso;
         const mpts = {
-          teoti: [-98.8435, 19.6925], cholula: [-98.3019, 19.0575], montealban: [-96.7678, 17.0436], matacapan: [-95.18, 18.43],
-          kaminaljuyu: [-90.5458, 14.6417], tikal: [-89.6237, 17.222], copan: [-89.1422, 14.8378],
+          teoti: [-98.8435, 19.6925],
+          cholula: [-98.3019, 19.0575],
+          montealban: [-96.7678, 17.0436],
+          matacapan: [-95.18, 18.43],
+          kaminaljuyu: [-90.5458, 14.6417],
+          tikal: [-89.6237, 17.222],
+          copan: [-89.1422, 14.8378],
         };
         const mm = {};
         const arcs = {};
@@ -1822,7 +2518,16 @@
           // luces domésticas, fuego y humo
           const dusk = Math.max(win(t, 65.5, 69.5, 0.8), win(t, 74.5, 84.5, 1.4));
           city.lMat.uniforms.uOn.value = dusk;
-          city.lMat.uniforms.uAlive.value = track([[74, 1], [77, 0.75], [80, 0.45], [83, 0.12], [85, 0]], t);
+          city.lMat.uniforms.uAlive.value = track(
+            [
+              [74, 1],
+              [77, 0.75],
+              [80, 0.45],
+              [83, 0.12],
+              [85, 0],
+            ],
+            t,
+          );
           const fireAmt = win(t, 78.6, 85.5, 1.0);
           const amts = city.fireMat.uniforms.uAmt.value;
           const order = [0.0, 0.25, 0.5, 0.8, 1.0, 0.35, 0.6, 0.15];
@@ -1864,14 +2569,20 @@
         // ---- lista de tomas
         function cityShot(camKeys, t0, t1, fade, opts) {
           return {
-            t0, t1, fade,
+            t0,
+            t1,
+            fade,
             exp: (t) => lightAt(t).exp,
             film: 1,
             draw: function (t, target) {
               cityState(t, opts && opts.state ? opts.state(t) : undefined);
               const c = setCityCamera(camKeys, t);
               const L = lightAt(t);
-              const span = clamp(Math.hypot(c.p[0] - c.q[0], c.p[1] - c.q[1], c.p[2] - c.q[2]) * 1.15, 120, 3400);
+              const span = clamp(
+                Math.hypot(c.p[0] - c.q[0], c.p[1] - c.q[1], c.p[2] - c.q[2]) * 1.15,
+                120,
+                3400,
+              );
               applyLight(city, L, c.q, span);
               if (opts && opts.labels) opts.labels(t, city.camera);
               renderer.setRenderTarget(target);
@@ -1881,7 +2592,11 @@
         }
         function photoShot(key, t0, t1, fade, kb) {
           return {
-            t0, t1, fade, exp: () => 1, film: 0.25,
+            t0,
+            t1,
+            fade,
+            exp: () => 1,
+            film: 0.25,
             draw: function (t, target) {
               const ph = photos[key];
               const k = clamp((t - t0) / (t1 - t0), 0, 1);
@@ -1900,7 +2615,11 @@
         }
         function objectsShot(set, t0, t1, fade, keys) {
           return {
-            t0, t1, fade, exp: () => 1, film: 0.35,
+            t0,
+            t1,
+            fade,
+            exp: () => 1,
+            film: 0.35,
             draw: function (t, target) {
               archU.uTime.value = t;
               const p = path(keys, t, "pos");
@@ -1908,7 +2627,8 @@
               set.camera.position.set(p[0], p[1], p[2]);
               set.camera.lookAt(q[0], q[1], q[2]);
               set.items.forEach(function (it, i) {
-                it.mesh.rotation.y = (it.def.rot ? it.def.rot[1] : 0) + Math.sin(t * 0.35 + i * 1.7) * 0.12;
+                it.mesh.rotation.y =
+                  (it.def.rot ? it.def.rot[1] : 0) + Math.sin(t * 0.35 + i * 1.7) * 0.12;
                 it.mesh.position.y = it.def.pos[1] + Math.sin(t * 0.5 + i) * 0.05;
               });
               renderer.setRenderTarget(target);
@@ -1918,7 +2638,11 @@
         }
         function mapShot(set, t0, t1, fade, keys, onDraw) {
           return {
-            t0, t1, fade, exp: () => 1, film: 0.3,
+            t0,
+            t1,
+            fade,
+            exp: () => 1,
+            film: 0.3,
             draw: function (t, target) {
               const p = path(keys, t, "pos");
               const q = path(keys, t, "tgt");
@@ -1958,9 +2682,32 @@
 
         function basinLabels(t, cam) {
           showLabel("wl-cuenca", basin.at(-99.0, 19.62, 4), cam, win(t, 9.3, 13.6), 0, 0, "center");
-          showLabel("wl-lagos", basin.at(-99.05, 19.43, 2), cam, win(t, 10.1, 14.6), 0, 0, "center");
-          showLabel("wl-teoti", tp.clone().setY(tp.y + 2), cam, Math.max(win(t, 11.7, 16.2), win(t, 18.6, 21.8)), 26, -20);
-          showLabel("wl-manantiales", basin.at(-98.875, 19.668, 1), cam, win(t, 13.3, 18.2), -24, 18, "right");
+          showLabel(
+            "wl-lagos",
+            basin.at(-99.05, 19.43, 2),
+            cam,
+            win(t, 10.1, 14.6),
+            0,
+            0,
+            "center",
+          );
+          showLabel(
+            "wl-teoti",
+            tp.clone().setY(tp.y + 2),
+            cam,
+            Math.max(win(t, 11.7, 16.2), win(t, 18.6, 21.8)),
+            26,
+            -20,
+          );
+          showLabel(
+            "wl-manantiales",
+            basin.at(-98.875, 19.668, 1),
+            cam,
+            win(t, 13.3, 18.2),
+            -24,
+            18,
+            "right",
+          );
           showLabel("wl-obs1", basin.at(-98.756, 19.698, 1), cam, win(t, 16.4, 18.6), 22, 20);
           showLabel("wl-obs2", basin.at(-98.565, 20.19, 1), cam, win(t, 16.6, 18.6), 22, -20);
           showLabel("wl-cuicuilco", cp.clone().setY(cp.y + 2), cam, win(t, 18.9, 21.8), 26, -16);
@@ -1974,13 +2721,21 @@
           setMarker(bm.cuic, win(t, 18.8, 22, 0.5), 0);
           setMarker(bm.xitle, win(t, 19.1, 22), 0);
           lavaMat.uniforms.uK.value = sstep(19.0, 20.6, t) * 1.0;
-          fieldMat.uniforms.uK.value = sstep(13.8, 15.4, t) * (1 - sstep(18.0, 18.8, t)) + sstep(18.8, 19.0, t) * 0;
+          fieldMat.uniforms.uK.value =
+            sstep(13.8, 15.4, t) * (1 - sstep(18.0, 18.8, t)) + sstep(18.8, 19.0, t) * 0;
           migr.material.uniforms.uK.value = sstep(19.6, 21.2, t);
           migr.material.uniforms.uOff.value = t * 1.2;
         }
         function mesoLabels(t, cam) {
           const order = ["cholula", "montealban", "matacapan", "kaminaljuyu", "tikal", "copan"];
-          const when = { cholula: 53.0, montealban: 54.0, matacapan: 55.3, kaminaljuyu: 55.9, tikal: 56.2, copan: 56.5 };
+          const when = {
+            cholula: 53.0,
+            montealban: 54.0,
+            matacapan: 55.3,
+            kaminaljuyu: 55.9,
+            tikal: 56.2,
+            copan: 56.5,
+          };
           setMarker(mm.teoti, win(t, 52.2, 58.0, 0.4), Math.sin(t * 4) * 0.5 + 0.5);
           showLabel("wl-m-teoti", mt.clone().setY(mt.y + 8), cam, win(t, 52.4, 58.0), 24, -18);
           order.forEach(function (k) {
@@ -1990,9 +2745,25 @@
             const p = meso.at(mpts[k][0], mpts[k][1], 8);
             const left = k === "kaminaljuyu" || k === "cholula";
             const off = k === "cholula" ? 56.4 : k === "montealban" ? 57.0 : 57.9;
-            showLabel("wl-" + k, p, cam, sstep(when[k] + 0.55, when[k] + 0.9, t) * (1 - sstep(off - 0.4, off, t)), left ? -22 : 22, -14, left ? "right" : undefined);
+            showLabel(
+              "wl-" + k,
+              p,
+              cam,
+              sstep(when[k] + 0.55, when[k] + 0.9, t) * (1 - sstep(off - 0.4, off, t)),
+              left ? -22 : 22,
+              -14,
+              left ? "right" : undefined,
+            );
           });
-          showLabel("wl-r-oaxaca", meso.at(-97.7, 16.0, 8), cam, win(t, 54.0, 57.8), 0, 0, "center");
+          showLabel(
+            "wl-r-oaxaca",
+            meso.at(-97.7, 16.0, 8),
+            cam,
+            win(t, 54.0, 57.8),
+            0,
+            0,
+            "center",
+          );
           showLabel("wl-r-golfo", meso.at(-95.2, 20.3, 8), cam, win(t, 55.3, 57.8), 0, 0, "center");
           showLabel("wl-r-maya", meso.at(-90.0, 18.8, 8), cam, win(t, 56.0, 57.8), 0, 0, "center");
         }
@@ -2004,8 +2775,23 @@
           showLabel("wl-c-sol", P(0, 70, 0), cam, win(t, 24.4, 26.8), 24, -30);
           showLabel("wl-c-luna", P(MOON[0], 30, MOON[1]), cam, win(t, 24.6, 26.8), 24, -30);
           showLabel("wl-c-calzada", P(CAL_X, 2, 250), cam, win(t, 25.0, 26.8), 24, 0);
-          showLabel("wl-c-ciudadela", P(CIUD[0], 10, CIUD[1] + 150), cam, win(t, 28.0, 30.4), 24, 10);
-          showLabel("wl-c-serpiente", P(TFS[0], 26, TFS[1]), cam, win(t, 29.6, 31.7), -20, -70, "center");
+          showLabel(
+            "wl-c-ciudadela",
+            P(CIUD[0], 10, CIUD[1] + 150),
+            cam,
+            win(t, 28.0, 30.4),
+            24,
+            10,
+          );
+          showLabel(
+            "wl-c-serpiente",
+            P(TFS[0], 26, TFS[1]),
+            cam,
+            win(t, 29.6, 31.7),
+            -20,
+            -70,
+            "center",
+          );
         }
         function cityLabelsPlan(t, cam) {
           const P = (x, y, z) => {
@@ -2018,7 +2804,19 @@
         }
 
         const SHOTS = [
-          photoShot("p1906", 0, 4.3, 0, { z0: 1.0, z1: 1.2, x0: 0.0, x1: -0.01, y0: 0.0, y1: 0.09, px0: 0.0, px1: 0.018, py0: 0, py1: 0.01, dolly: 0.1 }),
+          photoShot("p1906", 0, 4.3, 0, {
+            z0: 1.0,
+            z1: 1.2,
+            x0: 0.0,
+            x1: -0.01,
+            y0: 0.0,
+            y1: 0.09,
+            px0: 0.0,
+            px1: 0.018,
+            py0: 0,
+            py1: 0.01,
+            dolly: 0.1,
+          }),
           cityShot(CAM.intro, 3.3, 9.4, 0.95),
           mapShot(basin, 8.7, 22.0, 0.7, basinKeys, basinLabels),
           cityShot(CAM.build1, 21.5, 31.7, 0.6, { labels: cityLabelsBuild }),
@@ -2035,24 +2833,55 @@
             { t: 60.2, pos: [-0.2, -0.6, 4.4], tgt: [0, -1.4, -2] },
             { t: 62.4, pos: [0.1, -5.6, 4.6], tgt: [0.1, -6.4, -2] },
           ]),
-          photoShot("mural", 62.0, 66.4, 0.45, { z0: 1.02, z1: 1.16, x0: -0.02, x1: 0.03, y0: 0.02, y1: -0.02, px0: 0.0, px1: 0.025, py0: 0, py1: 0.006, dolly: 0.08 }),
+          photoShot("mural", 62.0, 66.4, 0.45, {
+            z0: 1.02,
+            z1: 1.16,
+            x0: -0.02,
+            x1: 0.03,
+            y0: 0.02,
+            y1: -0.02,
+            px0: 0.0,
+            px1: 0.025,
+            py0: 0,
+            py1: 0.006,
+            dolly: 0.08,
+          }),
           cityShot(CAM.ceremony, 66.0, 69.4, 0.45),
           cityShot(CAM.plan, 69.0, 72.7, 0.45, { labels: cityLabelsPlan }),
           cityShot(CAM.decline, 72.3, 86.2, 0.45),
-          photoShot("p1922", 85.4, 88.9, 0.7, { z0: 1.12, z1: 1.0, x0: 0.0, x1: 0.0, y0: 0.06, y1: 0.03, px0: 0.012, px1: -0.006, py0: 0, py1: 0, dolly: -0.06 }),
-          cityShot(CAM.closing, 88.0, 105.01, 0.85, { state: () => ({ restoreR: -400, dust: 0.8 }) }),
-          // superposición sutil de la ciudad reconstruida sobre las ruinas (93.5-100.5)
-          Object.assign(cityShot(CAM.closing, 93.0, 101.2, 0, { state: () => ({ restoreR: 6000, dust: 0 }) }), {
-            overlay: function (t) {
-              return win(t, 93.0, 101.2, 1.6) * 0.42;
-            },
+          photoShot("p1922", 85.4, 88.9, 0.7, {
+            z0: 1.12,
+            z1: 1.0,
+            x0: 0.0,
+            x1: 0.0,
+            y0: 0.06,
+            y1: 0.03,
+            px0: 0.012,
+            px1: -0.006,
+            py0: 0,
+            py1: 0,
+            dolly: -0.06,
           }),
+          cityShot(CAM.closing, 88.0, 105.01, 0.85, {
+            state: () => ({ restoreR: -400, dust: 0.8 }),
+          }),
+          // superposición sutil de la ciudad reconstruida sobre las ruinas (93.5-100.5)
+          Object.assign(
+            cityShot(CAM.closing, 93.0, 101.2, 0, { state: () => ({ restoreR: 6000, dust: 0 }) }),
+            {
+              overlay: function (t) {
+                return win(t, 93.0, 101.2, 1.6) * 0.42;
+              },
+            },
+          ),
         ];
 
         function frame(t) {
           shownLabels.clear();
           const act = SHOTS.filter((s) => t >= s.t0 && t < s.t1);
-          let a = null, b = null, mixK = 0;
+          let a = null,
+            b = null,
+            mixK = 0;
           if (act.length === 1) a = act[0];
           else if (act.length >= 2) {
             a = act[0];
@@ -2075,7 +2904,14 @@
           }
           post.uniforms.uMix.value = b ? mixK : 0;
           post.uniforms.uFrame.value = Math.round(t * 30);
-          post.uniforms.uFade.value = track([[0, 0], [103.6, 0], [105, 0.55]], t);
+          post.uniforms.uFade.value = track(
+            [
+              [0, 0],
+              [103.6, 0],
+              [105, 0.55],
+            ],
+            t,
+          );
           renderer.setRenderTarget(null);
           renderer.render(postScene, postCam);
           for (const id in labelEls) {
