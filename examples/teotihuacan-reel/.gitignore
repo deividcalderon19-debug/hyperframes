@@ -1,0 +1,14 @@
+# Se regeneran con los scripts de production/
+production/dem/
+production/sfx_src/
+production/preview_mix.wav
+production/__pycache__/
+# Originales y mapas de profundidad que la composición no usa
+assets/photos/met_*.jpg
+!assets/photos/met_321291.jpg
+assets/photos/met_*[0-9].depth.png
+!assets/photos/met_321291.depth.png
+assets/photos/met_312781*
+assets/photos/met_318444*
+renders/
+.hyperframes/
