@@ -1,8 +1,11 @@
 #!/usr/bin/env bash
-# Renderiza el reel en tres tramos (cada uno arranca su propio navegador) y los une.
+# Renderiza el reel en tres tramos (cada uno arranca su propio navegador). Los une assemble.sh.
 # Uso: bash production/render_chunks.sh   (desde la carpeta del proyecto)
 set -u
 CLI="${HF_CLI:-npx hyperframes}"
+# Permite dejar el script corriendo con nohup/setsid: sin esto la CLI cancela el
+# render cuando termina el proceso que lo lanzó.
+export HYPERFRAMES_RENDER_DETACHED="${HYPERFRAMES_RENDER_DETACHED:-1}"
 mkdir -p renders/parts
 for part in "0 35" "35 70" "70 105"; do
   set -- $part

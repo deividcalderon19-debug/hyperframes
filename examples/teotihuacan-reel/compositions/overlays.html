@@ -1,0 +1,711 @@
+<template>
+  <style>
+    @font-face {
+      font-family: "Cinzel";
+      src: url("assets/fonts/Cinzel-var.woff2") format("woff2");
+      font-weight: 400 900;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Cormorant Garamond";
+      src: url("assets/fonts/CormorantGaramond-var.woff2") format("woff2");
+      font-weight: 300 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: "Cormorant Garamond";
+      src: url("assets/fonts/CormorantGaramond-italic-var.woff2") format("woff2");
+      font-weight: 300 700;
+      font-style: italic;
+    }
+    @font-face {
+      font-family: "Montserrat";
+      src: url("assets/fonts/Montserrat-var.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+    }
+    #root {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      color: #f3e9d6;
+    }
+    #root .ov {
+      position: absolute;
+      left: 120px;
+      opacity: 0;
+    }
+    .scrim {
+      position: absolute;
+      left: 0;
+      width: 1080px;
+    }
+    #ov-scrim-top {
+      top: 0;
+      height: 900px;
+      background: linear-gradient(180deg, rgba(9, 7, 5, 0.7) 0%, rgba(9, 7, 5, 0.5) 40%, rgba(9, 7, 5, 0) 100%);
+    }
+    #ov-scrim-bot {
+      top: 860px;
+      height: 1060px;
+      background: linear-gradient(180deg, rgba(9, 7, 5, 0) 0%, rgba(9, 7, 5, 0.4) 26%, rgba(9, 7, 5, 0.34) 50%, rgba(9, 7, 5, 0.2) 100%);
+    }
+    #ov-end-bg {
+      position: absolute;
+      inset: 0;
+      background: #0b0907;
+      opacity: 0;
+    }
+    /* títulos */
+    .ttl-big {
+      font-family: "Cinzel", serif;
+      font-weight: 600;
+      font-size: 78px;
+      line-height: 1;
+      letter-spacing: 0.09em;
+      color: #f4e6c6;
+      white-space: nowrap;
+      text-shadow: 0 3px 18px rgba(0, 0, 0, 0.55);
+    }
+    .ttl-big .l {
+      display: inline-block;
+    }
+    .ttl-sub {
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-weight: 500;
+      font-size: 50px;
+      line-height: 1.15;
+      color: #ecdcb8;
+      white-space: nowrap;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.6);
+    }
+    .rule {
+      height: 3px;
+      width: 120px;
+      background: linear-gradient(90deg, #c9a45e, rgba(201, 164, 94, 0));
+      transform-origin: left center;
+    }
+    .sec {
+      font-family: "Cinzel", serif;
+      font-weight: 600;
+      font-size: 44px;
+      line-height: 1.1;
+      letter-spacing: 0.04em;
+      color: #f2e3c2;
+      white-space: nowrap;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.6);
+    }
+    .phase {
+      font-family: "Cinzel", serif;
+      font-weight: 700;
+      font-size: 70px;
+      line-height: 1;
+      letter-spacing: 0.08em;
+      color: #f4e6c6;
+      white-space: nowrap;
+      text-shadow: 0 3px 16px rgba(0, 0, 0, 0.6);
+    }
+    .date {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 600;
+      font-size: 36px;
+      letter-spacing: 0.1em;
+      color: rgb(230, 202, 143);
+      white-space: nowrap;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85), 0 0 3px rgba(0, 0, 0, 0.6);
+    }
+    .kicker {
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 44px;
+      color: #ecdcb8;
+      white-space: nowrap;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+    }
+    /* cifras */
+    .count {
+      white-space: nowrap;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
+    }
+    .count .pre {
+      display: block;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 500;
+      font-size: 30px;
+      letter-spacing: 0.04em;
+      color: #eadfca;
+    }
+    .count .num {
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 700;
+      font-size: 104px;
+      line-height: 1;
+      color: #e3c27e;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    .count .unit {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 600;
+      font-size: 32px;
+      letter-spacing: 0.06em;
+      color: #eadfca;
+      margin-left: 12px;
+    }
+    .note {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 1.3;
+      color: #e6dccb;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+      max-width: 660px;
+    }
+    /* avisos y créditos */
+    .chip {
+      max-width: 660px;
+      padding: 9px 16px 10px 16px;
+      background: rgba(12, 9, 7, 0.62);
+      border-left: 3px solid #c9a45e;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 1.28;
+      color: #eee4d2;
+    }
+    .chip.recon {
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #ecd7a9;
+      border-left-color: #b33a24;
+    }
+    .chip .src {
+      display: block;
+      font-weight: 400;
+      color: #cdbfa6;
+    }
+    .slotA {
+      bottom: 880px;
+    }
+    .slotB {
+      bottom: 952px;
+    }
+    /* tarjetas con piezas */
+    .card {
+      width: 380px;
+      padding: 18px 18px 16px 18px;
+      background: rgba(14, 10, 8, 0.72);
+      border: 1px solid rgba(201, 164, 94, 0.55);
+    }
+    .card img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .card .cap {
+      margin-top: 12px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 1.25;
+      color: #eee4d2;
+    }
+    .card .cap .src {
+      display: block;
+      font-weight: 400;
+      color: #cdbfa6;
+    }
+    .wk {
+      position: absolute;
+      top: 640px;
+      width: 200px;
+      height: 280px;
+      padding: 12px;
+      background: rgba(14, 10, 8, 0.74);
+      border: 1px solid rgba(201, 164, 94, 0.5);
+      opacity: 0;
+    }
+    .wk .pic {
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .wk .pic img {
+      max-width: 100%;
+      max-height: 100%;
+    }
+    .wk .lbl {
+      margin-top: 14px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 600;
+      font-size: 28px;
+      color: #ecd7a9;
+      text-align: center;
+    }
+    .weave {
+      width: 150px;
+      height: 150px;
+      background:
+        repeating-linear-gradient(0deg, rgba(201, 164, 94, 0.55) 0 6px, rgba(0, 0, 0, 0) 6px 14px),
+        repeating-linear-gradient(90deg, rgba(158, 43, 31, 0.6) 0 6px, rgba(0, 0, 0, 0) 6px 14px);
+      border: 1px solid rgba(201, 164, 94, 0.4);
+    }
+    /* plano esquemático */
+    #ov-plan {
+      top: 640px;
+      width: 360px;
+      padding: 16px;
+      background: rgba(14, 10, 8, 0.74);
+      border: 1px solid rgba(201, 164, 94, 0.55);
+    }
+    #ov-plan svg {
+      display: block;
+      width: 328px;
+      height: 232px;
+    }
+    #ov-plan .plan-line {
+      fill: none;
+      stroke: #e2cfa6;
+      stroke-width: 2.2;
+    }
+    #ov-plan .plan-patio {
+      fill: rgba(179, 58, 36, 0.35);
+      stroke: #c9a45e;
+      stroke-width: 2;
+    }
+    #ov-plan .cap {
+      margin-top: 10px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 500;
+      font-size: 28px;
+      line-height: 1.25;
+      color: #eee4d2;
+    }
+    /* gráfica de población */
+    #ov-chart {
+      top: 600px;
+      width: 660px;
+      padding: 18px 20px 14px 20px;
+      background: rgba(12, 9, 7, 0.7);
+      border: 1px solid rgba(201, 164, 94, 0.45);
+    }
+    #ov-chart .hd {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 600;
+      font-size: 28px;
+      color: #ecd7a9;
+      margin-bottom: 10px;
+    }
+    #ov-chart .row {
+      display: flex;
+      align-items: center;
+      height: 44px;
+      font-family: "Montserrat", sans-serif;
+      font-size: 28px;
+      color: #eee4d2;
+    }
+    #ov-chart .ph {
+      width: 210px;
+      font-weight: 500;
+    }
+    #ov-chart .bar {
+      height: 22px;
+      background: #c9a45e;
+      transform-origin: left center;
+    }
+    #ov-chart .row.down .bar {
+      background: #b33a24;
+    }
+    #ov-chart .val {
+      margin-left: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    #ov-chart .ft {
+      margin-top: 8px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 400;
+      font-size: 28px;
+      line-height: 1.25;
+      color: #cdbfa6;
+    }
+    /* causas en debate */
+    #ov-causes {
+      top: 548px;
+      width: 660px;
+      padding: 20px 22px;
+      background: rgba(12, 9, 7, 0.72);
+      border-left: 3px solid #b33a24;
+    }
+    #ov-causes .hd {
+      font-family: "Cinzel", serif;
+      font-weight: 600;
+      font-size: 38px;
+      color: #f2e3c2;
+      margin-bottom: 12px;
+    }
+    #ov-causes .it {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 500;
+      font-size: 30px;
+      line-height: 1.5;
+      color: #eee4d2;
+      opacity: 0;
+    }
+    #ov-causes .ft {
+      margin-top: 12px;
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-weight: 600;
+      font-size: 34px;
+      line-height: 1.2;
+      color: #e3c27e;
+      opacity: 0;
+    }
+    /* sociedad */
+    .soc {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 600;
+      font-size: 32px;
+      letter-spacing: 0.05em;
+      color: #f0e2c4;
+      padding: 6px 14px;
+      background: rgba(12, 9, 7, 0.55);
+      border-left: 3px solid #3f6b58;
+      white-space: nowrap;
+    }
+    /* cierre */
+    #ov-end-brand {
+      top: 600px;
+    }
+    #ov-end-brand .b1 {
+      font-family: "Cinzel", serif;
+      font-weight: 700;
+      font-size: 66px;
+      letter-spacing: 0.18em;
+      color: #e3c27e;
+      white-space: nowrap;
+    }
+    #ov-end-brand .b2 {
+      margin-top: 6px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 600;
+      font-size: 28px;
+      letter-spacing: 0.08em;
+      color: #eadfca;
+      white-space: nowrap;
+    }
+    #ov-end-bib {
+      top: 760px;
+      width: 660px;
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 500;
+      font-size: 32px;
+      line-height: 1.25;
+      color: #efe4cf;
+    }
+    #ov-end-bib .hd {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 600;
+      font-size: 28px;
+      letter-spacing: 0.08em;
+      color: #c9a45e;
+      margin-bottom: 6px;
+    }
+    #ov-end-cred {
+      top: 940px;
+      width: 660px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 400;
+      font-size: 28px;
+      line-height: 1.3;
+      color: #cdbfa6;
+    }
+  </style>
+  <div id="root" data-composition-id="overlays" data-width="1080" data-height="1920" data-duration="105">
+    <div class="scrim" id="ov-scrim-top"></div>
+    <div class="scrim" id="ov-scrim-bot"></div>
+    <div id="ov-end-bg"></div>
+
+    <!-- ESCENA 1 -->
+    <div class="ov ttl-big" id="ov-t1" style="top: 330px">
+      <span class="l">T</span><span class="l">E</span><span class="l">O</span><span class="l">T</span><span class="l">I</span><span class="l">H</span><span class="l">U</span><span class="l">A</span><span class="l">C</span><span class="l">A</span><span class="l">N</span>
+    </div>
+    <div class="ov rule" id="ov-t1-rule" style="top: 440px"></div>
+    <div class="ov ttl-sub" id="ov-t1-sub" style="top: 462px">Nacimiento, esplendor y caída</div>
+    <div class="ov chip slotA" id="ov-c-1906">Pirámide del Sol en 1906<span class="src">Berry, Kelley &amp; Chadwick · Library of Congress</span></div>
+    <div class="ov chip recon slotA" id="ov-r1">Reconstrucción interpretativa</div>
+
+    <!-- ESCENA 2 -->
+    <div class="ov sec" id="ov-s2" style="top: 330px">Los orígenes de Teotihuacan</div>
+    <div class="ov rule" id="ov-s2-rule" style="top: 400px"></div>
+    <div class="ov card" id="ov-obs" style="top: 440px; left: 120px">
+      <img src="assets/photos/met_317324.cut.png" alt="Navaja de obsidiana" />
+      <div class="cap">Navaja de obsidiana<span class="src">Teotihuacan · The Met</span></div>
+    </div>
+    <div class="ov chip slotA" id="ov-hipo">Línea punteada: desplazamiento hipotético</div>
+
+    <!-- ESCENA 3 -->
+    <div class="ov phase" id="ov-tza" style="top: 330px">TZACUALLI</div>
+    <div class="ov date" id="ov-tza-d" style="top: 418px">1–150 d. C.</div>
+    <div class="ov phase" id="ov-mic" style="top: 330px">MICCAOTLI</div>
+    <div class="ov date" id="ov-mic-d" style="top: 418px">150–250 d. C.</div>
+    <div class="ov chip slotB" id="ov-quad">La ciudad, dividida en cuatro sectores</div>
+    <div class="ov chip recon slotA" id="ov-r3">Reconstrucción interpretativa</div>
+    <div class="ov chip slotA" id="ov-c-serp">Cabeza de serpiente emplumada<span class="src">Piedra, 100–500 d. C. · The Met</span></div>
+
+    <!-- ESCENA 4 -->
+    <div class="ov phase" id="ov-tla" style="top: 330px">TLAMIMILOLPA</div>
+    <div class="ov date" id="ov-tla-d" style="top: 418px">250–450 d. C.</div>
+    <div class="ov count" id="ov-cnt65" style="top: 490px">
+      <span class="pre">Aproximadamente</span><span class="num" id="ov-cnt65-n">65&#160;000</span><span class="unit">habitantes</span>
+    </div>
+    <div class="ov" id="ov-plan">
+      <svg viewBox="0 0 368 260">
+        <rect class="plan-line" x="8" y="8" width="352" height="244" />
+        <rect class="plan-patio" x="134" y="84" width="100" height="92" />
+        <path class="plan-line" d="M134 84 V40 H234 V84 M234 84 H300 V176 H234 M234 176 V220 H134 V176 M134 176 H68 V84 H134" />
+        <path class="plan-line" d="M8 70 H68 M8 190 H68 M300 70 H360 M300 190 H360 M110 8 V40 M258 8 V40 M110 220 V252 M258 220 V252" />
+        <path class="plan-line" d="M24 24 H52 V52 H24 Z M316 24 H344 V52 H316 Z M24 208 H52 V236 H24 Z M316 208 H344 V236 H316 Z" />
+        <rect class="plan-line" x="176" y="122" width="16" height="16" />
+      </svg>
+      <div class="cap">Conjunto departamental<span class="src" style="display: block; color: #cdbfa6; font-weight: 400">Esquema interpretativo</span></div>
+    </div>
+    <div class="wk" id="ov-wk1" style="left: 120px">
+      <div class="pic"><img src="assets/photos/met_314632.cut.png" alt="Vasija trípode" /></div>
+      <div class="lbl">Cerámica</div>
+    </div>
+    <div class="wk" id="ov-wk2" style="left: 344px">
+      <div class="pic"><img src="assets/photos/met_317324.cut.small.png" alt="Navaja de obsidiana" /></div>
+      <div class="lbl">Obsidiana</div>
+    </div>
+    <div class="wk" id="ov-wk3" style="left: 568px">
+      <div class="pic"><div class="weave"></div></div>
+      <div class="lbl">Textiles</div>
+    </div>
+    <div class="ov chip slotA" id="ov-sites">Conjuntos excavados: La Ventilla, Zacuala, Tetitla, Atetelco</div>
+    <div class="ov chip recon slotA" id="ov-r4">Reconstrucción interpretativa</div>
+
+    <!-- ESCENA 5 -->
+    <div class="ov phase" id="ov-xol" style="top: 330px">XOLALPAN</div>
+    <div class="ov date" id="ov-xol-d" style="top: 418px">450–650 d. C.</div>
+    <div class="ov kicker" id="ov-xol-k" style="top: 470px">El apogeo teotihuacano</div>
+    <div class="ov count" id="ov-cnt85" style="top: 560px">
+      <span class="pre">Alrededor de</span><span class="num" id="ov-cnt85-n">85&#160;000</span><span class="unit">habitantes</span>
+    </div>
+    <div class="ov note" id="ov-cnt85-note" style="top: 724px">Otras estimaciones: más de 100&#160;000</div>
+    <div class="ov chip recon slotA" id="ov-r5">Reconstrucción interpretativa</div>
+    <div class="ov chip slotA" id="ov-infl" style="bottom: 844px">Relaciones e influencias culturales;<span class="src">no implican dominio político directo</span></div>
+    <div class="ov chip" id="ov-tikal" style="top: 300px; left: 458px; max-width: 430px">En Tikal: vasijas trípode de estuco semejantes a las teotihuacanas</div>
+
+    <!-- ESCENA 6 -->
+    <div class="ov sec" id="ov-s6" style="top: 330px; font-size: 36px; letter-spacing: 0.04em">Economía • Sociedad • Cosmovisión</div>
+    <div class="ov rule" id="ov-s6-rule" style="top: 386px"></div>
+    <div class="ov chip slotA" id="ov-c-mask">Máscaras de piedra, siglos III–VII<span class="src">Teotihuacan · The Met</span></div>
+    <div class="ov chip slotA" id="ov-c-cens">Incensario y vasija trípode<span class="src">Teotihuacan · The Met</span></div>
+    <div class="ov soc" id="ov-soc1" style="top: 430px">Campesinos</div>
+    <div class="ov soc" id="ov-soc2" style="top: 494px">Artesanos</div>
+    <div class="ov soc" id="ov-soc3" style="top: 558px">Sacerdotes</div>
+    <div class="ov soc" id="ov-soc4" style="top: 622px">Otros grupos especializados</div>
+    <div class="ov chip slotA" id="ov-c-mural">Pintura mural, 500–550 d. C.<span class="src">Teotihuacan · The Met</span></div>
+    <div class="ov chip recon slotA" id="ov-r6a">Recreación interpretativa</div>
+    <div class="ov chip recon slotA" id="ov-r6b">Reconstrucción interpretativa</div>
+    <div class="ov chip slotB" id="ov-axis">Eje urbano: 15°–17° respecto del norte</div>
+
+    <!-- ESCENA 7 -->
+    <div class="ov phase" id="ov-met" style="top: 330px">METEPEC</div>
+    <div class="ov date" id="ov-met-d" style="top: 418px">650–750 d. C.</div>
+    <div class="ov phase" id="ov-oxt" style="top: 330px">OXTOTIPAC</div>
+    <div class="ov date" id="ov-oxt-d" style="top: 418px">750–850 d. C.</div>
+    <div class="ov kicker" id="ov-dec" style="top: 470px">La decadencia de la ciudad</div>
+    <div class="ov note" id="ov-date-note" style="top: 560px">Matos (2009) recoge estudios recientes que adelantan el abandono entre 50 y 100 años.</div>
+    <div class="ov chip recon slotA" id="ov-r7a">Reconstrucción interpretativa</div>
+    <div class="ov chip recon slotA" id="ov-r7b">Recreación interpretativa del incendio</div>
+    <div class="ov" id="ov-chart">
+      <div class="hd">Población estimada por fase</div>
+      <div class="row" id="ov-ch-0"><span class="ph">Tzacualli</span><span class="bar" style="width: 127px"></span><span class="val">30&#160;000</span></div>
+      <div class="row" id="ov-ch-1"><span class="ph">Miccaotli</span><span class="bar" style="width: 191px"></span><span class="val">45&#160;000</span></div>
+      <div class="row" id="ov-ch-2"><span class="ph">Tlamimilolpa</span><span class="bar" style="width: 275px"></span><span class="val">65&#160;000</span></div>
+      <div class="row" id="ov-ch-3"><span class="ph">Xolalpan</span><span class="bar" style="width: 360px"></span><span class="val">85&#160;000</span></div>
+      <div class="row down" id="ov-ch-4"><span class="ph">Metepec</span><span class="bar" style="width: 296px"></span><span class="val">70&#160;000</span></div>
+      <div class="row down" id="ov-ch-5"><span class="ph">Oxtotipac</span><span class="bar" style="width: 21px"></span><span class="val">2&#160;000–5&#160;000</span></div>
+      <div class="ft">Matos (2009), cuadro II.1</div>
+    </div>
+    <div class="ov" id="ov-causes">
+      <div class="hd">Causas en debate</div>
+      <div class="it" id="ov-cz-1">Conflictos internos</div>
+      <div class="it" id="ov-cz-2">Rebeliones de grupos sometidos</div>
+      <div class="it" id="ov-cz-3">Invasiones</div>
+      <div class="it" id="ov-cz-4">Factores ambientales</div>
+      <div class="ft" id="ov-cz-ft">Ninguna está comprobada de forma definitiva.</div>
+    </div>
+    <div class="ov chip slotA" id="ov-c-1922">Pirámide del Sol hacia 1922<span class="src">Keystone View Co. · Library of Congress</span></div>
+
+    <!-- ESCENA 8 -->
+    <div class="ov chip slotA" id="ov-myth">Tradición nahua registrada en el siglo XVI</div>
+    <div class="ov chip recon slotA" id="ov-r8">Reconstrucción interpretativa superpuesta</div>
+    <div class="ov ttl-big" id="ov-t8" style="top: 330px">TEOTIHUACAN</div>
+    <div class="ov rule" id="ov-t8-rule" style="top: 440px"></div>
+    <div class="ov ttl-sub" id="ov-t8-sub" style="top: 462px">El lugar donde se hacen los dioses</div>
+    <div class="ov" id="ov-end-brand">
+      <div class="b1">CHRONAX</div>
+      <div class="b2">Historia y Arqueología de México</div>
+    </div>
+    <div class="ov" id="ov-end-bib">
+      <div class="hd">FUENTE</div>
+      Matos Moctezuma, Eduardo<br />
+      2009. <i>Teotihuacan</i>. Fondo de Cultura Económica<br />
+      y El Colegio de México, México.
+    </div>
+    <div class="ov" id="ov-end-cred">Fotografías: The Met y Library of Congress. Voz sintética; música y sonido originales.</div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // muestra un elemento entre a y b (segundos absolutos del reel)
+      function show(sel, a, b, o) {
+        o = o || {};
+        const fi = o.fi || 0.5;
+        const fo = o.fo || 0.45;
+        tl.fromTo(sel, Object.assign({ opacity: 0 }, o.from || { y: 14 }), Object.assign({ opacity: 1, duration: fi, ease: "power2.out" }, o.to || { y: 0 }), a);
+        if (b !== null) tl.to(sel, { opacity: 0, duration: fo, ease: "power2.in" }, b - fo);
+      }
+      function rule(sel, a, b) {
+        tl.fromTo(sel, { opacity: 0, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.8, ease: "power3.out" }, a);
+        tl.to(sel, { opacity: 0, duration: 0.4, ease: "power2.in" }, b - 0.4);
+      }
+      function fmt(v) {
+        const n = Math.round(v / 100) * 100;
+        return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+      }
+      function counter(el, a, dur, v0, v1) {
+        const o = { v: v0 };
+        tl.fromTo(
+          o,
+          { v: v0 },
+          {
+            v: v1,
+            duration: dur,
+            ease: "power2.out",
+            onUpdate: function () {
+              el.textContent = fmt(o.v);
+            },
+          },
+          a,
+        );
+      }
+
+      // fondos de lectura
+      tl.fromTo("#ov-scrim-top", { opacity: 1 }, { opacity: 0.55, duration: 1.5, ease: "none" }, 8.0);
+      tl.to("#ov-scrim-top", { opacity: 0.8, duration: 1.0, ease: "none" }, 72.4);
+      tl.fromTo("#ov-scrim-bot", { opacity: 0.85 }, { opacity: 0.85, duration: 0.1 }, 0);
+
+      // ESCENA 1
+      tl.fromTo("#ov-t1", { opacity: 1 }, { opacity: 1, duration: 0.01 }, 0);
+      tl.fromTo(
+        "#ov-t1 .l",
+        { opacity: 0, y: 26, filter: "blur(10px)" },
+        { opacity: 1, y: 0, filter: "blur(0px)", duration: 1.0, stagger: 0.075, ease: "power3.out" },
+        0.45,
+      );
+      tl.to("#ov-t1", { opacity: 0, duration: 0.5, ease: "power2.in" }, 8.3);
+      rule("#ov-t1-rule", 1.5, 8.8);
+      show("#ov-t1-sub", 1.9, 8.8, { fi: 0.9 });
+      show("#ov-c-1906", 0.8, 3.9);
+      show("#ov-r1", 5.4, 8.8);
+
+      // ESCENA 2
+      show("#ov-s2", 9.3, 21.5, { fi: 0.7 });
+      rule("#ov-s2-rule", 9.6, 21.5);
+      show("#ov-obs", 16.3, 18.6, { from: { x: -30 }, to: { x: 0 } });
+      show("#ov-hipo", 19.8, 21.5);
+
+      // ESCENA 3
+      show("#ov-tza", 22.4, 27.0, { from: { x: -24 }, to: { x: 0 } });
+      show("#ov-tza-d", 22.7, 27.0);
+      show("#ov-mic", 27.2, 31.1, { from: { x: -24 }, to: { x: 0 } });
+      show("#ov-mic-d", 27.5, 31.1);
+      show("#ov-quad", 28.1, 30.3);
+      show("#ov-r3", 22.0, 31.1);
+      show("#ov-c-serp", 31.35, 33.5);
+
+      // ESCENA 4
+      show("#ov-tla", 33.6, 44.1, { from: { x: -24 }, to: { x: 0 } });
+      show("#ov-tla-d", 33.9, 44.1);
+      show("#ov-cnt65", 36.8, 44.1);
+      counter(document.getElementById("ov-cnt65-n"), 36.9, 1.8, 45000, 65000);
+      show("#ov-plan", 38.9, 41.5, { from: { y: 20 }, to: { y: 0 } });
+      tl.fromTo("#ov-plan .plan-line", { strokeDasharray: 1400, strokeDashoffset: 1400 }, { strokeDashoffset: 0, duration: 1.6, ease: "power1.inOut" }, 39.0);
+      ["#ov-wk1", "#ov-wk2", "#ov-wk3"].forEach(function (s, i) {
+        show(s, 41.8 + i * 0.45, 44.1, { from: { y: 24 }, to: { y: 0 } });
+      });
+      show("#ov-r4", 33.8, 38.7);
+      show("#ov-sites", 41.8, 44.1);
+
+      // ESCENA 5
+      show("#ov-xol", 45.0, 52.2, { from: { x: -24 }, to: { x: 0 } });
+      show("#ov-xol-d", 45.3, 52.2);
+      show("#ov-xol-k", 45.8, 52.2);
+      show("#ov-cnt85", 49.7, 52.2);
+      counter(document.getElementById("ov-cnt85-n"), 49.8, 1.6, 65000, 85000);
+      show("#ov-cnt85-note", 50.1, 52.3);
+      show("#ov-r5", 44.8, 52.2);
+      show("#ov-infl", 53.2, 57.1);
+      show("#ov-tikal", 54.2, 57.5);
+
+      // ESCENA 6
+      show("#ov-s6", 57.6, 66.0, { fi: 0.7 });
+      rule("#ov-s6-rule", 57.9, 66.0);
+      show("#ov-c-mask", 57.9, 60.25);
+      show("#ov-c-cens", 60.3, 62.65);
+      show("#ov-soc1", 60.65, 66.0, { from: { x: -20 }, to: { x: 0 }, fi: 0.35 });
+      show("#ov-soc2", 61.55, 66.0, { from: { x: -20 }, to: { x: 0 }, fi: 0.35 });
+      show("#ov-soc3", 62.55, 66.0, { from: { x: -20 }, to: { x: 0 }, fi: 0.35 });
+      show("#ov-soc4", 63.5, 66.0, { from: { x: -20 }, to: { x: 0 }, fi: 0.35 });
+      show("#ov-c-mural", 62.75, 66.1);
+      show("#ov-r6a", 66.3, 69.2);
+      show("#ov-r6b", 69.4, 72.1);
+      show("#ov-axis", 69.4, 72.5);
+
+      // ESCENA 7
+      show("#ov-met", 73.0, 80.9, { from: { x: -24 }, to: { x: 0 } });
+      show("#ov-met-d", 73.3, 80.9);
+      show("#ov-dec", 75.4, 87.5);
+      show("#ov-date-note", 77.8, 80.9);
+      show("#ov-oxt", 81.2, 87.5, { from: { x: -24 }, to: { x: 0 } });
+      show("#ov-oxt-d", 81.5, 87.5);
+      show("#ov-r7a", 72.7, 78.9);
+      show("#ov-r7b", 79.1, 81.4);
+      show("#ov-chart", 81.6, 84.3, { fi: 0.4 });
+      for (let i = 0; i < 6; i++) {
+        const at = i < 4 ? 81.7 + i * 0.12 : 82.3 + (i - 4) * 0.55;
+        tl.fromTo("#ov-ch-" + i + " .bar", { scaleX: 0 }, { scaleX: 1, duration: i < 4 ? 0.45 : 0.6, ease: "power2.out" }, at);
+        tl.fromTo("#ov-ch-" + i + " .val", { opacity: 0 }, { opacity: 1, duration: 0.3 }, at + 0.25);
+      }
+      show("#ov-causes", 84.3, 88.0, { fi: 0.4 });
+      ["#ov-cz-1", "#ov-cz-2", "#ov-cz-3", "#ov-cz-4"].forEach(function (s, i) {
+        tl.fromTo(s, { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, 84.5 + i * 0.2);
+      });
+      tl.fromTo("#ov-cz-ft", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 85.3);
+      show("#ov-c-1922", 85.8, 88.7);
+
+      // ESCENA 8
+      show("#ov-myth", 92.6, 96.6);
+      show("#ov-r8", 96.8, 100.6);
+      show("#ov-t8", 98.0, null, { from: { y: 20, filter: "blur(10px)" }, to: { y: 0, filter: "blur(0px)" }, fi: 1.2 });
+      rule("#ov-t8-rule", 98.5, 105.5);
+      show("#ov-t8-sub", 98.7, null, { fi: 1.0 });
+      tl.fromTo("#ov-end-bg", { opacity: 0 }, { opacity: 0.55, duration: 1.2, ease: "power1.inOut" }, 100.2);
+      show("#ov-end-brand", 100.5, null, { fi: 0.8 });
+      show("#ov-end-bib", 100.8, null, { fi: 0.8 });
+      show("#ov-end-cred", 101.0, null, { fi: 0.8 });
+      tl.set({}, {}, 105);
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["overlays"] = tl;
+    })();
+  </script>
+</template>

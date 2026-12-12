@@ -25,4 +25,11 @@ bash production/render_chunks.sh              # render en tres tramos
 bash production/assemble.sh                   # une los tramos y añade la mezcla de audio
 ```
 
+En un equipo sin GPU el render usa SwiftShader y tarda unos 25–40 minutos por tramo. Para dejarlo corriendo con `nohup` o `setsid`, el script exporta `HYPERFRAMES_RENDER_DETACHED=1`; sin esa variable la CLI cancela el render cuando termina el proceso que lo lanzó. `renders/teotihuacan_reel.mp4` sale a CRF 16; para subirlo a redes conviene una copia más ligera:
+
+```bash
+ffmpeg -i renders/teotihuacan_reel.mp4 -c:v libx264 -preset slow -crf 21 -maxrate 10M -bufsize 20M \
+  -pix_fmt yuv420p -c:a copy -movflags +faststart renders/teotihuacan_reel_social.mp4
+```
+
 `make_audio.py` lee los ambientes de `production/sfx_src/`, generados con earshot. Esa carpeta y los mosaicos de relieve no se versionan.

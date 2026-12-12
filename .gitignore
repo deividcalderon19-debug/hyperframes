@@ -203,3 +203,6 @@ chrome/
 # Python bytecode from running skill scripts
 __pycache__/
 *.pyc
+
+# The Teotihuacan example keeps its sub-compositions; the compositions/ rule above matches the folder name
+!examples/teotihuacan-reel/compositions/
